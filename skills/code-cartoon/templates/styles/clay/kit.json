@@ -1,0 +1,19 @@
+{
+  "title": "Пластилин",
+  "about": "3D-клеймейшн на двойках: буквы раскатываются колбасками, отпечатки пальцев, переслепка, войлок, контактные тени, шлепок в яичницу",
+  "page": "gloss/clay.html",
+  "fmt": "land",
+  "timing": "timing/make_timing.py",
+  "stills": [
+    1.0,
+    5.5,
+    8.5
+  ],
+  "commands": [
+    "python timing/make_timing.py",
+    "python render/still.py gloss/clay.html st/k 1,5.5,8.5 land --det",
+    "python render/render.py gloss/clay.html out/cues.mp4 --to 0.1 --workers 1",
+    "python sound/synth.py out/cues.cues.json timing/timing.json none sound/mix.wav",
+    "python render/render.py gloss/clay.html out/clay_land_v1.mp4 --workers 3 --audio sound/mix.wav --last-frame"
+  ]
+}

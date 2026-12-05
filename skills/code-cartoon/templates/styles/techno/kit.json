@@ -1,0 +1,12 @@
+{
+  "title": "Техно-моушн с частицами",
+  "about": "3D: 24 576 частиц собирают титр, терминал и героя, HUD, bloom, ударная волна; 24 fps, хвост движения",
+  "page": "gloss/techno.html",
+  "fmt": "land",
+  "timing": "timing/make_timing.py",
+  "stills": [
+    1.0,
+    5.5,
+    8.5
+  ]
+}

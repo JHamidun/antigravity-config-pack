@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8">
+<!-- «Стекло и хром» 3D page of the style kit glass (three.js r181 as ES modules + addons: postprocessing, TTFLoader,
+     Reflector — new_project.py fetches them; scenes module glass.js). Same render contract as the skill's gloss page:
+     canvas#cv, window.renderAt(t) — synchronous and deterministic, window.__ready === true after the first frame,
+     window.__failed on a script error, window.CUES (sound cue sheet), global TIMING. Query: ?fmt=land (16:9; port = 9:16 is laid out
+     but not tuned). No pencil scripts: the hero here is built from 3D primitives, not drawn. -->
+<style>
+@font-face{font-family:'Code';src:url('../fonts/JetBrainsMono-Regular.ttf')}
+@font-face{font-family:'CodeB';src:url('../fonts/JetBrainsMono-Bold.ttf')}
+@font-face{font-family:'Sans';src:url('../fonts/Manrope-ExtraBold.ttf')}
+@font-face{font-family:'SansM';src:url('../fonts/Manrope-Bold.ttf')}
+html,body{margin:0;background:#000;overflow:hidden}
+#root{position:relative;width:100%;height:100%;overflow:hidden}
+canvas#cv{position:absolute;inset:0;display:block}
+</style>
+<script type="importmap">{"imports":{"three":"../vendor/three/three.module.js","three/addons/":"../vendor/three/addons/"}}</script>
+</head><body>
+<div id="root" data-composition-id="main" data-start="0" data-fps="24"><canvas id="cv"></canvas></div>
+<script src="../timing/timing.js"></script>
+<script src="../engine/core.js"></script>
+<script>
+(function () {
+  const fail = msg => { window.__pageError = window.__pageError || msg; window.__failed = true; };
+  window.addEventListener('error', e => fail(`${e.message} (${(e.filename || '').split('/').pop()}:${e.lineno})`));
+  window.addEventListener('unhandledrejection', e => fail('unhandled rejection: ' + (e.reason && e.reason.message || e.reason)));
+  window.__fail = fail;
+  const Q = new URLSearchParams(location.search);
+  window.QS = Q;
+  window.FMT = Q.get('fmt') || 'land';
+  window.CW = FMT === 'port' ? 1080 : 1920; window.CH = FMT === 'port' ? 1920 : 1080;
+  const cv = document.getElementById('cv'); cv.width = CW; cv.height = CH; cv.style.width = CW + 'px'; cv.style.height = CH + 'px';
+  const root = document.getElementById('root'); root.dataset.width = CW; root.dataset.height = CH; root.dataset.duration = TIMING.duration;
+  window.addEventListener('hf-seek', e => window.__ready && window.renderAt(e.detail.time));
+})();
+</script>
+<script type="module" src="glass.js" onerror="console.error('scenes file not found or a module failed to load: glass.js, ../vendor/three/'); window.__fail('module load failed')"></script>
+</body></html>

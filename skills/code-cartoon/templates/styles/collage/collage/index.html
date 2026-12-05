@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8">
+<!-- Collage page (style «Коллаж из вырезок»). Same render contract as pencil/index.html: canvas#cv, global renderAt(t)
+     (synchronous, deterministic), window.__ready once every font is loaded and SETUP() ran, window.CUES, global TIMING.
+     Query: ?fmt=land|port  ?scenes=<file> (default scenes.js). Opens from file://. Fonts: ../fonts (pencil set) and
+     ../fonts/collage (Cyrillic Windows system faces, one «magazine» per ransom letter: new_project.py copies them, elsewhere
+     it saves Google Fonts look-alikes under the same file names). -->
+<style>
+@font-face{font-family:'Hand';src:url('../fonts/segoepr.ttf')}
+@font-face{font-family:'HandB';src:url('../fonts/segoeprb.ttf')}
+@font-face{font-family:'Code';src:url('../fonts/JetBrainsMono-Regular.ttf')}
+@font-face{font-family:'CodeB';src:url('../fonts/JetBrainsMono-Bold.ttf')}
+@font-face{font-family:'Sans';src:url('../fonts/Manrope-ExtraBold.ttf')}
+@font-face{font-family:'CLImpact';src:url('../fonts/collage/impact.ttf')}
+@font-face{font-family:'CLGeorgiaBI';src:url('../fonts/collage/georgiaz.ttf')}
+@font-face{font-family:'CLBlack';src:url('../fonts/collage/ariblk.ttf')}
+@font-face{font-family:'CLType';src:url('../fonts/collage/courbd.ttf')}
+@font-face{font-family:'CLTimes';src:url('../fonts/collage/timesbd.ttf')}
+@font-face{font-family:'CLBahn';src:url('../fonts/collage/bahnschrift.ttf')}
+@font-face{font-family:'CLPalBI';src:url('../fonts/collage/palabi.ttf')}
+@font-face{font-family:'CLHead';src:url('../fonts/collage/FRAMDCN.TTF')}
+@font-face{font-family:'CLHatten';src:url('../fonts/collage/HATTEN.TTF')}
+@font-face{font-family:'CLBookman';src:url('../fonts/collage/BOOKOSB.TTF')}
+@font-face{font-family:'CLSegoeBl';src:url('../fonts/collage/seguibl.ttf')}
+@font-face{font-family:'CLCorsiva';src:url('../fonts/collage/MTCORSVA.TTF')}
+@font-face{font-family:'CLCambriaBI';src:url('../fonts/collage/cambriaz.ttf')}
+@font-face{font-family:'CLNews';src:url('../fonts/collage/CENSCBK.TTF')}
+@font-face{font-family:'CLVerdana';src:url('../fonts/collage/verdanab.ttf')}
+html,body{margin:0;background:#000;overflow:hidden}
+#root{position:relative;width:100%;height:100%;overflow:hidden}
+canvas{position:absolute;inset:0;display:block}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-fps="24">
+<canvas id="cv"></canvas>
+</div>
+<script src="../timing/timing.js"></script>
+<script src="../engine/core.js"></script>
+<script src="../engine/pencil.js"></script>
+<script src="../engine/hero_parts.js"></script>
+<script src="collage.js"></script>
+<script>
+(function () {
+  window.addEventListener('error', e => { window.__pageError = window.__pageError || `${e.message} (${(e.filename || '').split('/').pop()}:${e.lineno})`; });
+  const Q = new URLSearchParams(location.search);
+  window.QS = Q;
+  window.FMT = Q.get('fmt') || 'land';
+  window.CW = FMT === 'port' ? 1080 : 1920; window.CH = FMT === 'port' ? 1920 : 1080;
+  window.LP = (a, b) => (FMT === 'port' ? b : a);
+  const cv = document.getElementById('cv'); cv.width = CW; cv.height = CH; cv.style.width = CW + 'px'; cv.style.height = CH + 'px';
+  const root = document.getElementById('root'); root.dataset.width = CW; root.dataset.height = CH; root.dataset.duration = TIMING.duration;
+  window.ctx = cv.getContext('2d');
+  const sc = document.createElement('script'); sc.src = Q.get('scenes') || 'scenes.js';
+  sc.onerror = () => console.error('scenes file not found: ' + sc.src);
+  const FACES = ['Hand', 'HandB', 'Code', 'CodeB', 'Sans', 'CLImpact', 'CLGeorgiaBI', 'CLBlack', 'CLType', 'CLTimes', 'CLBahn', 'CLPalBI',
+    'CLHead', 'CLHatten', 'CLBookman', 'CLSegoeBl', 'CLCorsiva', 'CLCambriaBI', 'CLNews', 'CLVerdana'];
+  const loadFace = f => document.fonts.load(`40px '${f}'`, 'АБВабв{}#>')
+    .then(list => { if (!list.length) console.error('font not loaded: ' + f + ' (check ../fonts/)'); })
+    .catch(() => console.error('font not loaded: ' + f + ' (check ../fonts/)'));
+  sc.onload = () => document.fonts.ready
+    .then(() => Promise.all(FACES.map(loadFace)))
+    .then(() => {
+      if (window.__pageError) { console.error('not starting, script error: ' + window.__pageError); window.__failed = true; return; }
+      try { if (window.SETUP) SETUP(); } catch (e) { console.error('Uncaught in SETUP: ' + e.message + ' ' + (e.stack || '').split('\n')[1]); window.__failed = true; return; }
+      window.__ready = true;
+      renderAt(window.__hfThreeTime || 0);
+    });
+  document.body.appendChild(sc);
+  window.addEventListener('hf-seek', e => window.__ready && renderAt(e.detail.time));
+})();
+</script>
+</body></html>

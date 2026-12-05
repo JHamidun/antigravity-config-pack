@@ -1,0 +1,29 @@
+{
+  "title": "Ретро-растр",
+  "about": "обложка старого комикса печатается на глазах: 4 краски CMYK, растр Бен-Дэй, приводка, штампы; 2D, на двойках",
+  "page": "retro/index.html",
+  "fmt": "land",
+  "timing": "timing/make_timing.py",
+  "stills": [
+    1.0,
+    5.5,
+    8.5
+  ],
+  "fonts": [
+    {
+      "file": "fonts/impact.ttf",
+      "system": "impact.ttf",
+      "google": "Oswald:700"
+    },
+    {
+      "file": "fonts/ariblk.ttf",
+      "system": "ariblk.ttf",
+      "google": "Rubik:900"
+    },
+    {
+      "file": "fonts/FRAMDCN.TTF",
+      "system": "FRAMDCN.TTF",
+      "google": "Roboto+Condensed:500"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8">
+<!-- «Пластилин» (claymation) 3D page of code-cartoon: three.js r181 as ES modules (+ postprocessing addons), scenes module
+     clay.js, glyph skeletons clay_glyphs.js. Same render contract as the skill's gloss page: canvas#cv, window.renderAt(t) —
+     synchronous and deterministic, window.__ready === true after the first frame, window.__failed on a script error,
+     window.CUES (sound cue sheet), window.frameKey(t) (drawing number: on twos render.py copies the 2nd frame of a pair),
+     global TIMING. Query: ?fmt=land (16:9 only), debug: ?nopost=1 (no grain/vignette), ?nocontact=1. -->
+<style>
+@font-face{font-family:'Code';src:url('../fonts/JetBrainsMono-Regular.ttf')}
+@font-face{font-family:'CodeB';src:url('../fonts/JetBrainsMono-Bold.ttf')}
+@font-face{font-family:'Sans';src:url('../fonts/Manrope-ExtraBold.ttf')}
+@font-face{font-family:'SansM';src:url('../fonts/Manrope-Bold.ttf')}
+html,body{margin:0;background:#000;overflow:hidden}
+#root{position:relative;width:100%;height:100%;overflow:hidden}
+canvas#cv{position:absolute;inset:0;display:block}
+</style>
+<script type="importmap">{"imports":{"three":"../vendor/three/three.module.js","three/addons/":"../vendor/three/addons/"}}</script>
+</head><body>
+<div id="root" data-composition-id="main" data-start="0" data-fps="24"><canvas id="cv"></canvas></div>
+<script src="../timing/timing.js"></script>
+<script src="../engine/core.js"></script>
+<script>
+(function () {
+  const fail = msg => { window.__pageError = window.__pageError || msg; window.__failed = true; };
+  window.addEventListener('error', e => fail(`${e.message} (${(e.filename || '').split('/').pop()}:${e.lineno})`));
+  window.addEventListener('unhandledrejection', e => fail('unhandled rejection: ' + (e.reason && e.reason.message || e.reason)));
+  window.__fail = fail;
+  const Q = new URLSearchParams(location.search);
+  window.QS = Q;
+  window.FMT = Q.get('fmt') || 'land';
+  window.CW = FMT === 'port' ? 1080 : 1920; window.CH = FMT === 'port' ? 1920 : 1080;
+  const cv = document.getElementById('cv'); cv.width = CW; cv.height = CH; cv.style.width = CW + 'px'; cv.style.height = CH + 'px';
+  const root = document.getElementById('root'); root.dataset.width = CW; root.dataset.height = CH; root.dataset.duration = TIMING.duration;
+  window.addEventListener('hf-seek', e => window.__ready && window.renderAt(e.detail.time));
+})();
+</script>
+<script src="clay_glyphs.js"></script>
+<script type="module" src="clay.js" onerror="console.error('scenes file not found or a module failed to load: clay.js, ../vendor/three/'); window.__fail('module load failed')"></script>
+</body></html>

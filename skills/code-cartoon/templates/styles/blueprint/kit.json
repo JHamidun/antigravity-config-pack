@@ -1,0 +1,27 @@
+{
+  "title": "Чертёж",
+  "about": "синька и графопостроитель: построение, обводка по ГОСТ, размеры, однолинейный шрифт ГОСТ, штамп «УТВЕРЖДАЮ», лампа копира; 2D, без кипения",
+  "page": "bp/index.html",
+  "fmt": "land",
+  "timing": "timing/make_timing.py",
+  "stills": [
+    1.0,
+    5.5,
+    8.5
+  ],
+  "commands": [
+    "python timing/make_timing.py",
+    "python render/still.py bp/index.html st/k 1,5.5,8.5 land --det",
+    "python render/still.py bp/index.html st/glyph 0.5 land \"scenes=glyphtest.js\"",
+    "python render/render.py bp/index.html out/cues.mp4 --to 0.1 --workers 1",
+    "python sound/synth.py out/cues.cues.json timing/timing.json none sound/mix.wav",
+    "python render/render.py bp/index.html out/blueprint_land_v1.mp4 --workers 3 --audio sound/mix.wav --last-frame"
+  ],
+  "fonts": [
+    {
+      "file": "fonts/bahnschrift.ttf",
+      "system": "bahnschrift.ttf",
+      "google": "Roboto+Condensed:700"
+    }
+  ]
+}

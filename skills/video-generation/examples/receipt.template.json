@@ -1,0 +1,17 @@
+{
+  "id": "unique-local-receipt-id",
+  "job_id": "shot-01-video",
+  "attempt": 1,
+  "status": "submitted",
+  "request_sha256": "COPY_FROM_EXACT_REQUEST_PLAN",
+  "idempotency_key": "COPY_FROM_EXACT_REQUEST_PLAN",
+  "provider_task_id": "OBSERVED_REMOTE_ID_NOT_A_NEW_LOCAL_UUID",
+  "actual": {
+    "provider": "COPY_OBSERVED_PROVIDER",
+    "model": "COPY_OBSERVED_MODEL",
+    "mode": "unlimited_ui",
+    "tool": "COPY_OBSERVED_TOOL"
+  },
+  "charge": {"status": "unknown", "unit": "runway_credit", "amount": null, "evidence": "REPLACE_WITH_ACTUAL_REDACTED_RECEIPT_OR_UI_EVIDENCE"},
+  "outputs": []
+}

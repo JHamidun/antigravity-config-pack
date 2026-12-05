@@ -1,0 +1,22 @@
+{
+  "_comment": "Config of the whole-video route (tools/whole_video/*.py). Copy to <job>/whole_video.json and fill in. All times below are in the RECORDING clock unless stated.",
+  "event": "вебинара «Стратегия внедрения ИИ на 90 дней» (29.09.2026)",
+  "people": "Ведущий — владелец Creator; монолог со слайдами, изредка реплики участников и чат.",
+  "source_video": "path to the video the model WATCHES (the cleaned final or a 1080p proxy of the recording); a relative path is resolved against the job folder",
+  "offset_s": 193.52,
+  "offset_note": "recording clock = source_video clock + offset_s (the final cut starts at 193.52 s of the Zoom file); 0 when watching the recording itself",
+  "duration_s": 6062.6,
+  "chunk_s": 800,
+  "encoder": "h264_nvenc",
+  "encoder_note": "make_chunks.py: h264_nvenc (default, the GPU of this machine) or libx264 on a machine without NVENC. Optional keys: workers (chunks encoded in parallel, default 3), font_file (a .ttf for the burned-in clock; default C:/Windows/Fonts/consola.ttf on Windows)",
+  "words_json": "transcript/P1.words.json",
+  "transcript_txt": "path to 'h:mm:ss S0: text' lines of the same recording (tools/whole_video can build it from words_json: --make-txt)",
+  "deck_json": "optional: deck.json with slides[].title, used to number the slides in the prompt",
+  "video_slides": [9, 24, 39, 62, 71, 80],
+  "video_slides_note": "slides that play OTHER people's videos: moments on them are not taken",
+  "models": {"pro": "gemini-3.1-pro-preview", "flash": "gemini-3.8-flash"},
+  "story_min_s": 20,
+  "story_max_s": 60,
+  "audience": "посторонний человек из ленты Telegram-сторис",
+  "extra_rules": "НЕ брать: чужой ролик внутри слайда, голоса и реплики участников, названия компаний-клиентов и имена сотрудников, организационную болтовню."
+}

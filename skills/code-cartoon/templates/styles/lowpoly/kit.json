@@ -1,0 +1,19 @@
+{
+  "title": "Low-poly",
+  "about": "3D из видимых треугольников: одно облако осколков собирается в титр, панель, героя и плакат; закатный мир, вода, bloom; 24 fps",
+  "page": "gloss/lowpoly.html",
+  "fmt": "land",
+  "timing": "timing/make_timing.py",
+  "stills": [
+    1.0,
+    5.5,
+    8.5
+  ],
+  "commands": [
+    "python timing/make_timing.py",
+    "python render/still.py gloss/lowpoly.html st/k 1,5.5,8.5 land --det",
+    "python render/render.py gloss/lowpoly.html out/cues.mp4 --to 0.1 --workers 1",
+    "python sound/synth.py out/cues.cues.json timing/timing.json none sound/mix.wav",
+    "python render/render.py gloss/lowpoly.html out/lowpoly_land_v1.mp4 --workers 3 --audio sound/mix.wav --last-frame"
+  ]
+}

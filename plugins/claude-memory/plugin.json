@@ -1,0 +1,5 @@
+{
+  "name": "claude-memory",
+  "version": "1.0.0-public",
+  "description": "5-layer memory and Auto-Learning operating rules for Antigravity 2.0."
+}

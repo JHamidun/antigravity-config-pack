@@ -1,0 +1,50 @@
+{
+  "schema": "delivery-qa-profiles/1",
+  "kind": "loudness",
+  "profiles": {
+    "webinar-house": {
+      "description": "Webinar programme mix and final (video-editor/scripts/webinar).",
+      "destination": "webinar programme",
+      "spec_kind": "house",
+      "spec_source": "house gate video-editor/scripts/webinar/audio/mix_full.py:34 (targets -16 LUFS, true peak -1.5, LRA 11 from job.json audio.*) and :153 (exits when |LUFS - target| > 0.3). True peak and LRA are producer parameters there, never asserted: advisory here. Docs say +-0.2 (video-editor/references/webinar-montage.md:269); the code says 0.3 and wins.",
+      "checked_at": "2026-10-16",
+      "values": {"integrated_lufs": -16.0, "true_peak_max_dbtp": -1.5, "loudness_range_max_lu": 11.0},
+      "tolerance": {"integrated_lufs": 0.3},
+      "enforce": ["integrated_lufs"],
+      "parity": [
+        {"file": "video-editor/scripts/webinar/audio/mix_full.py", "line": 34, "regex": "J\\.get\\('audio\\.target_lufs', (-?\\d+(?:\\.\\d+)?)\\)", "map": [["values.integrated_lufs", 1.0]]},
+        {"file": "video-editor/scripts/webinar/audio/mix_full.py", "line": 34, "regex": "J\\.get\\('audio\\.true_peak', (-?\\d+(?:\\.\\d+)?)\\)", "map": [["values.true_peak_max_dbtp", 1.0]]},
+        {"file": "video-editor/scripts/webinar/audio/mix_full.py", "line": 34, "regex": "J\\.get\\('audio\\.lra', (-?\\d+(?:\\.\\d+)?)\\)", "map": [["values.loudness_range_max_lu", 1.0]]},
+        {"file": "video-editor/scripts/webinar/audio/mix_full.py", "line": 153, "regex": "abs\\(got - I_T\\) > (\\d+(?:\\.\\d+)?)", "map": [["tolerance.integrated_lufs", 1.0]]}
+      ]
+    },
+    "story-v3-house": {
+      "description": "Story-v3 vertical stories (sketch-course-video).",
+      "destination": "story-v3 final mp4",
+      "spec_kind": "house",
+      "spec_source": "house gate sketch-course-video/templates/story-v3/tools/final_check.py:70 (abs(li + 16) <= 1.5 and tp <= -1.0, exit 1 on FAIL). No LRA gate there.",
+      "checked_at": "2026-10-16",
+      "values": {"integrated_lufs": -16.0, "true_peak_max_dbtp": -1.0, "loudness_range_max_lu": null},
+      "tolerance": {"integrated_lufs": 1.5},
+      "enforce": ["integrated_lufs", "true_peak"],
+      "parity": [
+        {"file": "sketch-course-video/templates/story-v3/tools/final_check.py", "line": 70, "regex": "abs\\(li \\+ (\\d+(?:\\.\\d+)?)\\) <= (\\d+(?:\\.\\d+)?) and tp <= (-?\\d+(?:\\.\\d+)?)", "map": [["values.integrated_lufs", -1.0], ["tolerance.integrated_lufs", 1.0], ["values.true_peak_max_dbtp", 1.0]]}
+      ]
+    },
+    "reel-house": {
+      "description": "Vertical reels for feeds: video-montage and talking-head reels.",
+      "destination": "reel",
+      "spec_kind": "house",
+      "spec_source": "house PRODUCER parameters loudnorm I=-14:TP=-1.5:LRA=11 at video-editor/scripts/beat_sync_edit.py:76, talking-head/assemble_reel.py:192, talking-head/assemble_overlay.py:186. No gate with a tolerance exists anywhere (video-montage/scripts/review_cut.py:59-62 only measured, before this change): tolerance is null on purpose, so the verdict is needs_review until the owner sets one.",
+      "checked_at": "2026-10-16",
+      "values": {"integrated_lufs": -14.0, "true_peak_max_dbtp": -1.5, "loudness_range_max_lu": 11.0},
+      "tolerance": {"integrated_lufs": null},
+      "enforce": ["integrated_lufs"],
+      "parity": [
+        {"file": "video-editor/scripts/beat_sync_edit.py", "line": 76, "regex": "loudnorm=I=(-?\\d+(?:\\.\\d+)?):TP=(-?\\d+(?:\\.\\d+)?):LRA=(\\d+(?:\\.\\d+)?)", "map": [["values.integrated_lufs", 1.0], ["values.true_peak_max_dbtp", 1.0], ["values.loudness_range_max_lu", 1.0]]},
+        {"file": "video-editor/scripts/talking-head/assemble_reel.py", "line": 192, "regex": "loudnorm=I=(-?\\d+(?:\\.\\d+)?):TP=(-?\\d+(?:\\.\\d+)?):LRA=(\\d+(?:\\.\\d+)?)", "map": [["values.integrated_lufs", 1.0], ["values.true_peak_max_dbtp", 1.0], ["values.loudness_range_max_lu", 1.0]]},
+        {"file": "video-editor/scripts/talking-head/assemble_overlay.py", "line": 186, "regex": "loudnorm=I=(-?\\d+(?:\\.\\d+)?):TP=(-?\\d+(?:\\.\\d+)?):LRA=(\\d+(?:\\.\\d+)?)", "map": [["values.integrated_lufs", 1.0], ["values.true_peak_max_dbtp", 1.0], ["values.loudness_range_max_lu", 1.0]]}
+      ]
+    }
+  }
+}

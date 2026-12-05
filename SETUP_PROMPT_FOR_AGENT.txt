@@ -1,0 +1,59 @@
+Готовая инструкция для твоего агента в Antigravity.
+Скопируй всё ниже линии целиком и вставь в новый чат Antigravity:
+
+================================================================================
+
+Привет! Я скачал и распаковал архив `06_Antigravity_Full_Pack_v7.6.zip` (полный конфиг Antigravity Full Pack v7.6: 337 адаптированных скиллов в 2-уровневой архитектуре [69 Tier-1 + 268 Tier-2], 3-ступенчатый Decision-роутер скиллов, 5-слойная память + SQLite-граф знаний, 6 хуков безопасности, UltraCode v6.9 и MCP Code Mode).
+
+Выполни настройку под ключ по 5 шагам, строго проверяя каждый шаг выводом команд. Не трогай и не перезаписывай исходные файлы внутри `~/.claude/` — читай их только в режиме READ-ONLY.
+
+### Шаг 1. Распаковка и базовая установка
+1. Спроси у меня (или найди в `Downloads`) путь к распакованной папке `antigravity-full-pack-v7.6`.
+2. Запусти установщик из этой папки (он сам сделает бэкап текущего `~/.gemini` в `~/.gemini/backups/`):
+   - Windows (PowerShell): `Set-ExecutionPolicy Bypass -Scope Process -Force; .\install.ps1`
+   - macOS / Linux: `chmod +x install.sh && ./install.sh`
+3. Открой `~/.gemini/GEMINI.md` и замени `{{OWNER_NAME}}` / `{{OWNER_ROLE}}` на мои данные (спроси имя, роль, часовой пояс и стиль общения, если не знаешь).
+4. Если у меня есть `GOOGLE_API_KEY`, добавь его в `~/.gemini/.credentials.master.env` — это активирует облачную Stage 3 Decision-модель (`gemini-decision-1` через `jev_client.py --route gemini`).
+
+### Шаг 2. Импорт моих прошлых чатов и памяти (из Claude Code / VS Code / Hermes)
+1. Проверь папку `~/.claude/projects/` (если я раньше работал в Claude Code — там лежат сессии `*.jsonl`, `history.jsonl` и заметки `*/memory/*.md`).
+2. Скопируй мои текстовые заметки из `~/.claude/projects/*/memory/*.md` (кроме системных временных) в `~/.gemini/antigravity-bridge/memory/` (без перезаписи существующих файлов).
+3. Напиши небольшой локальный Python-скрипт (read-only к `~/.claude/`), который:
+   - соберёт мои прошлые диалоги в локальную SQLite FTS5-базу `~/.gemini/antigravity-bridge/state/past_chats.db` (таблица `messages`: `session_id, role, timestamp, text` с FTS5-индексом), чтобы Antigravity мог мгновенно искать по всей прошлой истории;
+   - вытащит из свежих чатов и `CLAUDE.md` ключевые проекты, постоянные правила/предпочтения и важные решения, и сохранит их как структурированные заметки через:
+     `python -B ~/.gemini/antigravity-bridge/bin/agy-bridge.py remember --type <project|feedback|reference> --slug <slug> --description "<1 строка>" --content "<факты>"`
+4. Прогони синхронизацию 5-слойной памяти, векторов и SQLite-графа знаний:
+   `python -B ~/.gemini/antigravity-bridge/bin/unified_memory_engine.py sync`
+   и проверь поиск:
+   `python -B ~/.gemini/antigravity-bridge/bin/agy-bridge.py recall "<тема моего проекта>"`
+   `python -B ~/.gemini/antigravity-bridge/bin/agy-bridge.py graph stats`
+
+### Шаг 3. Перенос моих личных скиллов и правил (если есть)
+1. Просканируй `~/.claude/skills/` (и при наличии `~/.claude/rules/`, `~/.claude/CLAUDE.md`).
+2. Покажи мне список моих собственных скиллов, которых ещё нет в `~/.gemini/config/skills/` и `~/.gemini/antigravity-bridge/skills/`.
+3. Скопируй выбранные личные скиллы в `~/.gemini/config/skills/<name>/` (не затирая скиллы из пака без моего согласия).
+4. Адаптируй внутри перенесённых `SKILL.md`:
+   - замени пути `~/.claude/skills/...` на `~/.gemini/config/skills/...`;
+   - проверь длину `description` в frontmatter каждого Tier-1 скилла (желательно <= 200 символов, чтобы укладываться в бюджет 20 000 токенов).
+5. Если в моём `CLAUDE.md` есть важные постоянные правила — аккуратно добавь их выжимкой в `~/.gemini/GEMINI.md` (держа файл <= 19 500 байт).
+6. Прогони проверку бюджетов и роутера:
+   `python -B ~/.gemini/antigravity-bridge/bin/rules_size_lint.py`
+   `python -B ~/.gemini/antigravity-bridge/bin/skill_router_head.py bench --local`
+
+### Шаг 4. Подключение подписки Claude / Codex (опционально)
+1. Если у меня есть активная подписка Claude Code CLI (`claude --version`), помоги подключить мой аккаунт в пул моста:
+   `python -B ~/.gemini/antigravity-bridge/bin/agy-bridge.py pool-login main`
+   (при ручном вводе `code#state` завершим через `agy-bridge.py pool-code main "<code#state>"`).
+2. Проверь статус подключённой подписки и сделай тестовый вызов:
+   `python -B ~/.gemini/antigravity-bridge/bin/agy-bridge.py pool-status --verify`
+   `python -B ~/.gemini/antigravity-bridge/bin/agy-bridge.py opus --mode text "Ответь одним словом: OK"`
+3. Если отдельной подписки нет — пропусти этот шаг: Antigravity и все 337 скиллов полноценно работают на моделях Gemini прямо из коробки.
+
+### Шаг 5. Финальная проверка здоровья всей системы
+Прогони подряд все 4 гейта и покажи мне сводку:
+1. `python -B ~/.gemini/antigravity-bridge/bin/agy-bridge.py health`
+2. `python -B ~/.gemini/antigravity-bridge/bin/rules_size_lint.py`
+3. `python -B ~/.gemini/antigravity-bridge/bin/hooks_selfcheck.py`
+4. `python -B ~/.gemini/antigravity-bridge/bin/agy-bridge.py route "разбери транскрипт встречи и выпиши задачи"`
+
+После этого скажи мне, чтобы я перезапустил Antigravity — и всё заработает!

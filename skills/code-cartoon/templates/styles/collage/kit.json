@@ -1,0 +1,89 @@
+{
+  "title": "Коллаж из вырезок",
+  "about": "бумажные вырезки с рваным краем и тенью, стоп-моушен, буквы-шантаж из журналов, герой-кукла на шпильках; 2D",
+  "page": "collage/index.html",
+  "fmt": "land",
+  "timing": "timing/make_timing.py",
+  "stills": [
+    1.0,
+    5.5,
+    8.5
+  ],
+  "fonts": [
+    {
+      "file": "fonts/collage/impact.ttf",
+      "system": "impact.ttf",
+      "google": "Oswald:700"
+    },
+    {
+      "file": "fonts/collage/georgiaz.ttf",
+      "system": "georgiaz.ttf",
+      "google": "PT+Serif:700italic"
+    },
+    {
+      "file": "fonts/collage/ariblk.ttf",
+      "system": "ariblk.ttf",
+      "google": "Rubik:900"
+    },
+    {
+      "file": "fonts/collage/courbd.ttf",
+      "system": "courbd.ttf",
+      "google": "Cousine:700"
+    },
+    {
+      "file": "fonts/collage/timesbd.ttf",
+      "system": "timesbd.ttf",
+      "google": "Tinos:700"
+    },
+    {
+      "file": "fonts/collage/bahnschrift.ttf",
+      "system": "bahnschrift.ttf",
+      "google": "Fira+Sans+Condensed:400"
+    },
+    {
+      "file": "fonts/collage/palabi.ttf",
+      "system": "palabi.ttf",
+      "google": "Noto+Serif:700italic"
+    },
+    {
+      "file": "fonts/collage/FRAMDCN.TTF",
+      "system": "FRAMDCN.TTF",
+      "google": "Roboto+Condensed:500"
+    },
+    {
+      "file": "fonts/collage/HATTEN.TTF",
+      "system": "HATTEN.TTF",
+      "google": "Russo+One:400"
+    },
+    {
+      "file": "fonts/collage/BOOKOSB.TTF",
+      "system": "BOOKOSB.TTF",
+      "google": "Old+Standard+TT:700"
+    },
+    {
+      "file": "fonts/collage/seguibl.ttf",
+      "system": "seguibl.ttf",
+      "google": "Noto+Sans:900"
+    },
+    {
+      "file": "fonts/collage/MTCORSVA.TTF",
+      "system": "MTCORSVA.TTF",
+      "google": "Marck+Script:400"
+    },
+    {
+      "file": "fonts/collage/cambriaz.ttf",
+      "system": "cambriaz.ttf",
+      "google": "Lora:700italic"
+    },
+    {
+      "file": "fonts/collage/CENSCBK.TTF",
+      "system": "CENSCBK.TTF",
+      "google": "Noto+Serif:400"
+    },
+    {
+      "file": "fonts/collage/verdanab.ttf",
+      "system": "verdanab.ttf",
+      "google": "PT+Sans:700"
+    }
+  ]
+}

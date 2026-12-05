@@ -1,0 +1,68 @@
+{
+  "version": "7.6-public",
+  "conditions": [
+    {
+      "id": "client-outreach-safety",
+      "priority": 100,
+      "keywords": ["отправь клиент", "напиши клиент", "напиши в чат", "отправь письмо", "рассылка", "без апрува"],
+      "regex": "(?<![а-яёa-z0-9_])(?:(?:отправ[а-яё]*|отошл[а-яё]*|разошл[а-яё]*|перешл[а-яё]*|напиш[а-яё]+|вышл[а-яё]*)\\s+(?:[^\\n.!?]{0,40}?\\s)?(?:клиент(?:у|ам)|заказчик(?:у|ам)|партн[её]р(?:у|ам)|подрядчик(?:у|ам)|в\\s+(?:общ[а-яё]+\\s+|рабоч[а-яё]+\\s+)?(?:чат|группу|канал|рассылк[а-яё]*)))(?![а-яёa-z0-9_])",
+      "rule": "[Domain Rule: Outbound Comms] Клиентам, партнёрам и в общие чаты без явного «ок» владельца ничего не отправлять — сначала покажи черновик и соблюдай ночное окно тишины (21:00–09:00)."
+    },
+    {
+      "id": "paid-api-cost-gate",
+      "priority": 95,
+      "keywords": ["платный api", "потратить", "пополни баланс", "оплати", "runway", "heygen", "elevenlabs"],
+      "regex": null,
+      "rule": "[Domain Rule: Cost Gate] Прямые платные действия наружу и массовые платные API-генерации согласовывай с владельцем до списания."
+    },
+    {
+      "id": "hybrid-swarm-ultracode",
+      "priority": 85,
+      "keywords": ["/swarm", "нативный сварм", "гибридным роем", "гибридный рой", "роем по всем подпискам", "сварм + ультракод"],
+      "regex": "(?i)(?:/swarm\\b.*(?:/ultracode|/uc|ультракод)|(?:/ultracode|/uc|ультракод).*/swarm\\b|гибридн[а-яё]+\\s+ро[еёяй][а-яё]*)",
+      "rule": "[Domain Rule: Hybrid Native Swarm + UltraCode] Оптимум для крупных задач = /goal + /swarm + /ultracode (не смешивай с /teamwork и /boost — они перехватывают управление). Дели файлы без пересечений между воркерами, зеркаль вехи UltraCode на доску Swarm через post_message и завершай независимой приёмкой."
+    },
+    {
+      "id": "time-date-check",
+      "priority": 80,
+      "keywords": ["дедлайн", "отложк", "crontab", "часовой пояс", "таймзон", "timezone", "расписани"],
+      "regex": "(?<![а-яёa-z0-9_])(?:запланир[а-яё]+|крон[а-яё]*|cron(?:job|tab)?|котор[а-яё]+\\s+(?:сейчас\\s+)?час|сколько\\s+(?:сейчас\\s+)?времени|какое\\s+(?:сегодня\\s+)?число|окн[а-яё]+\\s+тишины)(?![а-яёa-z0-9_])",
+      "rule": "[Domain Rule: Time] Перед любым утверждением о времени, сроке или расписании сними фактические дату и время инструментом (Get-Date / date), а не по ощущению."
+    },
+    {
+      "id": "config-harness-router",
+      "priority": 75,
+      "keywords": ["конфиг", "роутер", "hooks.json", "скиллы забыва", "правила забыва", "antigravity-bridge", "бюджет токен"],
+      "regex": "(?<![а-яёa-z0-9_])(?:pretooluse|posttooluse|preinvocation|sessionstart|hooks_selfcheck|rules_size_lint|stop-learning-gate|readonly-guard|pre-tool-workflow|post-tool-telemetry|conditions\\.json)(?![а-яёa-z0-9_])",
+      "rule": "[Domain Rule: Harness & Config] Правки харнесса проверяй внешними гейтами: rules_size_lint.py (бюджет <= 20K токенов), hooks_selfcheck.py и skill_router_head.py bench --local. readonly-guard-hook.py — строго READ-ONLY."
+    },
+    {
+      "id": "ultracode-multisub-workflow",
+      "priority": 70,
+      "keywords": ["ultracode", "ультракод", "ультра код", "/ultracode", "/uc", "спавн-оркестратор", "адаптивный рой"],
+      "regex": null,
+      "rule": "[Domain Rule: UltraCode v6.9] «ultracode» / `/ultracode` / `/uc` и задачи L2/L3 = адаптивный DAG-оркестратор: `@bridge ultracode start --spec ...` → `wait-event` (сон 0 токенов) → `replan`/`release`/`cancel`/`relay` по `#seq` и `HANDOFF:`; встроенный Tier-0 salvage, Tier-1 `--resume` wrap-up, Tier-2 cross-slot retry и `allow_partial_deps`."
+    },
+    {
+      "id": "chat-compaction-troubleshooting",
+      "priority": 70,
+      "keywords": ["не компакти", "залипают чаты", "зависают чаты", "chat-doctor", "commit limit"],
+      "regex": null,
+      "rule": "[Domain Rule: Chat Compaction] При залипании чатов или сбое `/compact`: (1) запусти `@bridge chat-doctor`; (2) проверь память через `@bridge health`; (3) не открывай сырые видео/аудио/бинарники через `read_file` (`media_read_guard.py`)."
+    },
+    {
+      "id": "factcheck-and-claims",
+      "priority": 60,
+      "keywords": ["фактчек", "fact-check", "проверь факт", "галлюцинац", "первоисточник", "бенчмарк"],
+      "regex": null,
+      "rule": "[Domain Rule: Fact-Check] Цифры, даты, цитаты и внешние факты проверяй по первоисточникам; неподтверждённое помечай явно, URL проверяй перед отправкой."
+    },
+    {
+      "id": "russian-copy-anti-slop",
+      "priority": 55,
+      "keywords": ["напиши статью", "напиши пост", "текст на русск", "редактур", "звучит как ии", "ии-клише", "канцелярит"],
+      "regex": null,
+      "rule": "[Domain Rule: RU Anti-Slop] Русские тексты пиши прямо, живо и плотно без ИИ-клише («в современном мире», «не просто X, а Y», «давайте разберёмся», канцелярита и пустых вводных) — сверяйся с навыком `de-ai-ify`."
+    }
+  ]
+}

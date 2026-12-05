@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "project": {
+    "id": "synthetic-station-example",
+    "profile": "microdrama",
+    "title": "Synthetic station example - not executed",
+    "aspect": "9:16",
+    "created_at": "2026-10-08T00:00:00+00:00",
+    "cancelled": false,
+    "bible_path": "production/cast/story-bible.json"
+  },
+  "cast": [
+    {
+      "id": "ada",
+      "name": "Ada",
+      "voice_passport_id": "ada-voice",
+      "appearance": "Fictional adult woman, short dark hair, asymmetrical brows",
+      "wardrobe": "Plain charcoal wool coat and cream blouse",
+      "acting": "Grounded posture; checks the signal with focused concern. Speaks directly, without theatrical whisper. Hands stay busy holding the timetable.",
+      "approved": false,
+      "references": [
+        {
+          "path": "assets/ada-identity.png",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "role": "identity_reference_placeholder"
+        }
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "id": "station",
+      "name": "Fictional rural station",
+      "map": "Platform runs left to right. Signal mast is frame-right; station door is frame-left. Ada stands two metres left of the signal.",
+      "axis": "Camera stays on the station-building side of the platform; Ada looks frame-right toward the signal.",
+      "lighting": "One warm platform lamp above frame-left; cool overcast dusk fill. Shadows extend to frame-right.",
+      "materials": "Wet timber platform, painted steel signal mast, worn brick wall",
+      "approved": false,
+      "references": [
+        {
+          "path": "assets/station-map.png",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "role": "geography_reference_placeholder"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "id": "ada-voice",
+      "provider": "runway",
+      "model": "REPLACE_WITH_OBSERVED_MODEL",
+      "voice_id": "ada-fictional-vocal-profile-v1",
+      "settings": {},
+      "delivery_prompt": "Natural adult female voice, medium-low chest register, clear Russian, steady conversational rhythm. Concern changes intention, not vocal identity.",
+      "pronunciation": {},
+      "consistency_evidence": "",
+      "approved": false,
+      "references": []
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "line-01",
+      "speaker_id": "ada",
+      "voice_passport_id": "ada-voice",
+      "text": "Подождите. Я проверю сигнал."
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-01",
+      "cast_ids": [
+        "ada"
+      ],
+      "location_id": "station",
+      "dialogue_ids": [
+        "line-01"
+      ],
+      "durations": {
+        "planned_s": 12,
+        "generated_s": null,
+        "edit_in_s": 0,
+        "edit_out_s": null
+      },
+      "prompt_sections": {
+        "scene_context": "Ada notices a red signal before departure and decides to inspect it. One visible character. The beat is her decision, not an exposition monologue.",
+        "first_frame": "Ada is already visible beside the timetable, frame-left. The signal mast is in the right background; both feet touch the wet platform.",
+        "format_mode": "One continuous medium-wide take; no unmotivated cuts.",
+        "optics": "Natural 47-degree field of view, camera approximately four metres from Ada, readable signal in background.",
+        "camera": "A restrained lateral track follows her first two steps toward the signal without crossing the platform axis.",
+        "action_timing": "0-2s: she checks the red signal. 2-5s: she delivers line-01 once. 5-9s: she folds the timetable and takes two purposeful steps. 9-12s: she stops beside the mast and looks up; retain active breathing, no frozen frame.",
+        "physics": "Feet plant with weight on wet boards, coat moves with her stride, timetable bends only at the fold. Signal mast remains rigid.",
+        "sound": "Light wind and distant stationary locomotive hum; two footfalls on timber. Duck ambience during dialogue; no unrelated voices.",
+        "music_policy": "No generated music or score. Preserve separate ambience for later editing.",
+        "style": "Restrained natural photoreal cinema; cool dusk and one warm practical lamp; fine texture, no decorative glow.",
+        "quality": "Stable facial features and hands; legible body action; no added captions, no duplicated person, no abrupt lens change.",
+        "constraints": "Keep the signal on frame-right and red throughout. Ada retains the same coat and timetable. Her mouth is still outside the exact scripted line."
+      },
+      "continuity": {
+        "before": {
+          "ada.coat": "charcoal, damp hem",
+          "ada.timetable": "open",
+          "signal.light": "red"
+        },
+        "after": {
+          "ada.coat": "charcoal, damp hem",
+          "ada.timetable": "folded",
+          "signal.light": "red"
+        },
+        "changes": [
+          {
+            "key": "ada.timetable",
+            "from": "open",
+            "to": "folded",
+            "phase": "within",
+            "reason": "Ada folds it before approaching the mast."
+          }
+        ]
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "id": "shot-01-video",
+      "stage": "video",
+      "shot_id": "shot-01",
+      "route": {
+        "capability_id": "OBSERVE_AND_ADD_CAPABILITY",
+        "provider": "runway",
+        "model": "REPLACE_WITH_OBSERVED_MODEL",
+        "mode": "unlimited_ui",
+        "tool": "REPLACE_WITH_OBSERVED_TOOL"
+      },
+      "estimate": {
+        "unit": "runway_credit",
+        "max_amount": 0
+      },
+      "max_attempts": 2,
+      "retry_authorizations": []
+    }
+  ],
+  "capabilities": [],
+  "budget": {
+    "approved": false,
+    "approval_evidence": "",
+    "limits": {
+      "runway_credit": 0
+    }
+  },
+  "receipts": [],
+  "cost_ledger": [],
+  "edit_manifest": null,
+  "qa_receipts": [],
+  "example_notice": "Fictional filled contract only. No media, provider availability, consent, approval, charges or generated results are evidenced here. Replace placeholders with observed facts."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "claude-bridge",
+  "version": "1.0.0-public",
+  "description": "Portable skill routing, subagents, and quality-gate hooks for Antigravity 2.0."
+}

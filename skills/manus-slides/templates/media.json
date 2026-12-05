@@ -1,0 +1,12 @@
+{
+  "input": "draft.pptx",
+  "output": "embedded-v1.pptx",
+  "slide_ids": {"cover": 1, "demo": 2},
+  "media": [{
+    "id": "example-film", "slide_id": "demo", "path": "media/film.mp4",
+    "sha256": "REPLACE_WITH_VERIFIED_SHA256",
+    "left": 70, "top": 140, "width": 180, "height": 320,
+    "poster_ms": 1000, "alt": "Нажмите для воспроизведения"
+  }],
+  "shows": [{"name": "Полная версия", "slide_ids": ["cover", "demo"]}]
+}

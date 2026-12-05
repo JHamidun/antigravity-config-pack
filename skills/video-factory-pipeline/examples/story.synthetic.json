@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "project_id": "synthetic-station-example",
+  "production_path": "../../video-generation/examples/production.synthetic.json",
+  "author": "Synthetic example author, not a real approval",
+  "mode": "original",
+  "anchors": [
+    {
+      "id": "synthetic-scene",
+      "path": "../../video-generation/examples/production.synthetic.json",
+      "sha256": "cfd0418142698a31ffab87841cf5ffd97fac62fb41afaadea04db99b048a5064",
+      "locator": "/shots/0/prompt_sections/scene_context",
+      "excerpt": "Ada notices a red signal before departure and decides to inspect it."
+    }
+  ],
+  "facts": [
+    {
+      "id": "red-signal",
+      "kind": "source",
+      "statement": "Ada sees a red signal and decides to inspect it before departure.",
+      "anchor_ids": [
+        "synthetic-scene"
+      ],
+      "reason": ""
+    }
+  ],
+  "beats": [
+    {
+      "id": "inspect",
+      "fact_ids": [
+        "red-signal"
+      ],
+      "causes": [],
+      "choice": "Inspect the signal before departure",
+      "consequence": "Ada approaches the mast; departure is delayed."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "platform",
+      "beat_ids": [
+        "inspect"
+      ],
+      "location_id": "station"
+    }
+  ],
+  "shot_links": [
+    {
+      "shot_id": "shot-01",
+      "scene_id": "platform",
+      "beat_ids": [
+        "inspect"
+      ]
+    }
+  ],
+  "omissions": [],
+  "constraints": [
+    {
+      "id": "exact-line",
+      "pointer": "/dialogue/0/text",
+      "expected": "Подождите. Я проверю сигнал.",
+      "reason": "Preserve the authored exact line."
+    },
+    {
+      "id": "warm-practical",
+      "pointer": "/locations/0/lighting",
+      "expected": "One warm platform lamp above frame-left; cool overcast dusk fill. Shadows extend to frame-right.",
+      "reason": "Preserve declared warm practical and cool dusk fill."
+    }
+  ],
+  "events": [
+    {
+      "id": "speak",
+      "shot_id": "shot-01",
+      "at_s": 2,
+      "description": "Ada starts the exact line."
+    },
+    {
+      "id": "fold",
+      "shot_id": "shot-01",
+      "at_s": 5,
+      "description": "Ada folds the timetable after the line."
+    }
+  ],
+  "event_order": [
+    {
+      "before": "speak",
+      "after": "fold",
+      "reason": "Preserve script action order."
+    }
+  ],
+  "dialogue_exceptions": [],
+  "episode": {
+    "id": "episode-01",
+    "sequence": 1,
+    "before": {
+      "timetable": "open",
+      "signal": "red"
+    },
+    "after": {
+      "timetable": "folded",
+      "signal": "red"
+    },
+    "state_changes": [
+      {
+        "key": "timetable",
+        "from": "open",
+        "to": "folded",
+        "beat_id": "inspect"
+      }
+    ],
+    "previous_snapshot": null
+  },
+  "example_notice": "Draft shape only. The existing synthetic production document is the illustrative source, not a book or verified adaptation. Real projects must pin their actual script/edition. Placeholder references, missing live capability and pending independent review intentionally block readiness/execution."
+}

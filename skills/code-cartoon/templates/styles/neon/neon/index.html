@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8">
+<!-- Neon style page (WebGL2 + software 2D layers, no three.js). Render contract (render/render.py, render/still.py):
+     canvas#cv, window.renderAt(t) — synchronous, deterministic; light states on twos, the camera truck 4.5–5.5 s on ones;
+     window.__ready === true after the first frame, window.__failed on a script error, window.CUES, global TIMING,
+     window.frameKey(t). The page starts from a module script, so render/pagekit.py serves it over http with the GPU flags.
+     Query: ?fmt=land (16:9 only in this test); look overrides for tuning: ?gainE=13&spill=0.55&amb=0.034&bloomK=0.22 ... -->
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#root{position:relative;width:100%;height:100%;overflow:hidden}
+canvas#cv{position:absolute;inset:0;display:block}
+</style>
+</head><body>
+<div id="root" data-composition-id="main" data-start="0" data-fps="24"><canvas id="cv"></canvas></div>
+<script>
+(function () {
+  const fail = msg => { window.__pageError = window.__pageError || msg; window.__failed = true; console.error('Uncaught page error: ' + msg); };
+  window.addEventListener('error', e => fail(`${e.message} (${(e.filename || '').split('/').pop()}:${e.lineno})`));
+  window.addEventListener('unhandledrejection', e => fail('unhandled rejection: ' + (e.reason && e.reason.message || e.reason)));
+  window.__fail = fail;
+  const Q = new URLSearchParams(location.search);
+  window.QS = Q;
+  window.FMT = Q.get('fmt') || 'land';
+  window.CW = FMT === 'port' ? 1080 : 1920; window.CH = FMT === 'port' ? 1920 : 1080;
+  const cv = document.getElementById('cv'); cv.width = CW; cv.height = CH; cv.style.width = CW + 'px'; cv.style.height = CH + 'px';
+})();
+</script>
+<script src="../timing/timing.js"></script>
+<script src="../engine/core.js"></script>
+<script src="../engine/pencil.js"></script>
+<script src="glyphs.js"></script>
+<script src="tubes.js"></script>
+<script src="hero_neon.js"></script>
+<script src="gl.js"></script>
+<script src="scenes.js"></script>
+<script>
+(function () {
+  const root = document.getElementById('root'); root.dataset.width = CW; root.dataset.height = CH; root.dataset.duration = TIMING.duration;
+  window.addEventListener('hf-seek', e => window.__ready && window.renderAt(e.detail.time));
+})();
+</script>
+<script type="module" src="main.js" onerror="console.error('scenes file not found or a module failed to load: main.js'); window.__fail('module load failed')"></script>
+</body></html>

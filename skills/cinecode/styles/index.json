@@ -1,0 +1,1706 @@
+{
+ "source": "https://github.com/lemomo-ai/lemo-opuscar",
+ "commit": "d33bdea74eeecde3922b0fbad227f0d3dc7afe75",
+ "licence": "Mixed: original pinned recipes retain MIT (styles/LICENSE-lemo-opuscar); new lemo-opuscar Markdown is CC-BY-NC-4.0 (references/lemo-opuscar/LICENSE-upstream.txt)",
+ "note": "Style recipes by LemoLab. Section 10 (Engine) describes their demo engine, not part of this kit. Entries with \"source\": \"cinecode\" are the kit's own recipes (no poster); styles/aliases.json maps the names people use (\"vox\", \"ghibli\") to recipes.",
+ "styles": [
+  {
+   "id": "archive-lighttable",
+   "name": "Archive Light Table",
+   "category": "Evidence Films",
+   "base": "cinematic-realistic",
+   "essence": "Real archive objects (glass negatives, slides, letters, telegrams, clippings, drawings) lie on a cool, backlit light table. A loupe comes down on one of them, and inside the glass the object comes alive: a negative turns positive, a line of type lights up, a number lifts off the page, a photograph opens into depth. Precise catalogue numbers, dates and readings are pinned to the objects. Clean, modern and quiet, with no vintage filter.",
+   "uses": [
+    "Brand history & anniversaries",
+    "Documentary & archive explainers",
+    "Museum & collection stories"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/archive-lighttable/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/archive-lighttable"
+  },
+  {
+   "id": "art-deco",
+   "name": "Art Deco",
+   "category": "Graphic & Type",
+   "base": "glossy-commercial",
+   "essence": "Black lacquer, engraved gold line and airbrushed geometry: a 1930s poster that moves. Every composition has a centre axis, transitions open or close along it, and light arrives as bulbs switching on one by one.",
+   "uses": [
+    "Luxury & hospitality",
+    "Galas",
+    "Invitations"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/art-deco/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/art-deco"
+  },
+  {
+   "id": "ascii-crt",
+   "name": "ASCII / CRT Terminal",
+   "category": "Graphic & Type",
+   "base": "retro-synthwave-vhs",
+   "essence": "Everything on screen is a real character on a monospace grid, lit by the phosphor of an old monochrome CRT.",
+   "uses": [
+    "Developer tools",
+    "Sci-fi",
+    "Tech brands"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/ascii-crt/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/ascii-crt"
+  },
+  {
+   "id": "backrooms",
+   "name": "Liminal Found Footage",
+   "category": "Cinema & Eras",
+   "base": "cinematic-realistic",
+   "essence": "Camcorder tapes recovered from empty, endless, fluorescent-lit spaces. Rules instead of monsters.",
+   "uses": [
+    "Horror",
+    "Mystery & ARG",
+    "Game teasers"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/backrooms/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/backrooms"
+  },
+  {
+   "id": "blueprint",
+   "name": "Blueprint",
+   "category": "Graphic & Type",
+   "base": "handmade-ink",
+   "essence": "Engineering drawings that come alive on a sheet of cyanotype paper: white technical line work on Prussian blue, drawn in drafting order, with annotations that move.",
+   "uses": [
+    "Engineering",
+    "Hardware launches",
+    "Tech explainers"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/blueprint/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/blueprint"
+  },
+  {
+   "id": "brick-toy",
+   "name": "Brick Toy",
+   "category": "Materials & 3D",
+   "base": "claymation",
+   "essence": "Stop-motion toy-brick films shot like macro photography on a real desk: a world built from interlocking plastic bricks with round studs, animated a pose at a time.",
+   "uses": [
+    "Toys & kids",
+    "Product builds",
+    "Space"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/brick-toy/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/brick-toy"
+  },
+  {
+   "id": "briefing-board",
+   "name": "Engineering Briefing Board",
+   "category": "Evidence Films",
+   "base": "papercut-collage",
+   "essence": "One real whiteboard wall, filmed: window light on enamel, ghosts of erased marker, frame and tray. Cut-out photographs of real things land on it with weight; tags, magnets, a ruler and stamps are pinned to it; marker ink draws itself in three colours with fixed meanings. The camera rides the lines from fact to fact and only at the end pulls back to show the whole briefing.",
+   "uses": [
+    "Engineering decisions",
+    "Option comparisons",
+    "Briefings & explainers"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/briefing-board/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/briefing-board"
+  },
+  {
+   "id": "cel-anime-80s",
+   "name": "80s Cel Anime",
+   "category": "Cartoon & Anime",
+   "base": "anime-cel",
+   "essence": "Hand-painted cel animation from the golden age of Japanese OVAs, re-created in code: flat two-tone cels over airbrushed backgrounds, backlit neon, limited-animation timing, played back as a late-80s videotape on a CRT television.",
+   "uses": [
+    "Music videos",
+    "Game trailers",
+    "Nostalgia"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/cel-anime-80s/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/cel-anime-80s"
+  },
+  {
+   "id": "crayon-book",
+   "name": "Crayon Picture Book",
+   "category": "Hand-drawn & Painting",
+   "base": "pastel-storybook",
+   "essence": "A picture-book page drawn live in wax crayon on toothy paper, with a watercolour wash that reveals what the crayon was hiding.",
+   "uses": [
+    "Picture books",
+    "Bedtime stories",
+    "Kids' learning"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/crayon-book/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/crayon-book"
+  },
+  {
+   "id": "dark-keynote",
+   "name": "Dark Tech Keynote",
+   "category": "Information & Keynote",
+   "base": "glossy-commercial",
+   "essence": "A software launch film where the interface itself is the star: near-black gradient, hairline grid, soft light, one brand accent, and UI that moves with snap-grid precision. Light reveals, one giant number, and a sound design that is as ordered as the pixels.",
+   "uses": [
+    "Product launches",
+    "SaaS",
+    "Keynotes"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/dark-keynote/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/dark-keynote"
+  },
+  {
+   "id": "data-physical",
+   "name": "Data Physicalization",
+   "category": "Evidence Films",
+   "base": "glossy-commercial",
+   "essence": "Real statistics built as real objects: every unit is a countable piece of material (a plate, a block, a coin, a bar) stacked to exact scale on a crafted base, shot like a product in a studio — soft key, long shadows, shallow depth of field, physically based materials. The camera reads a number at the edge of one plate, follows the data as it grows, and pulls back until the chart is an installation.",
+   "uses": [
+    "Annual reports & ESG",
+    "Investor communications",
+    "Energy & climate statistics"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/data-physical/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/data-physical"
+  },
+  {
+   "id": "dataviz",
+   "name": "Data Storytelling",
+   "category": "Information & Keynote",
+   "base": "glossy-commercial",
+   "essence": "A chart that tells a story: real data, drawn mark by mark on cream paper by a red–blue pencil, with handwritten notes pinned to the numbers. The chart itself is the camera, the rhythm and the plot.",
+   "uses": [
+    "Data journalism",
+    "Reports",
+    "Climate & science"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/dataviz/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/dataviz"
+  },
+  {
+   "id": "engraving",
+   "name": "Copperplate Engraving",
+   "category": "Print & Printmaking",
+   "base": "handmade-ink",
+   "essence": "An intaglio plate that engraves itself: a burin cuts swelling lines into copper, a proof is pulled, and the figure builds up — outline, hatching, cross-hatching — until engraved lettering, magnified details and a hand-laid wash make a finished plate.",
+   "uses": [
+    "Museum labels",
+    "Science explainers",
+    "Brand heritage"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/engraving/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/engraving"
+  },
+  {
+   "id": "game-show",
+   "name": "Game Show Flat",
+   "category": "Games",
+   "base": "retro-synthwave-vhs",
+   "essence": "A rhythm-game variety show in flat vector: toy-like mascots with thick ink outlines on candy-coloured stripes and sunbursts, every hit landing on a fixed tempo grid, call-and-response patterns, and a judgement word when each round is won.",
+   "uses": [
+    "Tech timelines",
+    "Year in review",
+    "Variety shows"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/game-show/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/game-show"
+  },
+  {
+   "id": "glass-product",
+   "name": "Glass Product Render",
+   "category": "Materials & 3D",
+   "base": "glossy-commercial",
+   "essence": "Launch-film product rendering in transparent and frosted glass: a dark-field studio, strip-light sweeps, dispersion, caustics, light travelling inside the object, slow exploded views that snap shut on a downbeat.",
+   "uses": [
+    "Product launches",
+    "Consumer tech",
+    "Beauty"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/glass-product/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/glass-product"
+  },
+  {
+   "id": "halftone-dossier",
+   "name": "Halftone Dossier",
+   "category": "Print & Printmaking",
+   "base": "handmade-ink",
+   "essence": "A retro print case file: cream archive paper, overprinted halftone dots in a few flat inks, huge heavy headlines with misregistered shadows, rubber stamps that slam, and thick-outlined characters. The film is a file that is read out one exhibit at a time.",
+   "uses": [
+    "Humour",
+    "Pet content",
+    "Social shorts"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/halftone-dossier/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/halftone-dossier"
+  },
+  {
+   "id": "hd-2d",
+   "name": "HD-2D",
+   "category": "Games",
+   "base": "claymation",
+   "essence": "Hand-made pixel sprites standing like paper cut-outs inside a lit, fogged, fully 3D diorama, shot from a high three-quarter angle through a tilt-shift lens: a toy world where every lamp throws a real shadow.",
+   "uses": [
+    "Game trailers",
+    "Fantasy",
+    "Story films"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/hd-2d/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/hd-2d"
+  },
+  {
+   "id": "hologram-hud",
+   "name": "Sci-fi Hologram HUD",
+   "category": "Information & Keynote",
+   "base": "retro-synthwave-vhs",
+   "essence": "An object is scanned into a glowing wireframe. Target boxes lock onto its parts; each opens in a local exploded view, a leader pulls out, and its number rolls from garbage glyphs into the real value. It may light up, once, into a solid hologram.",
+   "uses": [
+    "Product spec walkthroughs",
+    "Launch & crowdfunding videos",
+    "Trade-show screens"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/hologram-hud/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/hologram-hud"
+  },
+  {
+   "id": "impasto",
+   "name": "Impasto Oil Painting",
+   "category": "Hand-drawn & Painting",
+   "base": "handmade-ink",
+   "essence": "Thick oil paint laid with a palette knife: big, flat, sharp-edged planes of colour, raked by light so every ridge of paint shows. Clarity first: value structure before texture, hard edges at the focus, calm planes everywhere else.",
+   "uses": [
+    "Music videos",
+    "Art & culture",
+    "Emotional ads"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/impasto/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/impasto"
+  },
+  {
+   "id": "ink-wash",
+   "name": "Chinese Ink Wash",
+   "category": "Hand-drawn & Painting",
+   "base": "handmade-ink",
+   "essence": "Xieyi ink painting on rice paper, animated: blank paper is space, one brushstroke is a mountain, a wave, a gesture or a cut.",
+   "uses": [
+    "Wuxia",
+    "Cultural brands",
+    "Poetry"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/ink-wash/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/ink-wash"
+  },
+  {
+   "id": "iso-infographic",
+   "name": "Isometric Infographic",
+   "category": "Information & Keynote",
+   "base": "glossy-commercial",
+   "essence": "A system diagram comes alive: an isometric diorama of flat three-tone blocks, thin ink labels and Isotype numbers, where things open up to show their insides and the numbers are drawn, not stated.",
+   "uses": [
+    "Process explainers",
+    "Supply chains",
+    "Annual reports"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/iso-infographic/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/iso-infographic"
+  },
+  {
+   "id": "lidar-survey",
+   "name": "LiDAR Survey",
+   "category": "Evidence Films",
+   "base": "retro-synthwave-vhs",
+   "essence": "Real airborne laser points of a real place, floating in the dark as a measured cloud; a scan line or a cutting plane passes through them and the points condense into a solid, raking-lit surface, which is then measured with hairline instruments. One designed camera move carries the whole film: the cloud is something you fly through, not a picture you look at.",
+   "uses": [
+    "Archaeology & heritage",
+    "Forestry & environment",
+    "Infrastructure & site surveys"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/lidar-survey/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/lidar-survey"
+  },
+  {
+   "id": "living-screencast",
+   "name": "Living Screencast",
+   "category": "Information & Keynote",
+   "base": "glossy-commercial",
+   "essence": "A product walkthrough that looks like a real screen recording, where a low-resolution mascot lives inside a high-resolution interface and acts out what the software is doing.",
+   "uses": [
+    "Product tutorials",
+    "Feature launches",
+    "Onboarding"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/living-screencast/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/living-screencast"
+  },
+  {
+   "id": "lowpoly-island",
+   "name": "Low-poly Isometric Island",
+   "category": "Materials & 3D",
+   "base": "pastel-storybook",
+   "essence": "A tiny faceted world seen through an orthographic isometric lens: everything is a geometric block, and everything that appears arrives with a bounce and a note.",
+   "uses": [
+    "Game trailers",
+    "World building",
+    "Calm content"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/lowpoly-island/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/lowpoly-island"
+  },
+  {
+   "id": "microgame",
+   "name": "Microgame Frenzy",
+   "category": "Games",
+   "base": "retro-synthwave-vhs",
+   "essence": "A rapid-fire party-game film: one command word, a few seconds, one action. Every microgame is drawn in a completely different art style, and the film keeps getting faster.",
+   "uses": [
+    "Game trailers",
+    "Onboarding",
+    "Social shorts"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/microgame/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/microgame"
+  },
+  {
+   "id": "microscope",
+   "name": "Microscope Story",
+   "category": "Evidence Films",
+   "base": "cinematic-realistic",
+   "essence": "Real, licence-clean microscopy of a real specimen, seen as it is, and one continuous change of scale that carries the viewer from the glass slide in the hand to a single cell. Focus breathes when the magnification changes, a focal plane sweeps when the camera lands, and every scale bar, field of view and reading comes from the image's own metadata.",
+   "uses": [
+    "Biomedicine & pathology",
+    "Materials & surface science",
+    "Skincare & cosmetic science"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/microscope/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/microscope"
+  },
+  {
+   "id": "midcentury-toon",
+   "name": "Mid-century Cartoon",
+   "category": "Cartoon & Anime",
+   "base": "papercut-collage",
+   "essence": "1950s flat colour and limited animation for \"follow along\" films: colour printed a few pixels off its broken ink line, bodies that hold still while hands do the work, abstract colour-block rooms, a calm classroom narrator, and a cool-jazz combo.",
+   "uses": [
+    "Product set-up guides",
+    "Help-centre explainers",
+    "How-to steps"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/midcentury-toon/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/midcentury-toon"
+  },
+  {
+   "id": "one-line",
+   "name": "One-line Drawing",
+   "category": "Hand-drawn & Painting",
+   "base": "handmade-ink",
+   "essence": "A single ink line that never leaves the paper. Everything on screen is that one line being drawn; scenes don't cut, they morph.",
+   "uses": [
+    "Brand stories",
+    "Life milestones",
+    "Minimal ads"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/one-line/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/one-line"
+  },
+  {
+   "id": "paper-lantern",
+   "name": "Paper-cut Lightbox",
+   "category": "East Asian Traditions",
+   "base": "papercut-collage",
+   "essence": "A layered paper-cut shadow box (纸雕灯) lit from behind: 6–9 sheets of cut card stacked in a shallow box, a warm light glowing through the paper, windows and moons burning through holes, soft shadows falling from each layer onto the next. The frame is the box; the camera is a macro lens inside a lamp.",
+   "uses": [
+    "Festivals",
+    "Gift brands",
+    "Cultural stories"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/paper-lantern/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/paper-lantern"
+  },
+  {
+   "id": "paper-popup",
+   "name": "Paper Pop-up Book",
+   "category": "Materials & 3D",
+   "base": "papercut-collage",
+   "essence": "A pop-up book on a real desk becomes a stage: flat cut-paper actors with white borders perform in front of paper sets that spring up from the page, under real lamp light and a real macro lens.",
+   "uses": [
+    "Children's books",
+    "Game trailers",
+    "Story films"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/paper-popup/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/paper-popup"
+  },
+  {
+   "id": "papercut-red",
+   "name": "Red Paper-cut",
+   "category": "East Asian Traditions",
+   "base": "papercut-collage",
+   "essence": "Chinese window-flower paper-cuts brought to life: jointed red cut-outs on paper grounds, where the cut *is* the drawing and the holes are where the light gets in.",
+   "uses": [
+    "Lunar New Year",
+    "Festive greetings",
+    "Folk tales"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/papercut-red/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/papercut-red"
+  },
+  {
+   "id": "pictogram-motion",
+   "name": "Pictogram Motion",
+   "category": "Graphic & Type",
+   "base": "glossy-commercial",
+   "essence": "A beat-locked flash-card film built from three things only: a **square-grid \"core graphic\"** of circles, half-discs and tiny patterned cells whose rows slide past each other; **geometric pictograms** made of round-capped bars and a disc head; and **bold bilingual type** that slides up out of masks. Every cut lands on a drum hit.",
+   "uses": [
+    "Sports events",
+    "Visual identity",
+    "Event openers"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/pictogram-motion/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/pictogram-motion"
+  },
+  {
+   "id": "pixel-rpg",
+   "name": "16-bit Pixel RPG",
+   "category": "Games",
+   "base": "retro-synthwave-vhs",
+   "essence": "A short film that looks, sounds and *behaves* like a mid-90s console role-playing game: 320×180 pixels, a limited indexed palette, text boxes that type, menus, save files, chip music with echo.",
+   "uses": [
+    "Game trailers",
+    "Recaps",
+    "Nostalgia"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/pixel-rpg/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/pixel-rpg"
+  },
+  {
+   "id": "risograph",
+   "name": "Risograph Print",
+   "category": "Print & Printmaking",
+   "base": "handmade-ink",
+   "essence": "Animation that looks printed, frame by frame, on a stencil duplicator: two or three translucent spot inks overprinted on warm paper, halftone dots, ink grain, and plates that never quite line up.",
+   "uses": [
+    "Indie brands",
+    "Zines",
+    "Lifestyle"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/risograph/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/risograph"
+  },
+  {
+   "id": "rubber-hose",
+   "name": "1930s Rubber Hose Cartoon",
+   "category": "Cartoon & Anime",
+   "base": "anime-cel",
+   "essence": "Black-and-white hand-inked cartoons where every object is alive and swings to a hot jazz band.",
+   "uses": [
+    "Food & drink",
+    "Retro ads",
+    "Kids"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/rubber-hose/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/rubber-hose"
+  },
+  {
+   "id": "satellite-briefing",
+   "name": "Satellite Briefing",
+   "category": "Evidence Films",
+   "base": "cinematic-realistic",
+   "essence": "Real satellite imagery of a real place, graded down to an analyst's grey, with thin white measurement lines drawn on the ground: a lock-on reticle, outlines, a range line, one reading. One continuous zoom built from stacked imagery plates carries the viewer from orbit to the ground and back, and time can run inside one locked frame.",
+   "uses": [
+    "Climate & environment",
+    "Investigations & news explainers",
+    "Geography & history"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/satellite-briefing/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/satellite-briefing"
+  },
+  {
+   "id": "scifi-toon",
+   "name": "Sci-Fi Sitcom Toon",
+   "category": "Cartoon & Anime",
+   "base": "anime-cel",
+   "essence": "Adult-animation sci-fi sitcom: thick boiling outlines, flat colour, a duo whose reactions don't match, a glowing portal, and one palette per world.",
+   "uses": [
+    "Comedy",
+    "Tech brands",
+    "Social shorts"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/scifi-toon/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/scifi-toon"
+  },
+  {
+   "id": "shadow-puppet",
+   "name": "Shadow Puppetry",
+   "category": "East Asian Traditions",
+   "base": "papercut-collage",
+   "essence": "Chinese shadow theatre: translucent dyed-hide puppets, carved like lace, pressed against a cotton screen and lit from behind by oil lamps.",
+   "uses": [
+    "Myths & folklore",
+    "Heritage",
+    "Festivals"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/shadow-puppet/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/shadow-puppet"
+  },
+  {
+   "id": "silent-film",
+   "name": "1920s Silent Film",
+   "category": "Cinema & Eras",
+   "base": "cinematic-realistic",
+   "essence": "An engraved-illustration silent film projected in a picture house: ink line and silver wash, a 4:3 print that flickers and weaves between velvet curtains, intertitles instead of voices, and a cinema pianist who plays every beat.",
+   "uses": [
+    "Comedy",
+    "Retro brands",
+    "Silent storytelling"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/silent-film/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/silent-film"
+  },
+  {
+   "id": "silkscreen-poster",
+   "name": "Silkscreen Travel Poster",
+   "category": "Print & Printmaking",
+   "base": "papercut-collage",
+   "essence": "Opaque, hard-edged flat inks pulled one colour at a time through a screen: 4–6 inks per poster, stepped colour bands instead of gradients, thin paper-white gaps where the registration slips. Information is revealed the way the print is made: one layer, one beat.",
+   "uses": [
+    "Trail & destination guides",
+    "Tourism promos",
+    "Event posters"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/silkscreen-poster/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/silkscreen-poster"
+  },
+  {
+   "id": "spy-titles",
+   "name": "60s Spy Title Sequence",
+   "category": "Graphic & Type",
+   "base": "papercut-collage",
+   "essence": "A cut-paper, four-ink opening title sequence for a film that never existed: silhouettes move through sets built out of the credits themselves, every brass stab is a cut, and a title is assembled from the pieces.",
+   "uses": [
+    "Title sequences",
+    "Event openers",
+    "Trailers"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/spy-titles/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/spy-titles"
+  },
+  {
+   "id": "stained-glass",
+   "name": "Stained Glass",
+   "category": "Graphic & Type",
+   "base": "anime-cel",
+   "essence": "A medieval stained-glass window seen from inside a dark stone hall, alive only where the sun touches it: light is the clock, the camera and the story.",
+   "uses": [
+    "Legends",
+    "Heritage",
+    "Holiday stories"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/stained-glass/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/stained-glass"
+  },
+  {
+   "id": "swiss-motion",
+   "name": "Swiss Motion Graphics",
+   "category": "Graphic & Type",
+   "base": "glossy-commercial",
+   "essence": "International Typographic Style in motion: a modular grid, one typeface, one signal colour, and movement as exact as a printing press.",
+   "uses": [
+    "Brand identity",
+    "Events",
+    "Design education"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/swiss-motion/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/swiss-motion"
+  },
+  {
+   "id": "teardown",
+   "name": "Exploded Teardown",
+   "category": "Evidence Films",
+   "base": "glossy-commercial",
+   "essence": "A real product, built from its own engineering files (CAD, PCB layout, bill of materials), lit like a studio packshot and taken apart in front of the camera: the layers lift on one axis, the camera travels between them, every part is named with the numbers its files contain, and it closes again into one object.",
+   "uses": [
+    "Hardware launches",
+    "E-commerce product pages",
+    "Technical marketing & spec explainers"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/teardown/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/teardown"
+  },
+  {
+   "id": "tilt-shift",
+   "name": "Tilt-Shift Miniature",
+   "category": "Materials & 3D",
+   "base": "claymation",
+   "essence": "A real-looking place photographed from high above with a tilted lens and a time-lapse camera, so the whole world reads as a tabletop model.",
+   "uses": [
+    "City promos",
+    "Real estate",
+    "Transport"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/tilt-shift/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/tilt-shift"
+  },
+  {
+   "id": "ukiyoe",
+   "name": "Ukiyo-e",
+   "category": "East Asian Traditions",
+   "base": "handmade-ink",
+   "essence": "Edo-period woodblock prints brought to life: flat colour blocks, carved ink lines, bokashi skies, paper you can feel, and a camera that moves over the print like an unrolling handscroll.",
+   "uses": [
+    "Travel",
+    "Japanese culture",
+    "Poetry"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/ukiyoe/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/ukiyoe"
+  },
+  {
+   "id": "urban-sketch",
+   "name": "Urban Sketch · Pen & Wash",
+   "category": "Hand-drawn & Painting",
+   "base": "handmade-ink",
+   "essence": "A sketchbook page drawn on location: fine sepia fineliner lines that wobble, overshoot and never quite close, with loose transparent watercolour dropped on top. The colour sits slightly off the lines, spills over them, and dissolves into cream cold-press paper at the page edge.",
+   "uses": [
+    "City & travel",
+    "Architecture",
+    "Lifestyle brands"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/urban-sketch/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/urban-sketch"
+  },
+  {
+   "id": "vox-explainer",
+   "name": "Vox Explainer",
+   "category": "Evidence Films",
+   "base": "papercut-collage",
+   "essence": "A documentary \"why\" film made of paper: torn cards, cut-out archive photos and documents on a warm desk, a marker that circles the detail that matters, bold condensed type on paper strips, and a narrator who answers one question with one sourced fact per shot.",
+   "uses": [
+    "Explainers",
+    "News & current events",
+    "Brand history",
+    "YouTube essays"
+   ],
+   "poster": null,
+   "demo": null,
+   "source": "cinecode"
+  },
+  {
+   "id": "watercolor",
+   "name": "Watercolor Brush",
+   "category": "Hand-drawn & Painting",
+   "base": "pastel-storybook",
+   "essence": "A hand-painted journal page that paints itself: translucent brush strokes with dry-brush flying white on warm cotton paper, hand-written notes beside what is painted, nothing drawn with a vector line.",
+   "uses": [
+    "Nature documentary",
+    "Travel",
+    "Science explainers"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/watercolor/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/watercolor"
+  },
+  {
+   "id": "white-model",
+   "name": "Projection on White Model",
+   "category": "Evidence Films",
+   "base": "glossy-commercial",
+   "essence": "A pure white massing model of a real place stands on a plinth in a dark room, and a projector paints data onto it as light: one layer at a time, falling on the surfaces that face it, spilling a little past the plate. The model never changes; only the light on it does.",
+   "uses": [
+    "Urban planning & real estate",
+    "Exhibitions & showrooms",
+    "City data & history"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/white-model/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/white-model"
+  },
+  {
+   "id": "whiteboard",
+   "name": "Whiteboard Explainer",
+   "category": "Hand-drawn & Painting",
+   "base": "handmade-ink",
+   "essence": "An explainer drawn live on one glossy dry-erase board: single-line handwriting that is actually *written* stroke by stroke, floating markers with no hand, magnets that can move, an eraser that can rewind, and a camera that travels across the board instead of cutting.",
+   "uses": [
+    "Explainers",
+    "Online courses",
+    "Science"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/whiteboard/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/whiteboard"
+  },
+  {
+   "id": "woodcut",
+   "name": "Woodcut Print",
+   "category": "Print & Printmaking",
+   "base": "handmade-ink",
+   "essence": "A relief print that carves itself: every frame is a black wood block, and light only exists where a knife has cut it away. One colour at most, and only for the thing that burns.",
+   "uses": [
+    "Folk tales",
+    "Craft brands",
+    "Book trailers"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/woodcut/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/d33bdea74eeecde3922b0fbad227f0d3dc7afe75/styles/woodcut"
+  },
+  {
+   "id": "line-boil",
+   "name": "Line Boil",
+   "category": "Cartoon & Anime",
+   "base": "anime-cel",
+   "essence": "Hand-drawn cel animation that breathes: outlines tremble from drawing to drawing, poses hold on twos, fast moves stretch into one smear frame, and hand-drawn smoke, splashes and sparks sit on clean shapes.",
+   "uses": [
+    "Comedy shorts",
+    "Character gags",
+    "Playful brand films",
+    "Music videos"
+   ],
+   "poster": null,
+   "demo": null,
+   "source": "cinecode"
+  },
+  {
+   "id": "liquid-motion",
+   "name": "Liquid Motion",
+   "category": "Materials & 3D",
+   "base": "glossy-commercial",
+   "essence": "Shapes behave like thick glossy liquid: drops fall and squash, blobs merge with stretched necks and snap apart, a wave floods the frame as the transition, and the mark forms out of a single drop.",
+   "uses": [
+    "Logo stings",
+    "Drinks and food",
+    "Music videos",
+    "Loops"
+   ],
+   "poster": null,
+   "demo": null,
+   "source": "cinecode"
+  },
+  {
+   "id": "shape-morph",
+   "name": "Shape Morph Chain",
+   "category": "Graphic & Type",
+   "base": "glossy-commercial",
+   "essence": "One hero shape keeps becoming the next meaningful thing on the beat, through a simple bridge shape, its parts changing together, until it ends as the mark; the story is told by the outline.",
+   "uses": [
+    "Product stories",
+    "Brand values",
+    "Processes in steps",
+    "Loops"
+   ],
+   "poster": null,
+   "demo": null,
+   "source": "cinecode"
+  },
+  {
+   "id": "sticker-explainer",
+   "name": "Sticker Explainer",
+   "category": "Information & Keynote",
+   "base": "papercut-collage",
+   "essence": "A knowledge film on one huge calm canvas: cut-out photos with thick white borders like stickers, flat icons and exact charts, and one continuous camera gliding and zooming from fact to fact.",
+   "uses": [
+    "Science and economics explainers",
+    "How it works",
+    "Data stories",
+    "YouTube essays"
+   ],
+   "poster": null,
+   "demo": null,
+   "source": "cinecode"
+  },
+  {
+   "id": "variety-captions",
+   "name": "Variety Captions",
+   "category": "Graphic & Type",
+   "base": "glossy-commercial",
+   "essence": "Decorated, emotional captions from variety-show editing: fat rounded letters with layered outlines pop onto the footage with a bounce and a sound, and burst frames, sweat drops and sparkles comment on each moment.",
+   "uses": [
+    "Pet and life vlogs",
+    "Comedy edits",
+    "Interview highlights",
+    "Vertical shorts"
+   ],
+   "poster": null,
+   "demo": null,
+   "source": "cinecode"
+  },
+  {
+   "id": "visual-proof",
+   "name": "Visual Proof",
+   "category": "Information & Keynote",
+   "base": "cinematic-realistic",
+   "essence": "Mathematics and science built on screen from shapes: each quantity keeps its colour, the equation assembles out of the shapes it describes, one label at a time, the camera gliding with the thought.",
+   "uses": [
+    "Math and science explainers",
+    "Algorithms",
+    "Physics laws",
+    "Statistics explained"
+   ],
+   "poster": null,
+   "demo": null,
+   "source": "cinecode"
+  },
+  {
+   "id": "assembly-line-diagram",
+   "name": "Assembly-Line Diagram",
+   "category": "Line Diagrams",
+   "base": "handmade-ink",
+   "essence": "A process explained as a factory cut open in elevation: a silhouette (a body, a machine, a building, a city) is sliced like a doll's house into rooms on floors, each room a work station with a machine, a numbered plaque and tiny workers; coloured pipes carry the goods between them, and the colour of a pipe is the legend. The camera rides one piece of cargo through the whole line, and every station starts working the moment it arrives.",
+   "uses": [
+    "How a process works",
+    "Biology and medicine",
+    "Supply chains and pipelines"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/assembly-line-diagram/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/assembly-line-diagram",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/assembly-line-diagram.md"
+  },
+  {
+   "id": "bauhaus-shapes",
+   "name": "Bauhaus Shapes",
+   "category": "Graphic & Type",
+   "base": "glossy-commercial",
+   "essence": "An explainer told only with circles, squares, triangles, arcs and straight lines, set in opaque colour on a light, matte paper. Every shape is a quantity drawn to scale (area is the amount), the shapes are the characters, and type only names them. A thin construction grid lays out each scene before anything lands, and folds away when it is done.",
+   "uses": [
+    "Finance and economics explainers",
+    "Mechanisms and principles",
+    "Titles and chapter cards"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/bauhaus-shapes/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/bauhaus-shapes",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/bauhaus-shapes.md"
+  },
+  {
+   "id": "caption-news",
+   "name": "Caption News",
+   "category": "Edit & Documentary",
+   "base": "cinematic-realistic",
+   "essence": "Social-video news that reads with the sound off. Real footage, photos and the source document are the ground; huge captions are the lead actor, slammed in a chunk at a time with one keyword on a yellow block. Hard cuts on a music grid, numbers that roll, a source tag that slides in whenever a figure appears, and the original document highlighted on screen before its number is believed. 16:9, built for a feed.",
+   "uses": [
+    "Social news",
+    "Report explainers",
+    "Data shorts"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/caption-news/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/caption-news",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/caption-news.md"
+  },
+  {
+   "id": "chalkboard",
+   "name": "Chalkboard",
+   "category": "Sketch & Board",
+   "base": "handmade-ink",
+   "essence": "A real classroom blackboard on which chalk writes itself, stroke by stroke in true stroke order, with no hand, no chalk stick and no eraser in sight. One idea is taught the way a teacher does it: write what people think, wipe it with one pass, write what is true in the same place.",
+   "uses": [
+    "Word origins",
+    "Myth-busting",
+    "Lessons"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/chalkboard/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/chalkboard",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/chalkboard.md"
+  },
+  {
+   "id": "circuit-board",
+   "name": "Circuit Board",
+   "category": "Light & Lines",
+   "base": "retro-synthwave-vhs",
+   "essence": "The subject is drawn as a printed circuit board seen from straight above: the world is copper under green solder mask, routes are traces, places are pads, words are white silkscreen, and what flows (power, water, signals, goods) is light running along the copper. The camera rides that light and jumps between the scale of a map and the scale of a single component.",
+   "uses": [
+    "Energy",
+    "Supply chains",
+    "Devices"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/circuit-board/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/circuit-board",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/circuit-board.md"
+  },
+  {
+   "id": "city-symphony",
+   "name": "City Symphony",
+   "category": "Edit & Documentary",
+   "base": "cinematic-realistic",
+   "essence": "A city film cut like a piece of minimalist music: time-lapse turns traffic, crowds and clouds into rivers of light, the cuts get denser with the score's subdivisions, one thing is slowed almost to a stop, and the film ends on a hard cut to black on a downbeat. No narrator. The music carries it.",
+   "uses": [
+    "City films",
+    "Music montages",
+    "Openers"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/city-symphony/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/city-symphony",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/city-symphony.md"
+  },
+  {
+   "id": "colored-pencil",
+   "name": "Colored-Pencil Science Illustration",
+   "category": "Painting & Illustration",
+   "base": "handmade-ink",
+   "essence": "A real 3D cutaway world (ground, soil horizons, stones, buried structures, living things) redrawn every frame as a colored-pencil plate on toothed paper: four layers of pencil, a wobbling graphite contour, labels pencilled on cream paper tags. The camera can sink below the ground, and the drawing can be *drawn in* while you watch: horizons coloured in stroke by stroke, growing things drawn out from their base, fine lines spreading white over dark soil.",
+   "uses": [
+    "Natural-science cutaways",
+    "Picture-book explainers",
+    "Hidden structures and processes"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/colored-pencil/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/colored-pencil",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/colored-pencil.md"
+  },
+  {
+   "id": "comic-history",
+   "name": "Comic History Cartoon",
+   "category": "Cartoons",
+   "base": "anime-cel",
+   "essence": "Countries are paper puppets joined with brass split pins, standing on a map printed on paper; whoever takes a piece of land cuts a scrap of paper and slaps it onto the map. The whole film is one comic page on a table, a panel per moment, and the camera travels between the panels.",
+   "uses": [
+    "Territorial changes in history",
+    "Light explainers on geopolitics",
+    "Market share and turf-war stories"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/comic-history/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/comic-history",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/comic-history.md"
+  },
+  {
+   "id": "countdown",
+   "name": "Live Countdown Split-screen",
+   "category": "Edit & Documentary",
+   "base": "cinematic-realistic",
+   "essence": "An edit style, not a look. Real footage of one event with a known zero (a launch, a verdict, a final whistle, polls closing), shown in real time: screen time equals event time, a clock ticks every second, and the screen splits into more and more cells as the moment nears, every cell showing the same second. At zero the cells merge into one picture and the clock flips.",
+   "uses": [
+    "Launches",
+    "Countdowns",
+    "Live events"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/countdown/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/countdown",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/countdown.md"
+  },
+  {
+   "id": "crayon-world",
+   "name": "Crayon World 3D",
+   "category": "3D & Miniature",
+   "base": "claymation",
+   "essence": "A whole world built in 3D and redrawn in wax crayon, by a child's hand, twelve times a second, while a camera moves through it: real depth and parallax, a flight or a walk in first person, and every frame still a crayon drawing on the same sheet of paper.",
+   "uses": [
+    "Short stories",
+    "Tributes",
+    "Journeys"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/crayon-world/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/crayon-world",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/crayon-world.md"
+  },
+  {
+   "id": "dark-documentary",
+   "name": "Radar Sweep Documentary",
+   "category": "Instruments & Evidence",
+   "base": "cinematic-realistic",
+   "essence": "The world is black until a scan passes. A plane of light sweeps across terrain, machines and rooms; what it has touched lights up, then settles into echoes (contour lines, range rings, wireframe edges) that slowly fade. Facts arrive as instrument readings: thin titles, small monospaced type, gauges and timelines written on by the same scan, placed beside the thing they describe.",
+   "uses": [
+    "History of science and engineering",
+    "Archaeology, sites and reconstructions",
+    "Astronomy, deep space and survey"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/dark-documentary/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/dark-documentary",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/dark-documentary.md"
+  },
+  {
+   "id": "desktop-flythrough",
+   "name": "Tabletop App Flythrough",
+   "category": "Screens & Interfaces",
+   "base": "glossy-commercial",
+   "essence": "App screens and tools lie on a sunlit desk as printed paper cards; small pixel characters, popped up into voxel toys, carry the work from card to card, while one unbroken camera flies after them, whips between stops and finally pulls back over the whole desk.",
+   "uses": [
+    "App explainers",
+    "Workflows",
+    "Products"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/desktop-flythrough/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/desktop-flythrough",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/desktop-flythrough.md"
+  },
+  {
+   "id": "double-exposure",
+   "name": "Double Exposure",
+   "category": "Film & Tape",
+   "base": "cinematic-realistic",
+   "essence": "A silhouette is a window. A dark animal shape from the first exposure holds a second photograph, the place that animal carries with it, while the world outside the shape is where it is now. Monochrome photographs, warm lamps as the only colour, and a camera that moves the outline and the world inside it at different speeds, so the window and the place slide past each other.",
+   "uses": [
+    "Brand and city films",
+    "Documentary and series openings",
+    "Music video intros"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/double-exposure/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/double-exposure",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/double-exposure.md"
+  },
+  {
+   "id": "firefly-pointillism",
+   "name": "Firefly Pointillism",
+   "category": "Light & Lines",
+   "base": "retro-synthwave-vhs",
+   "essence": "Thousands of soft, breathing points of light on black make up the people, animals, grass, moon, rain and words. The points are never created or destroyed: they scatter, fly off and gather somewhere else as something new, and that is how this style tells a story. A moving pointillist painting, or a summer night of fireflies.",
+   "uses": [
+    "Picture-book stories",
+    "Many becoming one",
+    "Night and nature lyric"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/firefly-pointillism/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/firefly-pointillism",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/firefly-pointillism.md"
+  },
+  {
+   "id": "flat-space-explainer",
+   "name": "Scale Zoom Explainer",
+   "category": "Graphic & Type",
+   "base": "glossy-commercial",
+   "essence": "Solid flat shapes on a deep night-blue ground, each with one shade step and hard-edged ring \"glows\", drawn to true scale inside each frame, guided by a small character who is the camera's own lens. A continuous change of scale carries the viewer through orders of magnitude while a scale ribbon in the corner reads the field of view.",
+   "uses": [
+    "Science explainers",
+    "Scale and size",
+    "Classroom"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/flat-space-explainer/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/flat-space-explainer",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/flat-space-explainer.md"
+  },
+  {
+   "id": "flow-field",
+   "name": "Flow-field Wind Lines",
+   "category": "Light & Lines",
+   "base": "retro-synthwave-vhs",
+   "essence": "An invisible field — wind, current, traffic, any flow — made visible as thousands of thin ink streamlines engraved on warm paper, with darker strokes running along them at the local speed. The lines are computed from data or a physical model, never drawn by hand; they bend round coasts, mountains and objects, change colour as the magnitude crosses meaningful thresholds, and the camera travels over the printed world beneath them.",
+   "uses": [
+    "Storms, monsoons and other weather",
+    "Ocean currents and river floods",
+    "Any flow measured against a threshold"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/flow-field/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/flow-field",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/flow-field.md"
+  },
+  {
+   "id": "gilded-illumination",
+   "name": "Gilded Illumination",
+   "category": "Traditional Crafts",
+   "base": "papercut-collage",
+   "essence": "The whole frame is one gilded miniature painting, and the story happens inside it: flat mineral pigments inside firm ink outlines, white-lead highlights and dots, and real gold leaf (laid in squares, with seams, burnished) that only shines when a light inside the picture moves across it. No book, no page, no desk: the picture fills the screen edge to edge, and at the end it can be revealed as one whole painting inside its own border.",
+   "uses": [
+    "Fables and picture-book stories",
+    "Holiday and festival shorts",
+    "Brand and origin stories"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/gilded-illumination/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/gilded-illumination",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/gilded-illumination.md"
+  },
+  {
+   "id": "hardcore-info",
+   "name": "Line-Art Cutaway",
+   "category": "Line Diagrams",
+   "base": "handmade-ink",
+   "essence": "A real-sized object, modelled in 3D and traced live into a black-line technical drawing on warm white paper: it turns, comes apart, is cut open and is flown into, while numbered leaders, dimension lines and section hatching stay attached to its parts. One single accent colour belongs to the one path the film explains (a signal, a current, an airflow).",
+   "uses": [
+    "Hardware explainers",
+    "Product engineering",
+    "Science education"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/hardcore-info/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/hardcore-info",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/hardcore-info.md"
+  },
+  {
+   "id": "instruction-manual",
+   "name": "Instruction Manual Art",
+   "category": "Line Diagrams",
+   "base": "handmade-ink",
+   "essence": "The film is a printed assembly manual: one sheet of off-white paper, black line art in true isometric (45°), flat white parts, faceless people at real proportions, and the manual's own signs (step numbers, parts call-outs, dotted guide lines, flat arrows, magnifier circles, a do/don't box) telling the story. The view never turns; the camera only travels over the page.",
+   "uses": [
+    "Assembly and set-up guides",
+    "Safety instructions",
+    "Product onboarding"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/instruction-manual/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/instruction-manual",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/instruction-manual.md"
+  },
+  {
+   "id": "ipad-sketch",
+   "name": "Tablet Sketch Explainer",
+   "category": "Sketch & Board",
+   "base": "handmade-ink",
+   "essence": "The whole frame is a cream drawing canvas on a tablet, seen while someone draws and explains: grainy pencil lines go down first, flat colour blocks come after, shifted off the line and not quite filled, and the canvas itself is pinched, panned and turned between ideas.",
+   "uses": [
+    "Food & drink explainers",
+    "Craft and how-to",
+    "Lifestyle science"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/ipad-sketch/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/ipad-sketch",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/ipad-sketch.md"
+  },
+  {
+   "id": "isometric-picture-book",
+   "name": "Isometric People Scene",
+   "category": "3D & Miniature",
+   "base": "claymation",
+   "essence": "A calm explainer of an everyday rule, set in one real place drawn in true isometric with flat colour: small faceless people seen from behind do the thing in order, while serif type lands on the ground, character by character, as if painted there. Whatever hides the action (a roof, a wall) is cut away or lifts off like a paper flap. The order of movement is the explanation.",
+   "uses": [
+    "Everyday rules",
+    "Queues",
+    "Comparisons"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/isometric-picture-book/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/isometric-picture-book",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/isometric-picture-book.md"
+  },
+  {
+   "id": "kino-montage",
+   "name": "Constructivist Montage",
+   "category": "Edit & Documentary",
+   "base": "cinematic-realistic",
+   "essence": "Real archive footage, photographs and documents, printed as one ink-and-paper poster with a single red, and cut on a machine beat. Diagonal bands carry the type; windows cut along the axis hold the film; people are scissored out of photographs and stacked into structures; numbers count, documents are marked in red, and two images collide to make a third idea.",
+   "uses": [
+    "Industry histories",
+    "Milestones",
+    "Collective effort"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/kino-montage/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/kino-montage",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/kino-montage.md"
+  },
+  {
+   "id": "manga-panels",
+   "name": "Manga Panels",
+   "category": "Cartoons",
+   "base": "anime-cel",
+   "essence": "A black-and-white Japanese manga page that moves: G-pen ink, screentone dots, one spot colour, panels that open on the beat, sound effects slammed in letter by letter, and a camera that travels across the paper and through the gutters. The panel is the cut.",
+   "uses": [
+    "Music videos",
+    "Product launches",
+    "Anime openings"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/manga-panels/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/manga-panels",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/manga-panels.md"
+  },
+  {
+   "id": "map-explainer",
+   "name": "3D Map Explainer",
+   "category": "Data & Maps",
+   "base": "glossy-commercial",
+   "essence": "Real elevation and real imagery built into a three-dimensional map with the vertical exaggerated, lit by one warm, low sun; a sea coloured by its real depth; and over it a layer of data that glows, flows and lights up along true geography: routes, lanes, measurements, pillars. One camera falls from space into the place, flies over it, cuts it open, and climbs back out.",
+   "uses": [
+    "News and geopolitics",
+    "Energy, trade and shipping",
+    "Rivers, borders and terrain"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/map-explainer/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/map-explainer",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/map-explainer.md"
+  },
+  {
+   "id": "marker-paper",
+   "name": "Marker on Paper",
+   "category": "Sketch & Board",
+   "base": "handmade-ink",
+   "essence": "A pad of matte white paper and one bullet-tip permanent marker in black, with a red and a blue marker for meaning only: blue is what we know, red is what we want. A problem is drawn, reasoned out and answered one sheet at a time, stroke by stroke, with no hand and no pen in sight. When a sheet is done it is pushed through or peeled away and the next one begins.",
+   "uses": [
+    "Worked problems",
+    "Science explainers",
+    "Lessons"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/marker-paper/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/marker-paper",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/marker-paper.md"
+  },
+  {
+   "id": "memphis-diorama",
+   "name": "Memphis Diorama",
+   "category": "3D & Miniature",
+   "base": "claymation",
+   "essence": "A place built as a tabletop model: on warm white paper an organic, grainy frame grows open, and inside it a small world in flat Memphis colours, ink outlines, hard purple shadows and tiny patterns, full of small motions under a slow camera. Calm, bright and warm; a place you watch, not a story you follow.",
+   "uses": [
+    "Web heroes",
+    "Ambient loops",
+    "Seasons"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/memphis-diorama/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/memphis-diorama",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/memphis-diorama.md"
+  },
+  {
+   "id": "neon-tubes",
+   "name": "Neon Tubes",
+   "category": "Light & Lines",
+   "base": "retro-synthwave-vhs",
+   "essence": "Real neon signs on a rainy night street: bent glass tubes filled with gas on painted boards, striking with a flicker, lighting the wet walls and doubling in every puddle. The figures on the signs are alive: an animal or a mascot made of one bent tube per pose moves from sign to sign by switching, frame by frame, like an animated sign, and the street answers on the beat.",
+   "uses": [
+    "Shop openings and mascot stories",
+    "Nightlife and city-pop music videos",
+    "City and festival night idents"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/neon-tubes/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/neon-tubes",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/neon-tubes.md"
+  },
+  {
+   "id": "news-package",
+   "name": "Broadcast News Package",
+   "category": "Edit & Documentary",
+   "base": "cinematic-realistic",
+   "essence": "A television newsroom's on-air package, built entirely in code: a sting that becomes the channel bug, a rundown of today's stories that opens and closes the bulletin, a lower-third strap that never leaves the bottom of the frame, and full-frame graphics (split-flap price boards, a line breaking a threshold, explainer maps, documents flying out of a city, quote cards, spec cards with proportion bars, stamps) that carry the facts. The style is the **package system plus its cutting rules**, not a drawing style. 16:9, a clean frame: no burned-in subtitles, no news crawl.",
+   "uses": [
+    "News round-ups",
+    "Bulletins",
+    "Market updates"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/news-package/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/news-package",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/news-package.md"
+  },
+  {
+   "id": "newsreel",
+   "name": "1920s Newsreel",
+   "category": "Edit & Documentary",
+   "base": "cinematic-realistic",
+   "essence": "A sound newsreel of the late 1920s, cut from real archive material: a searchlight-and-globe ident with a brass fanfare, a newspaper that spins into the lens, a fast and cheerful announcer on an optical soundtrack, place-and-date cards, maps, magazine pages and documents, wipes, flips and irises, and a hot band that can stop dead for the punchline.",
+   "uses": [
+    "History stories",
+    "Fads & eras",
+    "Anniversaries"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/newsreel/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/newsreel",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/newsreel.md"
+  },
+  {
+   "id": "one-bit-dither",
+   "name": "1-bit Dither",
+   "category": "Screens & Interfaces",
+   "base": "glossy-commercial",
+   "essence": "A real 3D world shown with exactly two inks: every grey becomes a pattern of dots that is fixed to the surfaces, outlines come from depth and normal breaks, and printed things (fax prints, newspapers, labels) carry their own physical dots. The camera moves freely through it; the pattern never swims.",
+   "uses": [
+    "History told through a chain of media",
+    "Printing, scanning and signals",
+    "Night scenes and space"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/one-bit-dither/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/one-bit-dither",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/one-bit-dither.md"
+  },
+  {
+   "id": "oscilloscope-math",
+   "name": "Oscilloscope Math",
+   "category": "Light & Lines",
+   "base": "retro-synthwave-vhs",
+   "essence": "Mathematics drawn by an electron beam on a phosphor screen: thin glowing green lines on near-black, a dotted graticule, monospace readouts and TeX formulas, every number on screen computed from the same values that draw the picture. The screen is a window onto a mathematical world larger than the frame, and the camera moves through it: it follows a point, dives into a corner, pulls back over a whole wave. Zooming is turning the instrument's knobs: the graticule refines and the TIME/DIV and V/DIV readouts change with the zoom.",
+   "uses": [
+    "Maths and physics lessons",
+    "Signals and electronics",
+    "Science explainers"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/oscilloscope-math/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/oscilloscope-math",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/oscilloscope-math.md"
+  },
+  {
+   "id": "pen-plotter",
+   "name": "Pen Plotter",
+   "category": "Line Diagrams",
+   "base": "handmade-ink",
+   "essence": "A pen plotter on a desk draws the subject one stroke at a time: real pens, real ink on paper, real machine motion. Maps, charts and lettering appear as polylines a gantry lays down, with pen changes at a rack, pen-up travel and pen-down ink, and the camera lives on the desk with the machine.",
+   "uses": [
+    "Maps and terrain",
+    "Measurements and records",
+    "Generative and data drawings"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/pen-plotter/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/pen-plotter",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/pen-plotter.md"
+  },
+  {
+   "id": "pip-simulation",
+   "name": "Blob Simulation",
+   "category": "Data & Maps",
+   "base": "glossy-commercial",
+   "essence": "A crowd of small flocked characters, the Pips, runs a real simulation on a warm paper lab board: evolution, games, epidemics, queues, markets. The rules are written in code, the outcome is computed, and the result is shown with the Pips themselves: they are the data points, and at the end they line up into the chart.",
+   "uses": [
+    "Evolution and natural selection",
+    "Game theory and agent-based models",
+    "Epidemics, queues and markets"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/pip-simulation/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/pip-simulation",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/pip-simulation.md"
+  },
+  {
+   "id": "pop-art",
+   "name": "Pop Art",
+   "category": "Print & Printmaking",
+   "base": "handmade-ink",
+   "essence": "Sixties screen-print and pop-art poster language used to tell something: Ben-Day dots fixed to the paper, heavy black key lines, flat red, yellow and blue, plates that never quite register. Every frame is one whole printed poster; the camera pushes into the dots, pulls back to the wall of prints, and moves through the shapes of the print itself.",
+   "uses": [
+    "Everyday-object explainers",
+    "Brand and product posters",
+    "Small data stories"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/pop-art/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/pop-art",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/pop-art.md"
+  },
+  {
+   "id": "precise-mechanism",
+   "name": "Color-Coded Mechanism",
+   "category": "Line Diagrams",
+   "base": "handmade-ink",
+   "essence": "A real mechanism built in 3D and coloured like an anatomy plate: a pale ground, one flat colour per subsystem, the part being explained in a single accent. The machine runs truthfully (true ratios, true rates, true physics), and the camera cuts it open, explodes it by system and follows the force through it.",
+   "uses": [
+    "How machines work",
+    "Product and engineering explainers",
+    "Science teaching"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/precise-mechanism/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/precise-mechanism",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/precise-mechanism.md"
+  },
+  {
+   "id": "printed-long-take",
+   "name": "Scratchboard Long Take",
+   "category": "Print & Printmaking",
+   "base": "handmade-ink",
+   "essence": "A three-dimensional world rendered as a scratchboard print, ink and paper with one red, crossed by one unbroken camera move. Depth, weather and light are all cut lines; the camera travels through the print instead of the print being turned page by page.",
+   "uses": [
+    "Journeys",
+    "Wildlife",
+    "Landscapes"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/printed-long-take/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/printed-long-take",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/printed-long-take.md"
+  },
+  {
+   "id": "scratch-film",
+   "name": "Scratch Film",
+   "category": "Film & Tape",
+   "base": "cinematic-realistic",
+   "essence": "Direct animation: every picture looks scratched through black emulsion with a needle and tinted with transparent dye, redrawn by hand fifteen times a second and projected. Black is the ground; everything bright is a cut. Lines boil from drawing to drawing, light glows through every cut, colour lies in the grooves like dye.",
+   "uses": [
+    "Things that happen in the dark",
+    "One mark to a whole system",
+    "Small adventures told in light and shadow"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/scratch-film/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/scratch-film",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/scratch-film.md"
+  },
+  {
+   "id": "security-xray",
+   "name": "Security X-ray",
+   "category": "Instruments & Evidence",
+   "base": "cinematic-realistic",
+   "essence": "The film is seen through a baggage-screening console: objects are never shown, only their dual-energy X-ray image, where every material has its colour (organic orange, mixed green, metal blue, impenetrable black) and every outline comes from thickness, not from a drawing. The operator exists only as actions on the screen: a box dragged around an object, a zoom, a measurement, a material filter, a verdict.",
+   "uses": [
+    "Airport and customs screening",
+    "Parcel and cargo inspection",
+    "Product internals"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/security-xray/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/security-xray",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/security-xray.md"
+  },
+  {
+   "id": "silhouette-rhythm",
+   "name": "Silhouette Rhythm",
+   "category": "Graphic & Type",
+   "base": "glossy-commercial",
+   "essence": "Pure black silhouettes against a saturated sunset, changing pose on every beat; on the key beat everything freezes and only the sky keeps moving. The water is the second canvas: reflections, ripples and back-lit droplets.",
+   "uses": [
+    "Music videos",
+    "Sports and team films",
+    "Nature and festival openers"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/silhouette-rhythm/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/silhouette-rhythm",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/silhouette-rhythm.md"
+  },
+  {
+   "id": "sketchnote",
+   "name": "Sketchnote",
+   "category": "Sketch & Board",
+   "base": "handmade-ink",
+   "essence": "One page of visual notes on dot-grid paper, drawn while you watch: a black fineliner writes and draws, a grey marker gives volume and shadow, one yellow marker carries the single thing that matters. Banners, rounded boxes, fat arrows, icons and hand lettering grow stroke by stroke; the camera rides the pen across the page and ends by pulling back until the whole page reads as a poster.",
+   "uses": [
+    "Lecture notes",
+    "Science explainers",
+    "One-page summaries"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/sketchnote/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/sketchnote",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/sketchnote.md"
+  },
+  {
+   "id": "spreadsheet",
+   "name": "Spreadsheet Film",
+   "category": "Screens & Interfaces",
+   "base": "glossy-commercial",
+   "essence": "A whole film inside one spreadsheet window. Cells are the pixels, conditional formatting paints the pictures, the formula bar speaks the lines, and the camera is the sheet's own zoom and scroll. Every picture is made of numbers, and the picture turns out to be the answer.",
+   "uses": [
+    "Data literacy",
+    "Finance & costs",
+    "Analytics explainers"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/spreadsheet/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/spreadsheet",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/spreadsheet.md"
+  },
+  {
+   "id": "stick-explainer",
+   "name": "Stick-figure Explainer",
+   "category": "Sketch & Board",
+   "base": "handmade-ink",
+   "essence": "Plain stick people on warm paper, one accent colour, and a logic you can watch: people stand on a \"system line\", react to each other, and hold hands. A held hand is not two arms touching but one continuous curve from one shoulder to the next, so a crowd can join into a line, a ring or a shape, and a red pulse can run through all of them.",
+   "uses": [
+    "Science explainers",
+    "Networks & social ideas",
+    "Data comparisons"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/stick-explainer/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/stick-explainer",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/stick-explainer.md"
+  },
+  {
+   "id": "telestrator",
+   "name": "Sports Telestrator",
+   "category": "Edit & Documentary",
+   "base": "cinematic-realistic",
+   "essence": "The TV football analysis segment: play the clip at full speed, rewind, freeze it, and draw on the broadcast picture — rings under players' feet, marker arrows for the ball, a red patch for the space nobody covered — then play on, switch angles, count the frames, and flatten the pitch into a board. Real match footage is the ground; every line is drawn on top of it and moves with it. A studio show's packaging (sting, corner bug, score bar, a yellow wipe) holds it together. 16:9.",
+   "uses": [
+    "Sports analysis",
+    "Match recaps",
+    "Coaching"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/telestrator/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/telestrator",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/telestrator.md"
+  },
+  {
+   "id": "text-flash-cuts",
+   "name": "Text Flash Cuts",
+   "category": "Graphic & Type",
+   "base": "glossy-commercial",
+   "essence": "Avant-garde TV anime in the manner of the early-2000s \"text frame\" school: full-screen heavy Mincho title cards cut in for two to nine frames, architecture reduced to symbolic geometry, a red-black-white palette, characters as silhouettes or extreme close-ups, and the signature over-the-shoulder head tilt. Painted characters come from image generation; everything else (cards, buildings, rain, cuts, inversions) is code.",
+   "uses": [
+    "Suspense & drama trailers",
+    "Title sequences",
+    "Manifesto films"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/text-flash-cuts/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/text-flash-cuts",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/text-flash-cuts.md"
+  },
+  {
+   "id": "thermal-camera",
+   "name": "Thermal Camera",
+   "category": "Instruments & Evidence",
+   "base": "cinematic-realistic",
+   "essence": "The film is seen through a radiometric thermal camera: a low-resolution, slightly noisy picture in an iron palette where brightness means temperature, with the camera's own instruments on screen (colour scale, spot meters, area boxes, isotherm, hot-spot tracker). A scan line or a split turns the ordinary night picture into heat, and every number on screen is read off the temperature image itself.",
+   "uses": [
+    "Building and energy inspection",
+    "Wildlife at night",
+    "Machines and electrics"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/thermal-camera/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/thermal-camera",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/thermal-camera.md"
+  },
+  {
+   "id": "transit-map",
+   "name": "Transit Map",
+   "category": "Data & Maps",
+   "base": "glossy-commercial",
+   "essence": "A metro schematic printed on a physical sheet: lines held to eight directions, white stops, black-outlined interchange capsules, water as a flat blue band. The network is drawn on by glowing pen tips while a real perspective camera moves over the paper: it rides a tip, drops low where a line dives under water, pulls back through levels of detail and sweeps across the densest knot at a low angle with a shallow focus.",
+   "uses": [
+    "Transport",
+    "Growth over time",
+    "Networks"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/transit-map/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/transit-map",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/transit-map.md"
+  },
+  {
+   "id": "vintage-collage",
+   "name": "Vintage Engraving Collage",
+   "category": "Print & Printmaking",
+   "base": "handmade-ink",
+   "essence": "A magazine collage made on a paper table: public-domain engravings, stamps, old photographs and printed ephemera are cut out with a white paper margin and laid over torn sheets of flat colour, and the pieces move like cut-out animation, on twos, with paper thickness and real shadows. Numbers are drawn as our own \"data engravings\": engraved lines that swell with the value.",
+   "uses": [
+    "The history of an object",
+    "Magazine-style explainers on ideas and society",
+    "Archive and collecting stories"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/vintage-collage/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/vintage-collage",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/vintage-collage.md"
+  },
+  {
+   "id": "visual-investigation",
+   "name": "Visual Investigation",
+   "category": "Edit & Documentary",
+   "base": "cinematic-realistic",
+   "essence": "A cold investigation desk: footage, photographs, documents, sound and maps from one real event, laid out on one shared clock so they check each other. The clock lives inside the picture — timestamps on the evidence, a playhead on a data chart, a stopwatch over the decisive seconds; frozen frames are circled and magnified; quotes are highlighted on the page they come from; a plan shows where cameras stood and where they looked; what is known and what is not are kept apart; at the end every piece of evidence is pulled into one map.",
+   "uses": [
+    "Reconstructions",
+    "Fact-checks",
+    "Incident reports"
+   ],
+   "poster": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/visual-investigation/poster.jpg",
+   "demo": "https://github.com/lemomo-ai/lemo-opuscar/tree/00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4/styles/visual-investigation",
+   "source": "lemo-opuscar",
+   "source_commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "licence": "CC-BY-NC-4.0",
+   "upstream_reference": "../references/lemo-opuscar/visual-investigation.md"
+  }
+ ],
+ "upstream_snapshots": [
+  {
+   "commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+   "styles": 99,
+   "license": "CC-BY-NC-4.0 for current Markdown; earlier pinned recipes retain their original MIT notice",
+   "path": "../references/lemo-opuscar"
+  }
+ ]
+}

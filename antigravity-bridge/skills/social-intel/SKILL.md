@@ -1,0 +1,225 @@
+---
+name: "social-intel"
+description: "Досье на человека/компанию по соцсетям (Scraping API). Триггеры: «досье на», «кто этот человек». НЕ домены → osint-recon; ЕГРЮЛ → lead-enrichment"
+---
+
+
+# Social Intel — Cross-Platform Dossier
+
+> One `SCRAPECREATORS_API_KEY` covers all 27 platforms. Load from `~/.claude/.credentials.master.env`.
+
+## When to Use
+
+- "досье на [имя/компанию]" — полный сбор по всем соцсетям
+- "найди соцсети [имя]" — поиск профилей
+- "обогати контакт" — добавить данные к существующему лиду
+- "due diligence" / "KYC" — проверка контрагента
+- "кто этот человек" — быстрый lookup
+- Перед звонком (в связке с `call-prep`)
+- Перед outreach (в связке с `draft-outreach`)
+
+## API Reference
+
+```
+BASE = https://api.Scraping API.com
+AUTH: x-api-key: $SCRAPECREATORS_API_KEY
+```
+
+### Person Profiles (1 credit each)
+
+| Platform | Endpoint | Input |
+|----------|----------|-------|
+| LinkedIn | `/v1/linkedin/profile` | `?url=https://linkedin.com/in/username/` |
+| Instagram | `/v1/instagram/profile` | `?username=handle` |
+| Instagram Basic | `/v1/instagram/basic-profile` | `?username=handle` |
+| TikTok | `/v1/tiktok/profile` | `?username=handle` |
+| X/Twitter | `/v1/twitter/profile` | `?username=handle` |
+| Facebook | `/v1/facebook/profile` | `?url=https://facebook.com/username` |
+| Threads | `/v1/threads/profile` | `?username=handle` |
+| Bluesky | `/v1/bluesky/profile` | `?handle=user.bsky.social` |
+| YouTube | `/v1/youtube/channel` | `?handle=@channelname` |
+| Snapchat | `/v1/snapchat/profile` | `?username=handle` |
+| Twitch | `/v1/twitch/profile` | `?username=handle` |
+
+### Company Profiles
+
+| Platform | Endpoint | Input |
+|----------|----------|-------|
+| LinkedIn Company | `/v1/linkedin/company` | `?url=https://linkedin.com/company/name/` |
+| Facebook Page | `/v1/facebook/profile` | `?url=https://facebook.com/pagename` |
+| YouTube Channel | `/v1/youtube/channel` | `?handle=@channelname` |
+| TikTok Brand | `/v1/tiktok/profile` | `?username=brandname` |
+| Instagram Brand | `/v1/instagram/profile` | `?username=brandname` |
+
+### Link Aggregators (find all socials at once)
+
+| Service | Endpoint | Input |
+|---------|----------|-------|
+| Linktree | `/v1/linktree` | `?username=handle` |
+| Komi | `/v1/komi` | `?username=handle` |
+| Pillar | `/v1/pillar` | `?username=handle` |
+| Linkbio | `/v1/linkbio` | `?username=handle` |
+
+### Content (recent posts)
+
+| Platform | Endpoint | Input |
+|----------|----------|-------|
+| LinkedIn Posts | `/v1/linkedin/company/posts` | `?url=company_url` |
+| Instagram Posts | `/v2/instagram/user/posts` | `?username=handle` |
+| Instagram Reels | `/v1/instagram/user/reels` | `?username=handle` |
+| TikTok Videos | `/v3/tiktok/profile/videos` | `?username=handle` |
+| X Tweets | `/v1/twitter/user-tweets` | `?username=handle` |
+| Facebook Posts | `/v1/facebook/profile/posts` | `?url=facebook_url` |
+| Threads Posts | `/v1/threads/user/posts` | `?username=handle` |
+| Bluesky Posts | `/v1/bluesky/user/posts` | `?handle=user.bsky.social` |
+| YouTube Videos | `/v1/youtube/channel-videos` | `?handle=@channelname` |
+
+## Workflow: Full Person Dossier
+
+### Step 1: Discover handles
+
+Start with what you have (name, email, one social link). Use WebSearch to find other profiles:
+
+```
+WebSearch("[Full Name] site:linkedin.com/in")
+WebSearch("[Full Name] site:instagram.com")
+WebSearch("[Full Name] site:tiktok.com")
+WebSearch("[Full Name] site:twitter.com OR site:x.com")
+```
+
+If they have a Linktree/Komi — fetch that first (gives all links):
+```bash
+source ~/.claude/.credentials.master.env
+curl -s "https://api.Scraping API.com/v1/linktree?username=HANDLE" \
+  -H "x-api-key: $SCRAPECREATORS_API_KEY"
+```
+
+### Step 2: Fetch profiles (parallel)
+
+Run all available profile fetches in parallel Bash calls:
+
+```bash
+source ~/.claude/.credentials.master.env
+API="https://api.Scraping API.com"
+H="x-api-key: $SCRAPECREATORS_API_KEY"
+
+# LinkedIn
+curl -s "$API/v1/linkedin/profile?url=https://linkedin.com/in/USERNAME/" -H "$H" > /tmp/si_linkedin.json &
+
+# Instagram
+curl -s "$API/v1/instagram/profile?username=HANDLE" -H "$H" > /tmp/si_instagram.json &
+
+# TikTok
+curl -s "$API/v1/tiktok/profile?username=HANDLE" -H "$H" > /tmp/si_tiktok.json &
+
+# Twitter/X
+curl -s "$API/v1/twitter/profile?username=HANDLE" -H "$H" > /tmp/si_twitter.json &
+
+# YouTube
+curl -s "$API/v1/youtube/channel?handle=@HANDLE" -H "$H" > /tmp/si_youtube.json &
+
+wait
+echo "All profiles fetched"
+```
+
+### Step 3: Synthesize dossier
+
+Read all JSON files and create a structured report:
+
+```markdown
+# Dossier: [Full Name]
+Generated: [date]
+
+## Identity
+- **Name:** [from LinkedIn]
+- **Title:** [headline]
+- **Company:** [current position]
+- **Location:** [city, country]
+- **Bio:** [most detailed bio from any platform]
+
+## Social Presence
+| Platform | Handle | Followers | Posts | Engagement |
+|----------|--------|-----------|-------|------------|
+| LinkedIn | /in/xxx | [connections] | [posts] | — |
+| Instagram | @xxx | [followers] | [posts] | [avg likes] |
+| TikTok | @xxx | [followers] | [videos] | [avg views] |
+| X/Twitter | @xxx | [followers] | [tweets] | [avg engagement] |
+| YouTube | @xxx | [subscribers] | [videos] | [avg views] |
+
+## Recent Activity (last 30 days)
+- [Platform]: [summary of recent content themes]
+- [Platform]: [notable posts or viral content]
+
+## Professional Background
+[From LinkedIn: experience, education, skills, certifications]
+
+## Talking Points
+- [Shared interests or connections]
+- [Recent achievements or announcements]
+- [Content themes they care about]
+```
+
+### Step 4: Save report
+
+```bash
+mkdir -p ~/Documents/Social-Intel
+# Write the dossier to a markdown file
+```
+
+## Workflow: Company Dossier
+
+Same approach but focus on:
+1. LinkedIn Company page → size, industry, description
+2. All social profiles → follower counts, content frequency
+3. LinkedIn Company Posts → content strategy
+4. Employee profiles (key people) → decision makers
+5. Ad Library (→ use `ad-spy` skill) → advertising strategy
+
+## Credit Budget
+
+| Dossier Type | Typical Credits |
+|-------------|----------------|
+| Quick lookup (1 platform) | 1 |
+| Person (5 platforms) | 5-7 |
+| Person + content | 10-15 |
+| Company full | 15-25 |
+| Company + key people | 30-50 |
+
+## Integration Chain
+
+| Next Step | Skill |
+|-----------|-------|
+| Prepare for call | `call-prep` |
+| Write outreach | `draft-outreach` |
+| Add to CRM | `CRM` |
+| Ad intelligence | `ad-spy` |
+| Deep topic research | `last30days` |
+| Competitive analysis | `competitive-analysis` |
+| KYC/Source of Wealth | FP Wealth manual process |
+
+## Safety
+
+- Only public data — no login-required content
+- 1 credit per API call, plan budget before batch operations
+- Store results locally (`~/Documents/Social-Intel/`), not in git
+- Rate limit courtesy: 1s delay between sequential calls
+- Do not use for harassment, stalking, or unauthorized surveillance
+
+
+---
+
+## Многоуровневый Fetcher Платформ `Agent-Reach` ($0 API Cost)
+
+> **Источник**: `Panniantong/Agent-Reach` (MIT, ⭐62,960).
+
+Для бесшовной выгрузки постов, тредов, профилей и метаданных с X/Twitter, Reddit, YouTube, GitHub, LinkedIn и Instagram без платных API-ключей используй скрипт [agent_reach_fetch.py](scripts/agent_reach_fetch.py) с 3-уровневой лестницей фоллбэков:
+1. **Tier 1 (Zero-Auth Fast Endpoints)**: `old.reddit.com/.../.json`, GitHub REST API, X `publish.twitter.com/oembed`, `https://r.jina.ai/<url>`.
+2. **Tier 2 (CLI & TLS Impersonation)**: `yt-dlp --dump-single-json` и `curl_cffi` (`impersonate="chrome124"`).
+3. **Tier 3 (Browser Failover)**: автоматический проброс в `browse.exe` (`gstack` Level 1).
+
+```powershell
+# Выгрузить тред Reddit, пост X или страницу профиля с авто-эскалацией Tier 1 -> 2 -> 3
+python "~/.gemini/config/skills\social-intel\scripts\agent_reach_fetch.py" `
+  --url "https://www.reddit.com/r/LocalLLaMA/..." `
+  --json
+```

@@ -1,0 +1,11 @@
+# Core dependencies (required for 3-Stage Router :8215, 5-Layer Memory, Hooks, UltraCode, MCP Code Mode)
+pyyaml>=6.0
+numpy>=1.26
+requests>=2.31
+# Optional (recommended): enables local 384d ONNX semantic search in Stage 1 & Auto-Memory Layer 2
+onnxruntime>=1.18
+tokenizers>=0.19
+# Optional (recommended): enables Stage 3 Cloud Decision Model (gemini-decision-1) via GOOGLE_API_KEY
+google-genai>=1.0
+# Optional (local GPU/CPU Stage 2 FRIDA Decision Daemon :8216):
+# pip install torch transformers sentence-transformers

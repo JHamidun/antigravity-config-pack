@@ -1,0 +1,71 @@
+# CLIProxyAPI config — adapted for your-server server (OpenClaw fleet)
+#
+# Deploy to: /opt/cli-proxy-api/config.yaml on your-server
+# Image: eceasy/cli-proxy-api:latest
+# Docs: https://help.router-for.me/
+# Repo: https://github.com/router-for-me/CLIProxyAPI (~/projects/cli-proxy-api/)
+#
+# This config exposes Claude Code subscription models via standard API
+# that OpenClaw bots can use instead of paying per-token.
+
+host: "0.0.0.0"
+port: 8317
+
+# Auth dir inside container (mounted volume)
+auth-dir: "/root/.cli-proxy-api"
+
+# API keys for OpenClaw bots to authenticate
+api-keys:
+  - "openclaw-fleet-key-CHANGE-ME"  # single key for all bots
+
+debug: false
+commercial-mode: false
+usage-statistics-enabled: false
+
+# Retry on 403, 408, 500, 502, 503, 504
+request-retry: 3
+max-retry-credentials: 2
+max-retry-interval: 30
+
+# Quota handling
+quota-exceeded:
+  switch-project: true
+  switch-preview-model: true
+  antigravity-credits: false
+
+# Round-robin across accounts
+routing:
+  strategy: "round-robin"
+  session-affinity: true         # keep bot sessions on same account
+  session-affinity-ttl: "2h"
+
+# Claude Code OAuth — this is the key section
+# After first run, authenticate via: docker exec -it cli-proxy-api sh
+# Then run the interactive Claude Code OAuth flow
+# Tokens are saved to auth-dir automatically
+#
+# For multiple accounts, authenticate each one separately
+# CLIProxyAPI will round-robin between them
+
+# Optional: Claude API keys as fallback (pay-per-token)
+# claude-api-key:
+#   - api-key: "${ANTHROPIC_API_KEY}"
+#     cloak:
+#       mode: "auto"              # auto-cloak non-Claude-Code clients
+#       strict-mode: false        # prepend Claude Code prompt
+#       sensitive-words:
+#         - "OpenClaw"
+#         - "openclaw"
+#         - "proxy"
+#       cache-user-id: true
+#     experimental-cch-signing: false
+
+# Claude header defaults — match current Claude Code version
+claude-header-defaults:
+  user-agent: "claude-cli/2.1.92 (external, sdk-cli)"
+  package-version: "0.74.0"
+  runtime-version: "v22.22.0"
+  os: "Linux"
+  arch: "x86_64"
+  timeout: "600"
+  stabilize-device-profile: true  # pin fingerprint per auth

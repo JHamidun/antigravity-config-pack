@@ -1,0 +1,19 @@
+{
+ "_comment": "Series-level values shared by ALL stories of the 29.09 webinar series (w1..w7). Never edit per story: tools/apply_series.py copies them into every story.json, so the end cards cannot drift (30.09: three producers made three different end cards).",
+ "eyebrow": "С вебинара · ИИ на 90 дней",
+ "cta_len": 6.5,
+ "cta": {
+  "title": "ИИ-аудит\nвашей компании",
+  "lead": "Что вы получите",
+  "items": ["ИИ-чекап вашей команды", "Карта задач и пилотов", "Стратегия на 90 дней"],
+  "button": "Хочу ИИ-аудит ↗",
+  "bot": "",
+  "sub": "Заявка — в личку t.me/your_channel",
+  "tgIcon": "sub",
+  "art": "art-audit"
+ },
+ "button": "Хочу ИИ-аудит ↗",
+ "sfxAuto": {"zoom": "common/sfx/whoosh.wav", "step": "common/sfx/pop.wav", "cta": "common/sfx/rise.wav", "volume": 0.35},
+ "music_bed": "./video-jobs/_motion-plugin/music/bed_story.wav",
+ "mix_bed": {"gain": -5, "duck": 5}
+}

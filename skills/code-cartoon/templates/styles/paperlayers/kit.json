@@ -1,0 +1,19 @@
+{
+  "title": "Бумажная диорама",
+  "about": "3D-диорама из картона: слои на настоящих глубинах, мягкие тени PCSS, раскладушка на повороте, кукла на шплинтах, глубина резкости; 24 fps",
+  "page": "gloss/paper.html",
+  "fmt": "land",
+  "timing": "timing/make_timing.py",
+  "stills": [
+    1.0,
+    5.5,
+    8.5
+  ],
+  "commands": [
+    "python timing/make_timing.py",
+    "python render/still.py gloss/paper.html st/k 1,5.5,8.5 land --det",
+    "python render/render.py gloss/paper.html out/cues.mp4 --to 0.1 --workers 1",
+    "python sound/paper_synth.py out/cues.cues.json timing/timing.json none sound/mix.wav",
+    "python render/render.py gloss/paper.html out/paperlayers_land_v1.mp4 --workers 3 --audio sound/mix.wav --last-frame"
+  ]
+}

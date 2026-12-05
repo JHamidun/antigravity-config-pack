@@ -1,0 +1,2 @@
+﻿clearance_id,subject,asset_id,rights_type,evidence_ref_restricted,covered_scenes,allowed_channels,territories,commercial_or_promo_use,derivative_versions,attribution_required,ai_generated,ai_disclosure,valid_from,expires_on,restrictions,reviewed_by,status,notes
+CLR-001,EXAMPLE subject (replace or delete this row),A-001,licence,restricted-archive/CLR-001,S01,listed channels only,listed territories only,no,none,no,no,none,,,none,,pending,Example row only; pending clearance blocks use

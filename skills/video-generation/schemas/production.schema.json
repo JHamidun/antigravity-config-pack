@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:codex:video-production:1",
+  "title": "Codex video production v1",
+  "description": "Structural schema; production.py adds semantic, ready-state, evidence, budget and receipt-transition gates.",
+  "type": "object",
+  "required": ["schema_version", "project", "cast", "locations", "voices", "dialogue", "shots", "jobs", "capabilities", "budget", "receipts", "cost_ledger"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "project": {"type": "object", "required": ["id", "profile", "aspect", "cancelled", "bible_path"], "properties": {
+      "id": {"$ref": "#/$defs/id"}, "profile": {"enum": ["microdrama", "reel"]}, "aspect": {"type": "string"},
+      "cancelled": {"type": "boolean"}, "bible_path": {"type": "string"}, "title": {"type": "string"}, "created_at": {"type": "string", "format": "date-time"}}},
+    "cast": {"type": "array", "items": {"type": "object", "required": ["id"], "properties": {
+      "id": {"$ref": "#/$defs/id"}, "name": {"type": "string"}, "voice_passport_id": {"type": ["string", "null"]},
+      "appearance": {"type": "string"}, "wardrobe": {"type": "string"}, "acting": {"type": "string"},
+      "approved": {"type": "boolean"}, "references": {"$ref": "#/$defs/artifacts"}}}},
+    "locations": {"type": "array", "items": {"type": "object", "required": ["id"], "properties": {
+      "id": {"$ref": "#/$defs/id"}, "map": {"type": "string"}, "axis": {"type": "string"}, "lighting": {"type": "string"},
+      "materials": {"type": "string"}, "approved": {"type": "boolean"}, "references": {"$ref": "#/$defs/artifacts"}}}},
+    "voices": {"type": "array", "items": {"type": "object", "required": ["id"], "properties": {
+      "id": {"$ref": "#/$defs/id"}, "provider": {"type": "string"}, "model": {"type": "string"}, "voice_id": {"type": "string"},
+      "settings": {"type": "object"}, "delivery_prompt": {"type": "string"}, "pronunciation": {"type": "object"},
+      "consistency_evidence": {"type": "string"}, "approved": {"type": "boolean"}, "references": {"$ref": "#/$defs/artifacts"}}}},
+    "dialogue": {"type": "array", "items": {"type": "object", "required": ["id", "speaker_id", "voice_passport_id", "text"], "properties": {
+      "id": {"$ref": "#/$defs/id"}, "speaker_id": {"$ref": "#/$defs/id"}, "voice_passport_id": {"$ref": "#/$defs/id"}, "text": {"type": "string", "minLength": 1}}}},
+    "shots": {"type": "array", "items": {"$ref": "#/$defs/shot"}},
+    "jobs": {"type": "array", "items": {"$ref": "#/$defs/job"}},
+    "capabilities": {"type": "array", "items": {"$ref": "#/$defs/capability"}},
+    "budget": {"type": "object", "required": ["approved", "approval_evidence", "limits"], "properties": {
+      "approved": {"type": "boolean"}, "approval_evidence": {"type": "string"},
+      "limits": {"type": "object", "additionalProperties": {"type": "number", "minimum": 0}}}},
+    "receipts": {"type": "array", "items": {"$ref": "#/$defs/receipt"}},
+    "cost_ledger": {"type": "array", "items": {"type": "object"}},
+    "edit_manifest": {}, "qa_receipts": {"type": "array"}
+  },
+  "$defs": {
+    "id": {"type": "string", "minLength": 1},
+    "artifact": {"type": "object", "required": ["path", "sha256"], "properties": {
+      "path": {"type": "string", "minLength": 1}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+      "mime": {"type": "string"}, "role": {"type": "string"}}},
+    "artifacts": {"type": "array", "items": {"$ref": "#/$defs/artifact"}},
+    "route": {"type": "object", "required": ["capability_id", "provider", "model", "mode", "tool"], "properties": {
+      "capability_id": {"$ref": "#/$defs/id"}, "provider": {"$ref": "#/$defs/id"}, "model": {"$ref": "#/$defs/id"},
+      "mode": {"enum": ["native_tool", "native_api", "unlimited_ui", "local"]}, "tool": {"$ref": "#/$defs/id"}}},
+    "shot": {"type": "object", "required": ["id", "cast_ids", "location_id", "dialogue_ids", "durations", "continuity", "prompt_sections"], "properties": {
+      "id": {"$ref": "#/$defs/id"}, "cast_ids": {"type": "array", "items": {"$ref": "#/$defs/id"}},
+      "location_id": {"$ref": "#/$defs/id"}, "dialogue_ids": {"type": "array", "items": {"$ref": "#/$defs/id"}},
+      "durations": {"type": "object", "required": ["planned_s"], "properties": {
+        "planned_s": {"type": "number", "exclusiveMinimum": 0}, "generated_s": {"type": ["number", "null"], "minimum": 0},
+        "edit_in_s": {"type": ["number", "null"], "minimum": 0}, "edit_out_s": {"type": ["number", "null"], "minimum": 0}}},
+      "prompt_sections": {"type": "object", "description": "Exact author inputs. Every listed property must be a nonempty string at the CLI ready gate; other blocks are compiled from passports.",
+        "properties": {"scene_context": {"type": "string"}, "first_frame": {"type": "string"}, "format_mode": {"type": "string"},
+          "optics": {"type": "string"}, "camera": {"type": "string"}, "action_timing": {"type": "string"}, "physics": {"type": "string"},
+          "sound": {"type": "string"}, "music_policy": {"type": "string"}, "style": {"type": "string"}, "quality": {"type": "string"}, "constraints": {"type": "string"}},
+        "x-required-at-ready": ["scene_context", "first_frame", "format_mode", "optics", "camera", "action_timing", "physics", "sound", "music_policy", "style", "quality", "constraints"],
+        "additionalProperties": false},
+      "continuity": {"type": "object", "required": ["before", "after", "changes"], "properties": {
+        "before": {"type": "object"}, "after": {"type": "object"}, "changes": {"type": "array", "items": {"type": "object", "required": ["key", "from", "to", "phase", "reason"], "properties": {
+          "key": {"type": "string"}, "from": {}, "to": {}, "phase": {"enum": ["between", "within"]}, "reason": {"type": "string", "minLength": 1}}}}}}}},
+    "job": {"type": "object", "required": ["id", "stage", "route", "estimate", "max_attempts"], "properties": {
+      "id": {"$ref": "#/$defs/id"}, "stage": {"enum": ["image", "video", "voice", "music", "sfx", "qa", "edit"]},
+      "shot_id": {"type": "string"}, "dialogue_ids": {"type": "array", "items": {"$ref": "#/$defs/id"}},
+      "route": {"$ref": "#/$defs/route"}, "prompt": {"type": "string"}, "planned_duration_s": {"type": ["number", "null"], "exclusiveMinimum": 0},
+      "references": {"$ref": "#/$defs/artifacts"}, "provider_exception_reason": {"type": "string"},
+      "estimate": {"type": "object", "required": ["unit", "max_amount"], "properties": {"unit": {"$ref": "#/$defs/id"}, "max_amount": {"type": "number", "minimum": 0}}},
+      "max_attempts": {"type": "integer", "minimum": 1, "maximum": 5}, "retry_authorizations": {"type": "array", "items": {"type": "object", "required": ["attempt", "reason", "evidence"], "properties": {
+        "attempt": {"type": "integer", "minimum": 2}, "reason": {"type": "string", "minLength": 1}, "evidence": {"type": "string", "minLength": 1}}}}}},
+    "capability": {"type": "object", "required": ["id", "provider", "model", "mode", "tool", "verified_at", "expires_at", "proof", "stages", "aspects", "billing"], "properties": {
+      "id": {"$ref": "#/$defs/id"}, "provider": {"type": "string"}, "model": {"type": "string"}, "mode": {"enum": ["native_tool", "native_api", "unlimited_ui", "local"]}, "tool": {"type": "string"},
+      "verified_at": {"type": "string", "format": "date-time"}, "expires_at": {"type": "string", "format": "date-time"},
+      "proof": {"type": "object", "required": ["source", "artifact"], "properties": {"source": {"type": "string", "minLength": 1}, "artifact": {"$ref": "#/$defs/artifact"}}},
+      "stages": {"type": "array", "items": {"type": "string"}}, "aspects": {"type": "array", "items": {"type": "string"}},
+      "durations_s": {"type": "array", "items": {"type": "number", "exclusiveMinimum": 0}}, "min_duration_s": {"type": "number"}, "max_duration_s": {"type": "number"},
+      "max_prompt_chars": {"type": ["integer", "null"], "minimum": 1}, "billing": {"type": "object", "required": ["kind", "unit"], "properties": {
+        "kind": {"enum": ["paid", "included", "local"]}, "unit": {"$ref": "#/$defs/id"}}}}},
+    "receipt": {"type": "object", "required": ["id", "job_id", "attempt", "status", "request_sha256", "idempotency_key", "actual", "charge"], "properties": {
+      "id": {"$ref": "#/$defs/id"}, "job_id": {"$ref": "#/$defs/id"}, "attempt": {"type": "integer", "minimum": 1},
+      "status": {"enum": ["submitted", "unknown", "succeeded", "failed", "cancelled"]}, "provider_task_id": {"type": "string"}, "provider_request_id": {"type": "string"},
+      "request_sha256": {"type": "string"}, "idempotency_key": {"type": "string"}, "actual": {"type": "object"}, "outputs": {"$ref": "#/$defs/artifacts"},
+      "charge": {"type": "object", "required": ["status", "unit", "amount", "evidence"], "properties": {
+        "status": {"enum": ["confirmed", "unknown", "included"]}, "unit": {"type": "string"}, "amount": {"type": ["number", "null"], "minimum": 0}, "evidence": {"type": "string", "minLength": 1}}}}}
+  }
+}

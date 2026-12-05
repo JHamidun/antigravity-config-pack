@@ -1,0 +1,125 @@
+---
+name: "document-import"
+description: "Извлечь текст и картинки из PDF/DOCX/PPTX/скетча для прототипа или дека. Триггеры: «из PDF в слайды», «DOCX в лендинг». НЕ переверстать дек 1-в-1→pptx-import"
+---
+
+
+# Document import
+
+Все документы — это zip-архивы с XML или текстом. Открыть и извлечь можно без специальных SDK.
+
+## DOCX
+
+`.docx` = zip. Текст лежит в `word/document.xml`. Картинки в `word/media/`.
+
+```bash
+unzip -o file.docx -d docx-out
+# Текст: docx-out/word/document.xml — выдерни <w:t> элементы
+# Картинки: docx-out/word/media/*.{png,jpg}
+```
+
+Извлечь текст:
+
+```js
+import fs from 'node:fs/promises';
+import { XMLParser } from 'fast-xml-parser';
+const xml = await fs.readFile('docx-out/word/document.xml', 'utf8');
+const j = new XMLParser({ ignoreAttributes: false }).parse(xml);
+function collect(n, out = []) {
+  if (!n) return out;
+  if (typeof n === 'string') { out.push(n); return out; }
+  for (const k of Object.keys(n)) {
+    if (k === 'w:t') {
+      const v = n[k];
+      if (typeof v === 'string') out.push(v);
+      else if (Array.isArray(v)) v.forEach(x => out.push(x['#text'] || x));
+      else out.push(v['#text'] || '');
+    } else if (typeof n[k] === 'object') {
+      Array.isArray(n[k]) ? n[k].forEach(c => collect(c, out)) : collect(n[k], out);
+    }
+  }
+  return out;
+}
+console.log(collect(j).join(' '));
+```
+
+## PPTX
+
+`.pptx` = zip. Каждый слайд — `ppt/slides/slide1.xml`, `slide2.xml`, …
+Текст — в `<a:t>` тегах. Картинки в `ppt/media/`.
+
+```bash
+unzip -o file.pptx -d pptx-out
+ls pptx-out/ppt/slides/   # slide1.xml slide2.xml ...
+ls pptx-out/ppt/media/    # image1.png image2.jpeg ...
+```
+
+Тот же подход что для docx, только другой XML-namespace.
+
+## PDF
+
+Без бинарных тулов сложно. Варианты:
+
+1. **pdf-parse** (Node, чистый JS) — текст:
+   ```bash
+   npm i pdf-parse
+   ```
+   ```js
+   import fs from 'node:fs/promises';
+   import pdf from 'pdf-parse';
+   const buf = await fs.readFile('brief.pdf');
+   const data = await pdf(buf);
+   console.log(data.text);
+   ```
+
+2. **pdftotext** (poppler-utils, через CLI) — лучше качество:
+   ```bash
+   pdftotext -layout brief.pdf brief.txt
+   ```
+
+3. **pdfimages** — извлечь картинки:
+   ```bash
+   pdfimages -all brief.pdf out/img
+   ```
+
+## Скетч / фото доски / .napkin
+
+Фото маркерной доски, скетч от руки, `.napkin`, экспорт Excalidraw — это картинка,
+а не архив с XML: распаковывать нечего, читать надо глазами. **Работай по `sketch-to-html`** —
+там алгоритм целиком (описать вслух → дождаться подтверждения → wireframe) и разбор
+форматов рисовалок. Здесь лежала укороченная копия этих шагов, и она уже разошлась с
+оригиналом: в ней потерялся шаг «не строй HTML, пока пользователь не согласился».
+
+## Что использовать после импорта
+
+- **Тексты PRD/брифа** → как контент слайдов или основу копирайта прототипа.
+- **Картинки из PPTX** → если это диаграммы / скрины из старого дека, можно повторно использовать как ассеты.
+- **Картинки из PDF** → обычно low-res, годятся как референс, не как финальные ассеты.
+- **Скетч-фото** → референс структуры экранов, не финальная разметка.
+
+## Команды-обёртки
+
+Готового файла в навыке НЕТ (`templates/` не существует) — это сниппет: сохрани его сам
+под нужным именем и запусти, либо выполни нужную ветку `case` руками. Зависимости
+(`unzip`, `pdftotext`, `pdfimages` из poppler) на машине есть.
+
+```bash
+#!/usr/bin/env bash
+set -e
+file="$1"; out="${2:-extracted}"
+mkdir -p "$out"
+case "${file##*.}" in
+  docx|DOCX) unzip -qo "$file" -d "$out/docx";;
+  pptx|PPTX) unzip -qo "$file" -d "$out/pptx";;
+  pdf|PDF)
+    command -v pdftotext >/dev/null && pdftotext -layout "$file" "$out/text.txt"
+    command -v pdfimages >/dev/null && pdfimages -all "$file" "$out/img" || true
+    ;;
+  *) echo "Не понимаю расширение: $file"; exit 1;;
+esac
+echo "✓ См. $out/"
+```
+
+## Legacy reference
+
+Прежняя расширенная версия скилла (дерево @2026-04-30) сохранена целиком в `references/legacy-document-import.md`. Секции там: PDF, DOCX, PPTX, Sketch (legacy), Структурирование вывода, Извлечение по типам, Качество текста, Изображения из документов, Антипаттерны.

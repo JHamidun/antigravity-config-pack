@@ -1,0 +1,1878 @@
+[
+  {
+    "name": "a11y-audit",
+    "description": "Прогон axe-core в headless: отчёт по WCAG-нарушениям готовой страницы. Триггеры: «проверь accessibility», «WCAG», «контраст AA». НЕ как размечать форму→forms-a11y",
+    "path": "~/.gemini/antigravity-bridge/skills/a11y-audit/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/a11y-audit/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "ab-testing-ru",
+    "description": "A/B-тесты и программа экспериментов: гипотезы, выборка, статзначимость, ICE. Триггеры: «сплит-тест», «проверить гипотезу». НЕ CRO страниц→*-cro-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/ab-testing-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/ab-testing-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "account-research",
+    "description": "Досье на компанию/человека: веб-поиск + CRM. Триггеры: «что за компания», «пробей контрагента». НЕ соцсети→social-intel; ЕГРЮЛ→lead-enrichment; домен/IP→osint-recon",
+    "path": "~/.gemini/antigravity-bridge/skills/account-research/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/account-research/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "ace-step",
+    "description": "AI-музыка локально (ACE-Step 1.5, your GPU), CLI scripts/generate.py. Триггеры: «сгенерируй музыку», «сделай трек», «напиши песню». НЕ Suno→suno",
+    "path": "~/.gemini/antigravity-bridge/skills/ace-step/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/ace-step/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "ad-benchmarks-ru",
+    "description": "Сверка CPM/CTR/CPL/CPA с бенчмарками РФ + детектор ботовода. Триггеры: «сколько должен стоить лид», «накрутка». НЕ медиаплан→media-planning-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/ad-benchmarks-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/ad-benchmarks-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "ad-spy",
+    "description": "Разведка рекламы конкурентов: Ad Library FB/Google/LinkedIn (Scraping API); RU: Директ, TG Ads, VK, Atria. Триггеры: «что рекламируют конкуренты»",
+    "path": "~/.gemini/antigravity-bridge/skills/ad-spy/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/ad-spy/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "ai-creative-factory-ru",
+    "description": "Performance-креативы Meta/VK/Директ/TikTok: хук 0–3 с, 5-блочный канон, Creative System v2 (коды формулировок MP/MH/MB/MA, бивариат), пакет ru-video-brief (5027 рилсов + линтер речи check_brief.py) и база 232 так...",
+    "path": "~/.gemini/antigravity-bridge/skills/ai-creative-factory-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/ai-creative-factory-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "ai-marketing-stack-ru",
+    "description": "Marketing-OS: Cursor как AI-сотрудник маркетолога, vibe-coding вместо подрядчиков. Триггеры: «AI для маркетолога». НЕ боты→autonomous-agent-creator",
+    "path": "~/.gemini/antigravity-bridge/skills/ai-marketing-stack-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/ai-marketing-stack-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "ai-seo-agent-pipeline",
+    "description": "Программатическая SEO-фабрика (сотни страниц через n8n+Perplexity) + агентская цепочка под соцсети. Триггеры: «программатический SEO», «AI SEO агент», «трендвотчинг роликов». НЕ одна статья→seo-machine-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/ai-seo-agent-pipeline/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/ai-seo-agent-pipeline/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "algorithmic-art",
+    "description": "Генеративное искусство на p5.js: seeded randomness, flow fields, частицы. Триггеры: «generative art», «арт кодом», «флоу-филд»",
+    "path": "~/.gemini/antigravity-bridge/skills/algorithmic-art/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/algorithmic-art/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "anatomy",
+    "description": "Идея как интерактивная изометрическая «машина»: детальный SVG-чертёж с живыми показаниями. Триггеры: «схема как машина», «интерактивная изометрия», «интерактивная инфографика». НЕ: блок-схемы→excalidraw-flowchart...",
+    "path": "~/.gemini/antigravity-bridge/skills/anatomy/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/anatomy/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "animations",
+    "description": "Моушн в коде: HTML-анимация как функция времени (Canvas 2D, React-таймлайн), MP4, жидкое стекло, 3D-лендинг, график Remotion. Триггеры: «анимация в HTML», «моушн кодом», «render(t)», «жидкое стекло», «интро», «60...",
+    "path": "~/.gemini/antigravity-bridge/skills/animations/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/animations/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "api-documentation",
+    "description": "Документация API из кода: OpenAPI/Swagger, Postman, REST/GraphQL/gRPC. Триггеры: «задокументируй API». НЕ: кодбаза→openwiki; чужие репо→deepwiki",
+    "path": "~/.gemini/antigravity-bridge/skills/api-documentation/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/api-documentation/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "apify-scraping",
+    "description": "Скрапинг через Apify Actors: соцсети, e-commerce, поисковики. Триггеры: «спарси сайт», «apify актор». НЕ аудитории VK Ads→vk-ads-pro-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/apify-scraping/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/apify-scraping/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "apple-developer",
+    "description": "Подпись Developer ID и нотаризация macOS dmg без Mac (Windows+CI, notarytool). Триггеры: «подпиши dmg», «Gatekeeper блокирует», «повреждено на маке»",
+    "path": "~/.gemini/antigravity-bridge/skills/apple-developer/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/apple-developer/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "article-pipeline",
+    "description": "Гонит статью владелец по стадиям: рисёрч → драфт → фактчек → голос → корректура → редактура → обложка → docx. Триггеры «прогони статью по конвейеру», «статью со всеми стадиями», «статья с фактчеком и корректурой»...",
+    "path": "~/.gemini/antigravity-bridge/skills/article-pipeline/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/article-pipeline/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "autocad-com",
+    "description": "Чертежи из кода: DXF/SVG/PDF без CAD (ГОСТ-лист, штамп, альбом планов/развёрток/спецификаций) и живой AutoCAD/nanoCAD по COM. Симптомы: «нужен DWG, а не картинка», «RPC недоступен», штамп с чужим адресом",
+    "path": "~/.gemini/antigravity-bridge/skills/autocad-com/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/autocad-com/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "away-summary",
+    "description": "Пересказ «пока тебя не было»: на чём остановились и что сделано в сессии. Триггеры: «где остановился», «recap», «while you were away»",
+    "path": "~/.gemini/antigravity-bridge/skills/away-summary/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/away-summary/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "aws-skills",
+    "description": "Разработка под AWS: CDK, Lambda, serverless, S3. Триггеры: «лямбда», «выложи на s3», «инфраструктура в aws»",
+    "path": "~/.gemini/antigravity-bridge/skills/aws-skills/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/aws-skills/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "b2b-marketing-ru",
+    "description": "B2B playbook: выбор GTM-модели (Outbound/Inbound/Partner-Led), Buying Committee, воронка TOFU/MOFU/BOFU, AI-пайплайн обогащения и cold outreach (Clay/Smartlead/Liquid), LinkedIn social selling и безопасность. Три...",
+    "path": "~/.gemini/antigravity-bridge/skills/b2b-marketing-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/b2b-marketing-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "beads",
+    "description": "Beads — git-трекер задач и багов для AI-агентов (команды bd). Триггеры: «заведи задачу в beads», «issue tracking», «список задач репо»",
+    "path": "~/.gemini/antigravity-bridge/skills/beads/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/beads/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "blender-3d",
+    "description": "Blender 5.2 + MCP for Blender (ahujasid/blender-mcp, ~/3D/blender-mcp.exe + cadquery-mcp.exe): создание и редактирование 3D-сцен, моделей, материалов, камер, освещения, физики и рендер в PNG/MP4/GLB/FBX/STL чере...",
+    "path": "~/.gemini/antigravity-bridge/skills/blender-3d/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/blender-3d/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "brand-extractor",
+    "description": "Вытащить цвета, шрифты, копирайт из сайта по URL (headless Playwright). Триггеры: «сделай в стиле нашего сайта», «вытащи цвета с сайта». НЕ чужие продукты→content-policy",
+    "path": "~/.gemini/antigravity-bridge/skills/brand-extractor/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/brand-extractor/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "brand-guidelines",
+    "description": "Официальные цвета и шрифты бренда Anthropic (палитра + Poppins/Lora) для артефактов и .pptx. Триггеры: «стиль Anthropic». НЕ бренд владелец/клиента→design-md-brands",
+    "path": "~/.gemini/antigravity-bridge/skills/brand-guidelines/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/brand-guidelines/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "brand-voice",
+    "description": "Tone of voice бренда: описание, проверка контента на соответствие, стайлгайд. Триггеры: «brand voice», «проверь на соответствие бренду»",
+    "path": "~/.gemini/antigravity-bridge/skills/brand-voice/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/brand-voice/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "btw",
+    "description": "Быстрый ответ на побочный вопрос — коротко и назад к основной задаче. Триггеры: «кстати», «/btw», «side question»",
+    "path": "~/.gemini/antigravity-bridge/skills/btw/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/btw/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "build-fix",
+    "description": "Чинит падающую сборку и ошибки типов минимальными правками до зелёного прогона. Триггеры: «не собирается», «почини сборку», «tsc ругается»",
+    "path": "~/.gemini/antigravity-bridge/skills/build-fix/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/build-fix/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "building-an-exo",
+    "description": "Справочник ExO 3.0 (OpenExO) для AI-перестройки компании: Intelligence Stack, REWRITE, Edge Twin, DRIVE/SHAPE, MTP. Триггеры: «экспоненциальная организация». НЕ маркетинг/CRO",
+    "path": "~/.gemini/antigravity-bridge/skills/building-an-exo/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/building-an-exo/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "call-prep",
+    "description": "Подготовка к продажному звонку: разведка компании и участников, повестка. Триггеры: «подготовься к звонку», «с кем встреча». НЕ саммари → /call-summary",
+    "path": "~/.gemini/antigravity-bridge/skills/call-prep/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/call-prep/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "campaign-planning",
+    "description": "Планирование маркетинговых кампаний: цели, сегменты, каналы, KPI, бюджет, дерево метрик CPM→CTR→CPL→CPA→LTV→CAC. Триггеры: «маркетинговый план»",
+    "path": "~/.gemini/antigravity-bridge/skills/campaign-planning/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/campaign-planning/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "canonical-html",
+    "description": "Канонический HTML: закрытые теги, double-quotes, без implied-close — для предсказуемых правок инструментами. Триггеры: «почини разметку», «закрой теги»",
+    "path": "~/.gemini/antigravity-bridge/skills/canonical-html/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/canonical-html/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "canvas-design",
+    "description": "Статичный визуальный арт в PNG/PDF: постер, афиша, обложка, авторская композиция. Триггеры: «сделай постер», «афиша», «нарисуй обложку». НЕ: варианты макета бок-о-бок→design-canvas; AI-картинка→image-generation",
+    "path": "~/.gemini/antigravity-bridge/skills/canvas-design/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/canvas-design/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "capi-no-code-setup",
+    "description": "Server-side события (Meta CAPI, GTM, офлайн-конверсии) БЕЗ кода — Zapier/n8n/Albato + CRM. Триггеры: «настрой CAPI». НЕ аукцион → meta-ads-launch-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/capi-no-code-setup/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/capi-no-code-setup/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "career-ops",
+    "description": "Поиск работы: скан hh.ru/LinkedIn/ATS, резюме под вакансию, оценка офферов, подготовка к собесу. Триггеры: «вакансии». НЕ поиск кандидатов → headhunter",
+    "path": "~/.gemini/antigravity-bridge/skills/career-ops/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/career-ops/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "ceo-council",
+    "description": "Параллельный разбор стратегического вопроса независимыми C-level экспертами — срезает слепые зоны. Триггеры: «совет директоров», «мнения экспертов»",
+    "path": "~/.gemini/antigravity-bridge/skills/ceo-council/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/ceo-council/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "cert-badge-factory",
+    "description": "Именные сертификаты и цифровые бейджи выпускникам обучения: генерация, проверка вёрстки, выдача в Accredible. Триггеры: «сделай сертификаты группе», «сертификат об обучении», «именные сертификаты», «бейдж за курс...",
+    "path": "~/.gemini/antigravity-bridge/skills/cert-badge-factory/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/cert-badge-factory/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "changelog-generator",
+    "description": "Changelog из git-коммитов: semver, Keep a Changelog, PR/issues через gh, git tag, GitHub Release. Триггеры: «сгенерируй changelog», «release notes»",
+    "path": "~/.gemini/antigravity-bridge/skills/changelog-generator/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/changelog-generator/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "churn-prevention-ru",
+    "description": "Отток подписчиков creator Academy: cancel-флоу, save-офферы, dunning (ЮKassa), win-back. Триггеры: «отмена подписки». НЕ цены → pricing-strategy-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/churn-prevention-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/churn-prevention-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "citp-research-ru",
+    "description": "CITP — карта «5 слоёв данных × 6 этапов воронки»: что собирать на этапе, откуда и чем. Триггеры: «где брать данные», «анализ глубинок». НЕ дизайн воронки → funnel-design-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/citp-research-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/citp-research-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "claude-design",
+    "description": "Claude Design (claude.ai/design): от AI-мокапа до production-кода, handoff-bundle. Триггеры: «claude design», «перенеси мокап в код»",
+    "path": "~/.gemini/antigravity-bridge/skills/claude-design/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/claude-design/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "claude-in-html",
+    "description": "Вызов LLM прямо из HTML-артефакта — прототипы с живой AI-фичей: чат, саммари, классификация. Триггеры: «встрой Claude в HTML», «AI inside prototype»",
+    "path": "~/.gemini/antigravity-bridge/skills/claude-in-html/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/claude-in-html/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "code-signing",
+    "description": "Подпись приложений (sign.py): Windows (Certum SimplySign: exe/dll/msi), macOS (Developer ID + нотаризация), Android (apk/aab). Триггеры: «подпиши exe/msi», «SmartScreen», «Gatekeeper», «signtool», «сертум», «нота...",
+    "path": "~/.gemini/antigravity-bridge/skills/code-signing/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/code-signing/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "codegraph",
+    "description": "Граф кода: навигация и impact-анализ кодбаз (CLI codegraph, 48 проектов). Триггеры: «кто вызывает», «что затронет изменение». НЕ правка кода",
+    "path": "~/.gemini/antigravity-bridge/skills/codegraph/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/codegraph/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "color-system-builder",
+    "description": "Из одного акцента — полная палитра: light+dark, 9-step scale, semantic, WCAG-контраст. Триггеры: «построй цветовую систему», «color tokens»",
+    "path": "~/.gemini/antigravity-bridge/skills/color-system-builder/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/color-system-builder/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "comfyui",
+    "description": "ComfyUI (Comfy-Org/ComfyUI на ~/ComfyUI + comfy-cli, your GPU 24GB VRAM): узловые (node-based) пайплайны генерации картинок, видео, ControlNet, IPAdapter, Inpainting, апскейла и анимации через JSON API воркфлоу....",
+    "path": "~/.gemini/antigravity-bridge/skills/comfyui/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/comfyui/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "comment-injector",
+    "description": "Overlay в HTML: Alt+Click кладёт в clipboard селектор и outerHTML, Shift+Alt+Click — пачку пометок. Триггеры: «ревью прототипа в браузере», «убери всё отмеченное». НЕ править мышкой→visual-edit",
+    "path": "~/.gemini/antigravity-bridge/skills/comment-injector/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/comment-injector/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "comment-replies",
+    "description": "Комментарии в голосе владелец под своими и чужими постами (ТГ, Хабр, VC, LinkedIn). Триггеры: «помоги ответить на комменты». НЕ EN+Publora → linkedin-comment-drafter",
+    "path": "~/.gemini/antigravity-bridge/skills/comment-replies/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/comment-replies/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "comparison-mode",
+    "description": "Diff двух HTML-версий: side-by-side, DOM-, pixel- и style-разница. Триггеры: «сравни две версии», «что изменилось в макете»",
+    "path": "~/.gemini/antigravity-bridge/skills/comparison-mode/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/comparison-mode/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "competitive-analysis",
+    "description": "PM-разбор конкурентов продукта: карта рынка, фичи, цены → роадмап. Триггеры: «анализ конкурентов продукта», «карта рынка». НЕ: месседжинг→competitive-analysis-mktg; батлкарта→competitive-intelligence; реклама→ad-spy",
+    "path": "~/.gemini/antigravity-bridge/skills/competitive-analysis/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/competitive-analysis/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "competitive-analysis-mktg",
+    "description": "Маркетинговый профиль конкурента: месседжинг, контент-гэпы → vs/alternative-страницы под SEO. Триггеры: «vs страница», «разбери месседжинг конкурента». НЕ: цены→competitive-analysis; батлкарта→competitive-intelli...",
+    "path": "~/.gemini/antigravity-bridge/skills/competitive-analysis-mktg/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/competitive-analysis-mktg/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "competitive-intelligence",
+    "description": "Sales-батлкарта против конкурента: HTML с матрицей сравнения и ответами на возражения для сейлза. Триггеры: «battlecard», «чем мы лучше конкурента». НЕ: рынок→competitive-analysis; месседжинг→competitive-analysis...",
+    "path": "~/.gemini/antigravity-bridge/skills/competitive-intelligence/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/competitive-intelligence/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "component-playground",
+    "description": "Storybook-подобная страница: все компоненты дизайн-системы во всех вариантах, контролы пропсов. Триггеры: «storybook страница», «all states UI»",
+    "path": "~/.gemini/antigravity-bridge/skills/component-playground/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/component-playground/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "construction-agents",
+    "description": "Агенты-расчётчики для стройки: чертежи, раскладки, проверка по СП, сметы. Симптомы: площадь и цена «на глаз», здание молча ужимается под запрос",
+    "path": "~/.gemini/antigravity-bridge/skills/construction-agents/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/construction-agents/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "content-creation",
+    "description": "Generic маркетинг-копирайт: блог, соцсети, рассылки, лендинги, кейсы, SEO copy. Триггеры: «напиши пост», «копирайт». НЕ канал владелец → tg-post",
+    "path": "~/.gemini/antigravity-bridge/skills/content-creation/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/content-creation/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "content-engine",
+    "description": "Platform-native контент из одного исходника под X, LinkedIn, Threads, Bluesky, TikTok, YouTube, рассылку. Триггеры: «контент для соцсетей», «кросспост». Публикация → postiz",
+    "path": "~/.gemini/antigravity-bridge/skills/content-engine/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/content-engine/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "content-policy",
+    "description": "Что НЕ воспроизводить: защищённые UI крупных продуктов, бренды, шрифты, brand-цвета. Триггеры: «сделай как в Notion», «можно ли копировать интерфейс»",
+    "path": "~/.gemini/antigravity-bridge/skills/content-policy/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/content-policy/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "content-research",
+    "description": "Research под контент-артефакт: источники, CRAAP, цитаты с пруфами. Триггеры: «найди источники», «проверь факты для статьи». НЕ лонгрид → /deep-research",
+    "path": "~/.gemini/antigravity-bridge/skills/content-research/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/content-research/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "content-rules",
+    "description": "Анти-слоп правила дизайна — что НЕ добавлять, чтобы не выглядело ИИ-выхлопом; проверка перед сдачей артефакта. Триггеры: «не лей воду в дизайн»",
+    "path": "~/.gemini/antigravity-bridge/skills/content-rules/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/content-rules/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "context-engineering",
+    "description": "Оптимизация контекста LLM: progressive disclosure, компрессия, structured references. Триггеры: «сжать контекст», «не влезает в контекст»",
+    "path": "~/.gemini/antigravity-bridge/skills/context-engineering/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/context-engineering/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "cookbook",
+    "description": "Готовые сценарии из скиллов под типовые задачи: питч-дек, прототип, дизайн-система, лендинг. Триггеры: «pitch deck workflow», «готовый сценарий»",
+    "path": "~/.gemini/antigravity-bridge/skills/cookbook/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/cookbook/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "cosyvoice",
+    "description": "CosyVoice 2 / 3 (FunAudioLLM/CosyVoice на ~/tools/CosyVoice, your GPU): локальная мультиязычная озвучка (TTS) и zero-shot клонирование голоса по 3–10 секундам референса, управление эмоцией/темпом через текстовые...",
+    "path": "~/.gemini/antigravity-bridge/skills/cosyvoice/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/cosyvoice/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "craft-anything",
+    "description": "Craft Anything v0.3.0 (315 tools): реверс и создание клонов десктопных/веб-приложений, игр и бинарников (Electron, Tauri, Rust/TS). Триггеры: «craft anything», «склонируй программу», «реверс бинарника». Веб→site-...",
+    "path": "~/.gemini/antigravity-bridge/skills/craft-anything/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/craft-anything/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "create-an-asset",
+    "description": "Продажные материалы под сделку: лендинг, дек. Триггеры: «sales deck», «материал для клиента». НЕ КП→kp-deck-factory; инвесторам→investor-materials; RU B2B→sales-enablement-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/create-an-asset/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/create-an-asset/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "crm-marketing-ru",
+    "description": "CRM-маркетинг и удержание: каденции (email/TG/push/SMS), триггеры, реактивация, RFM/lifecycle-сегменты, доставляемость. Триггеры: «CRM-маркетинг», «триггерные цепочки», «реактивация базы». НЕ B2B MQL→revops-ru; о...",
+    "path": "~/.gemini/antigravity-bridge/skills/crm-marketing-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/crm-marketing-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "csv-analysis",
+    "description": "Анализ CSV и Excel: статистика, графики, трансформации, выводы. Триггеры: «посчитай по csv», «что в этом csv», «анализ данных». НЕ правка/создание файла→xlsx",
+    "path": "~/.gemini/antigravity-bridge/skills/csv-analysis/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/csv-analysis/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "d3-visualization",
+    "description": "Интерактивные графики на D3.js: свои шкалы, зум, транзишены. Триггеры: «график на d3», «зум по графику». Обычный чарт и правила подачи данных→dataviz; CDN в артефакте заблокирован",
+    "path": "~/.gemini/antigravity-bridge/skills/d3-visualization/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/d3-visualization/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "daily-briefing",
+    "description": "Утренний sales-брифинг: встречи, сделки, приоритеты дня. Триггеры: «утренний брифинг», «с чего начать день». НЕ личный/семейный → brain-briefing",
+    "path": "~/.gemini/antigravity-bridge/skills/daily-briefing/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/daily-briefing/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "dark-mode-add",
+    "description": "Добавить dark mode к light-дизайну: продуманные dark-токены, не инверт. Триггеры: «тёмная тема к дизайну», «dark theme tokens»",
+    "path": "~/.gemini/antigravity-bridge/skills/dark-mode-add/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/dark-mode-add/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "database-design",
+    "description": "Схема БД, миграции, оптимизация запросов: PostgreSQL, MongoDB, Redis; нормализация, индексы. Триггеры: «дизайн базы», «оптимизируй запрос»",
+    "path": "~/.gemini/antigravity-bridge/skills/database-design/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/database-design/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "deck-themes",
+    "description": "Готовые CSS-темы для уже собранного HTML-дека <deck-stage> без бренда: minimal, editorial, dark, data, brutalist. Триггеры: «смени CSS-тему слайдов», «оформление deck-stage»",
+    "path": "~/.gemini/antigravity-bridge/skills/deck-themes/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/deck-themes/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "deepseek",
+    "description": "DeepSeek API (deepseek-chat): кодогенерация, reasoning, 128K контекст. Триггеры: «дипсик», «спроси deepseek», «дешёвая кодогенерация»",
+    "path": "~/.gemini/antigravity-bridge/skills/deepseek/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/deepseek/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "deepwiki",
+    "description": "Доки любого GitHub-репо через DeepWiki/gitmcp.io и llms.txt. Триггеры: «как устроен этот репозиторий». НЕ библиотеки → context7; свой репо → openwiki",
+    "path": "~/.gemini/antigravity-bridge/skills/deepwiki/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/deepwiki/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "design-canvas",
+    "description": "Доска сравнения: N вариантов одного макета бок-о-бок в одном HTML (pan/zoom, фокус) — выбрать лучший. Триггеры: «сравни 3 версии», «покажи варианты рядом». НЕ: постер/арт→canvas-design; diff двух версий→compariso...",
+    "path": "~/.gemini/antigravity-bridge/skills/design-canvas/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/design-canvas/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "design-guide",
+    "description": "Справочная памятка дизайн-вкуса — только читать: иерархия, ритм, плотность, копирайт. Триггеры: «дизайн-памятка», «чек-лист вкуса». НЕ: сделать макет→design-orchestrator; шкалы вкуса→design-taste; QA→design-guard...",
+    "path": "~/.gemini/antigravity-bridge/skills/design-guide/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/design-guide/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "design-md-brands",
+    "description": "Банк DESIGN.md: 73 бренда (Stripe, Linear, Notion) + 287 сайтов инди-эстетики. Триггеры: «как у Linear», «современный лендинг», «портфолио-стиль». НЕ по URL → brand-extractor",
+    "path": "~/.gemini/antigravity-bridge/skills/design-md-brands/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/design-md-brands/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "design-system-create",
+    "description": "Собрать дизайн-систему с нуля: токены, типографика, компоненты, гайдлайны. Триггеры: «создай дизайн-систему», «UI-кит», «общие токены проекта»",
+    "path": "~/.gemini/antigravity-bridge/skills/design-system-create/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/design-system-create/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "design-tokens-w3c",
+    "description": "Экспорт дизайн-токенов в W3C DTCG tokens.json: Style Dictionary, Token Studio. Триггеры: «экспорт токенов», «отдай токены команде»",
+    "path": "~/.gemini/antigravity-bridge/skills/design-tokens-w3c/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/design-tokens-w3c/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "dev-handoff",
+    "description": "Handoff-пакет разработчику из готового HTML: токены, компоненты, README. Триггеры: «пакет для разраба», «передать разработчику», «хендофф»",
+    "path": "~/.gemini/antigravity-bridge/skills/dev-handoff/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/dev-handoff/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "developer-growth",
+    "description": "Оценка и рост разработчика: skills matrix, анализ git-вклада, PDP, gap до senior. Триггеры: «оцени мои навыки», «план развития». НЕ вакансии → career-ops",
+    "path": "~/.gemini/antigravity-bridge/skills/developer-growth/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/developer-growth/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "device-frames",
+    "description": "CSS-рамки iOS, Android, окно macOS и браузера вокруг макета. Триггеры: «в iPhone», «iOS frame», «browser frame»",
+    "path": "~/.gemini/antigravity-bridge/skills/device-frames/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/device-frames/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "did",
+    "description": "D-ID: говорящая голова из фото + текст или аудио. Триггеры: «озвучь фото», «видео-презентер из фотографии». НЕ аватар владелец → heygen",
+    "path": "~/.gemini/antigravity-bridge/skills/did/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/did/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "doc-coauthoring",
+    "description": "Совместное написание дока: контекст → структура → тест свежим читателем. Триггеры: «напиши документ», «помоги написать RFC». НЕ PRD → feature-spec",
+    "path": "~/.gemini/antigravity-bridge/skills/doc-coauthoring/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/doc-coauthoring/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "document-import",
+    "description": "Извлечь текст и картинки из PDF/DOCX/PPTX/скетча для прототипа или дека. Триггеры: «из PDF в слайды», «DOCX в лендинг». НЕ переверстать дек 1-в-1→pptx-import",
+    "path": "~/.gemini/antigravity-bridge/skills/document-import/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/document-import/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "domain-brainstormer",
+    "description": "Подбор доменных имён и проверка их доступности. Триггеры: «придумай домен», «доменное имя», «свободен ли домен», «domain name», «как назвать сайт»",
+    "path": "~/.gemini/antigravity-bridge/skills/domain-brainstormer/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/domain-brainstormer/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "dream",
+    "description": "Уборка всей памяти + Second Brain sleeptime: supersede, decay, prune, promote, TOP-INSTINCTS. Триггеры: «консолидируй память», «сон мозга». НЕ записать новое→memory-agent",
+    "path": "~/.gemini/antigravity-bridge/skills/dream/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/dream/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "edit-banana",
+    "description": "Диаграмма PNG/JPG → редактируемый DrawIO XML (локально ~/Edit-Banana). Триггеры: «png в drawio», «отредачить текст на картинке», «таблица из скриншота»",
+    "path": "~/.gemini/antigravity-bridge/skills/edit-banana/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/edit-banana/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "editorial-diagrams",
+    "description": "Редакционные HTML+SVG диаграммы (52 типа: архитектура, architecture-delta, петли, воронки, waterfall, heatmap, axonometric, Wardley, Sankey, UML, event modeling) без Mermaid-слопа, с импортом Mermaid/draw.io/Exca...",
+    "path": "~/.gemini/antigravity-bridge/skills/editorial-diagrams/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/editorial-diagrams/GUIDE.md",
+    "scripts_dir": "~/.gemini/antigravity-bridge/skills/editorial-diagrams/scripts"
+  },
+  {
+    "name": "elephant-goldfish",
+    "description": "Проектирование ТЗ/спек по методу Google Elephant-Goldfish: Слон пишет спеку с контекстом, Золотая рыбка атакует без контекста. Триггеры: «сделай спеку», «проверь ТЗ золотой рыбкой», «egm»",
+    "path": "~/.gemini/antigravity-bridge/skills/elephant-goldfish/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/elephant-goldfish/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "emil-design-eng",
+    "description": "Философия UI-полиша Emil Kowalski: анимации, микродетали. Триггеры: «отполируй интерфейс», «UI polish». Цифры → review-animations/STANDARDS.md",
+    "path": "~/.gemini/antigravity-bridge/skills/emil-design-eng/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/emil-design-eng/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "epub-tools",
+    "description": "EPUB: чтение, поиск по главам, сборка из Markdown (ebooklib). Триггеры: «прочитай epub», «конвертируй в epub», «электронная книга», kindle",
+    "path": "~/.gemini/antigravity-bridge/skills/epub-tools/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/epub-tools/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "export-pdf",
+    "description": "Печать HTML-макета или дека в PDF через headless Chrome (Playwright), слайд = страница. Триггеры: «html в pdf», «сохрани в pdf»",
+    "path": "~/.gemini/antigravity-bridge/skills/export-pdf/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/export-pdf/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "export-png",
+    "description": "PNG-скриншоты слайдов/экранов через Playwright: кадр на слайд или по селектору. Триггеры: «html в png», «выгрузи слайды картинками», «социалки cover». НЕ тест UI→webapp-testing",
+    "path": "~/.gemini/antigravity-bridge/skills/export-png/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/export-png/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "export-pptx",
+    "description": "HTML-дек в PPTX: режим картинок (надёжный) или редактируемый (нативный текст, pptxgenjs). Триггеры: «html в pptx», «выгрузи в PowerPoint»",
+    "path": "~/.gemini/antigravity-bridge/skills/export-pptx/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/export-pptx/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "file-converter",
+    "description": "Локальная конвертация форматов: Word↔PDF, Excel→CSV, что угодно→Markdown (markitdown). Триггеры: «конвертируй файл», «word в pdf». НЕ извлечь текст из pdf→pdf; сканы→ocr-restore",
+    "path": "~/.gemini/antigravity-bridge/skills/file-converter/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/file-converter/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "file-organizer",
+    "description": "Раскладка файлов по контексту, типу и дате с автоматизацией. Триггеры: «организуй файлы», «разбери папку», «наведи порядок в загрузках», «sort files»",
+    "path": "~/.gemini/antigravity-bridge/skills/file-organizer/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/file-organizer/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "fonts-bundle",
+    "description": "Готовые блоки <link> для пар шрифтов Google Fonts (веса, subset) + system-стек. Триггеры: «подключи шрифты», «пара шрифтов»",
+    "path": "~/.gemini/antigravity-bridge/skills/fonts-bundle/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/fonts-bundle/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "form-cro-ru",
+    "description": "Конверсия форм захвата: заявка, регистрация, лид-магнит. Триггеры: «форма не конвертит», «форма регистрации», «не доходят до конца регистрации». НЕ активация→onboarding-cro-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/form-cro-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/form-cro-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "forms-a11y",
+    "description": "Как размечать доступную форму: label, ошибки, focus-management, fieldset. Триггеры: «доступная форма», «accessible form». НЕ прогнать проверку→a11y-audit",
+    "path": "~/.gemini/antigravity-bridge/skills/forms-a11y/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/forms-a11y/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "free-tools-lead-magnets-ru",
+    "description": "Лид-магниты и бесплатные тулы: калькуляторы, квизы, чек-листы (engineering as marketing). Триггеры: «ROI-калькулятор», «что отдать за email». НЕ вёрстка→interactive-prototype",
+    "path": "~/.gemini/antigravity-bridge/skills/free-tools-lead-magnets-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/free-tools-lead-magnets-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "frontend-design",
+    "description": "5 эстетических пресетов, когда у проекта нет дизайн-системы: типографика, цвет, ритм. Триггеры: «просто сделай красиво», «soft brutalism». Шире про UI/UX→плагин frontend-design",
+    "path": "~/.gemini/antigravity-bridge/skills/frontend-design/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/frontend-design/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "full-funnel-analytics-ru",
+    "description": "Сквозная когортная аналитика и вайбкодинг DWH: физика данных, потери 20-40%, сверка с кассой, Predict LTV. Триггеры: «сквозная аналитика», «full-funnel», «потери данных в аналитике», «завайбкодить аналитику». НЕ...",
+    "path": "~/.gemini/antigravity-bridge/skills/full-funnel-analytics-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/full-funnel-analytics-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "funnel-design-ru",
+    "description": "Проектирование воронок: дерево метрик CPM→CPL→LTV, 8 типов, лиды A/B/C/D. Триггеры: «спроектируй воронку», «дерево метрик», «трипваер». НЕ CRM-стадии→revops-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/funnel-design-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/funnel-design-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "gamma",
+    "description": "Генерация презентаций и доков через Gamma Generate API + экспорт PDF/PPTX/PNG; ключ GAMMA_API_KEY мёртв — сперва перевыпустить. Триггеры: «презентация в Gamma», «gamma api»",
+    "path": "~/.gemini/antigravity-bridge/skills/gamma/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/gamma/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "gemini-3-pro",
+    "description": "Google AI API (GOOGLE_API_KEY): Gemini text 2M контекст, embeddings, TTS, grounding. Триггеры: «gemini api», «спроси gemini». НЕ картинки→image-generation",
+    "path": "~/.gemini/antigravity-bridge/skills/gemini-3-pro/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/gemini-3-pro/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "generate-report-header",
+    "description": "Единая шапка отчётов агентов: тип, версия, статус, время, фаза. Служебный навык воркеров. Триггеры: «шапка отчёта», «оформи отчёт агента»",
+    "path": "~/.gemini/antigravity-bridge/skills/generate-report-header/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/generate-report-header/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "geo-aeo-ru",
+    "description": "GEO/AEO/LLM SEO — видимость бренда в ответах ChatGPT, Perplexity, (regional LLM A); Citation Share (5x3), RAG-доноры, JSON-LD sameAs. Триггеры: «попасть в ответы AI». НЕ контент под Яндекс→seo-machine-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/geo-aeo-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/geo-aeo-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "git-workflow",
+    "description": "Git: коммиты, ветки, PR, merge-конфликты, анализ истории. Триггеры: «конфликт при мерже», «заведи ветку», «оформи PR»",
+    "path": "~/.gemini/antigravity-bridge/skills/git-workflow/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/git-workflow/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "github-gem-seeker",
+    "description": "Поиск проверенного open source на GitHub вместо кода с нуля. Триггеры: «найди библиотеку», «есть готовое решение», «найди репо»",
+    "path": "~/.gemini/antigravity-bridge/skills/github-gem-seeker/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/github-gem-seeker/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "github-import",
+    "description": "Импорт файлов GitHub-репо как контекст: токены, компоненты, стили. Триггеры: «сделай в стиле этого репо», «из репо токены», «воссоздай UI»",
+    "path": "~/.gemini/antigravity-bridge/skills/github-import/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/github-import/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "google-ads-pro-ru",
+    "description": "Google Ads playbook (СНГ/мир): Search, PMax, YouTube, семантика, ставки, аудитории. Триггеры: «Google Ads», «PMax», «RSA». НЕ: Директ→yandex-direct-pro-ru; API→/gads",
+    "path": "~/.gemini/antigravity-bridge/skills/google-ads-pro-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/google-ads-pro-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "gstack",
+    "description": "Быстрый headless-браузер (~100 мс) для QA: дифф снапшотов, скриншоты. Триггеры: «проверь деплой», «gstack browse». НЕ: мой Chrome→dev-browser; антибот→playwright-automation",
+    "path": "~/.gemini/antigravity-bridge/skills/gstack/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/gstack/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "home-assistant",
+    "description": "Умный дом Home Assistant через ha_client.py: состояния, сервисы, история, события. Триггеры: «включи свет через HA», «hass». НЕ Яндекс/Алиса → yandex",
+    "path": "~/.gemini/antigravity-bridge/skills/home-assistant/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/home-assistant/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "html-email",
+    "description": "HTML-письма: табличная разметка, inline CSS, Outlook-safe, dark-mode. Триггеры: «newsletter html», «MJML», «transactional email». НЕ обычная веб-страница",
+    "path": "~/.gemini/antigravity-bridge/skills/html-email/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/html-email/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "hyperframes",
+    "description": "Видео из HTML/CSS/GSAP через HyperFrames от HeyGen: моушн-графика, промо, титры, слайды, порт из Remotion. Триггеры: «hyperframes», «видео из html», «gsap в mp4». НЕ: Remotion-проекты→video-shotcraft/sketch-cours...",
+    "path": "~/.gemini/antigravity-bridge/skills/hyperframes/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/hyperframes/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "i18n-stress-test",
+    "description": "Стресс-тест локализации перед сдачей макета: немецкий, арабский RTL, японский, emoji-переполнение. Триггеры: «длинные слова», «RTL тест»",
+    "path": "~/.gemini/antigravity-bridge/skills/i18n-stress-test/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/i18n-stress-test/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "image-enhancer",
+    "description": "Улучшение картинок: апскейл, denoise, оптимизация (Pillow/OpenCV/Real-ESRGAN). Триггеры: «улучши качество», «картинка мыльная». НЕ перерисовать заново→nano-banana-pro",
+    "path": "~/.gemini/antigravity-bridge/skills/image-enhancer/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/image-enhancer/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "impeccable",
+    "description": "Словарь UI-правок Impeccable: polish, bolder, quieter, critique, distill, typeset, colorize, animate; улучшение конкретного экрана или компонента",
+    "path": "~/.gemini/antigravity-bridge/skills/impeccable/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/impeccable/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "influencer-buying-ru",
+    "description": "Закуп у блогеров и пабликов вне Telegram (Instagram, YouTube, TikTok, VK); НЕ TG-посевы → tg-channel-buyout-ru. Триггеры: «закуп у блогеров», «сколько платить блогеру», «проверить блогера на накрутку», «интеграци...",
+    "path": "~/.gemini/antigravity-bridge/skills/influencer-buying-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/influencer-buying-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "interactive-prototype",
+    "description": "Кликабельный React-прототип в одном HTML (inline JSX, Babel): state, переходы, валидация форм. Триггеры: «интерактивный прототип», «кликабельный мокап»",
+    "path": "~/.gemini/antigravity-bridge/skills/interactive-prototype/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/interactive-prototype/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "internal-comms",
+    "description": "Внутренние коммуникации: статус-репорты, 3P-апдейты, рассылки, FAQ, инциденты. Триггеры: «письмо команде», «объявление сотрудникам», «статус-репорт по проекту». НЕ апдейт под стейкхолдера→stakeholder-comms",
+    "path": "~/.gemini/antigravity-bridge/skills/internal-comms/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/internal-comms/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "investor-materials",
+    "description": "Материалы для инвесторов: питч-дек, one-pager, меморандум, финмодель, заявки в акселераторы. Триггеры: «питч-дек», «финмодель», «фандрейзинг»",
+    "path": "~/.gemini/antigravity-bridge/skills/investor-materials/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/investor-materials/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "invoice-organizer",
+    "description": "Разбор счетов и чеков для налогов и учёта расходов. Триггеры: «разбери инвойсы», «расходы за месяц», «собери документы для налоговой»",
+    "path": "~/.gemini/antigravity-bridge/skills/invoice-organizer/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/invoice-organizer/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "javascript-typescript-dev",
+    "description": "Разработка на JS/TS: React, Next.js, Node.js, тесты Jest/Vitest/Playwright. Триггеры: «напиши на typescript», «react-компонент», «типизируй»",
+    "path": "~/.gemini/antigravity-bridge/skills/javascript-typescript-dev/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/javascript-typescript-dev/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "jtbd",
+    "description": "AJTBD и Next Move Theory: работы клиента, сегментация по работам, Forces/Switch Interview, ODI. Триггеры: «JTBD», «граф работ», «NMT». НЕ CustDev→user-research-synthesis",
+    "path": "~/.gemini/antigravity-bridge/skills/jtbd/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/jtbd/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "kimi",
+    "description": "Kimi у Moonshot (KIMI_API_KEY, модель kimi-k3): глубокий reasoning, код-анализ, алгоритмы. Триггеры: «спроси кими», «Kimi K2», «Kimi K3»",
+    "path": "~/.gemini/antigravity-bridge/skills/kimi/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/kimi/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "landing-page-effects",
+    "description": "Библиотека 50+ эффектов лендингов, эталон index-creator.html; шрифты, палитра creator/Tilda. Триггеры: «эффекты лендинга», «глитч», «неоновая кнопка», «кастомный курсор»",
+    "path": "~/.gemini/antigravity-bridge/skills/landing-page-effects/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/landing-page-effects/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "last30days",
+    "description": "Что говорят о теме за 30 дней: посты и вовлечённость Reddit, X, YouTube, TikTok, HN, GitHub. Триггеры: «что обсуждают», «тренды соцсетей», «last30». НЕ только Reddit/HN→reddit-hn",
+    "path": "~/.gemini/antigravity-bridge/skills/last30days/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/last30days/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "launch-strategy-ru",
+    "description": "Стратегия запусков: когорта Academy, воркшоп, конференция; ORB-фреймворк, RU-поверхности vc.ru/Habr/TG. Триггеры: «лонч», «лист ожидания», «ранний доступ»",
+    "path": "~/.gemini/antigravity-bridge/skills/launch-strategy-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/launch-strategy-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "license-check",
+    "description": "Проверка лицензий ассетов перед публикацией: шрифты не-OFL, неподписанный stock, img без alt. Триггеры: «лицензии шрифтов», «Getty риск»",
+    "path": "~/.gemini/antigravity-bridge/skills/license-check/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/license-check/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "linkedin",
+    "description": "Разведка в LinkedIn (только чтение): профили людей и компаний, чужие посты, контакты. Триггеры: «пробей профиль linkedin», «найди контакты в linkedin». НЕ: свой пост→linkedin-post-creator; коммент→linkedin-commen...",
+    "path": "~/.gemini/antigravity-bridge/skills/linkedin/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/linkedin/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "linkedin-comment-drafter",
+    "description": "Комментарии под чужими постами LinkedIn (EN): черновик, ответ автору в треде, постинг через Publora. Триггеры: «коммент на linkedin», «автор ответил». НЕ: пост→linkedin-post-creator; RU-комменты владелец→comment-...",
+    "path": "~/.gemini/antigravity-bridge/skills/linkedin-comment-drafter/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/linkedin-comment-drafter/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "linkedin-employee-advocacy",
+    "description": "Employee advocacy в LinkedIn: 14-дневный запуск, посты сотрудников, governance, ROI. Триггеры: «сотрудники должны постить», «раскачать команду в linkedin»",
+    "path": "~/.gemini/antigravity-bridge/skills/linkedin-employee-advocacy/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/linkedin-employee-advocacy/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "linkedin-humanizer",
+    "description": "Чистка EN-текстов LinkedIn от AI-tells: humanize 3 tiers, emoji-детектор, тест детекторов GPTZero/ZeroGPT. Триггеры: «убери AI tells», «детекторы AI». НЕ русские тексты→de-ai-ify",
+    "path": "~/.gemini/antigravity-bridge/skills/linkedin-humanizer/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/linkedin-humanizer/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "linkedin-post-writer",
+    "description": "EN-посты LinkedIn для клиента или бренда на viral hook-формулах; разбор чужого viral-поста. Триггеры: «hook formula», «разбери viral пост». НЕ: пост от владелец→linkedin-post-creator; коммент→linkedin-comment-dra...",
+    "path": "~/.gemini/antigravity-bridge/skills/linkedin-post-writer/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/linkedin-post-writer/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "linkedin-profile-optimizer",
+    "description": "Аудит и переписывание профиля LinkedIn: headline, About, Featured, баннер, навыки. Триггеры: «профиль linkedin», «перепиши headline», «аудит профиля»",
+    "path": "~/.gemini/antigravity-bridge/skills/linkedin-profile-optimizer/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/linkedin-profile-optimizer/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "live-preview",
+    "description": "Локальный сервер с auto-reload для итеративной работы над HTML/CSS — браузер обновляется при сохранении. Триггеры: «live reload», «browser-sync»",
+    "path": "~/.gemini/antigravity-bridge/skills/live-preview/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/live-preview/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "llm-evals",
+    "description": "Эвалы LLM/агентов: golden-set, LLM-судья + метрики, вердикт keep/rollback, свип моделей и effort. Триггеры: «судья-LLM», «grader», «сделай эвал». НЕ фактчек→check-skill-solo",
+    "path": "~/.gemini/antigravity-bridge/skills/llm-evals/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/llm-evals/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "manim",
+    "description": "Manim Community v0.20.1 (3Blue1Brown math/science/algorithm animation engine): программная генерация математических анимаций, формул LaTeX, графиков функций, нейросетей, матриц, геометрических доказательств и алг...",
+    "path": "~/.gemini/antigravity-bridge/skills/manim/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/manim/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "manus",
+    "description": "Автономная облачная задача в Manus (REST API v2, manus_helper.py): research, browsing, код. Триггеры: «запусти в Manus». НЕ слайды→manus-slides. Слэш-запуск→команда /manus",
+    "path": "~/.gemini/antigravity-bridge/skills/manus/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/manus/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "manychat-funnel-ru",
+    "description": "Автоворонки ManyChat «коммент → директ» для Instagram/FB/Telegram. Триггеры: «автоворонка инстаграм», «лиды из SMM». НЕ свои боты→telegram-bot-toolkit",
+    "path": "~/.gemini/antigravity-bridge/skills/manychat-funnel-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/manychat-funnel-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "maps-places",
+    "description": "Поиск мест, адресов и геокодинг: 12 провайдеров — Google Places, Yandex Geosearch, 2GIS, OSM, Airbnb. Триггеры: «найди ресторан», «координаты адреса»",
+    "path": "~/.gemini/antigravity-bridge/skills/maps-places/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/maps-places/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "market-selection-ru",
+    "description": "Выбор рынка: страна, TAM, CustDev, 20 вопросов фаундерам. Триггеры: «выбор рынка», «в какую страну выходить». НЕ запуск→launch-strategy-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/market-selection-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/market-selection-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "marketing-decisions-ru",
+    "description": "Контур маркетинговых решений, когда неясно где проблема: гипотеза → тест; ABCDX, сегмент А. Триггеры: «почему не растём», «маркетинг не работает»",
+    "path": "~/.gemini/antigravity-bridge/skills/marketing-decisions-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/marketing-decisions-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "marketing-loops-ru",
+    "description": "Маркетинг-петли — воркфлоу по расписанию: SEO-скан, churn-watch. Триггеры: «маркетинг-петля», «маркетинг на автопилоте». НЕ разовое→marketing-masterminds-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/marketing-loops-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/marketing-loops-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "marketing-masterminds-ru",
+    "description": "Разбор кейса через банк 38 живых прецедентов (потоки 7.0 + 8.0 целиком, включая ММ1–6 и Демо-день) и 65 нестандартных тактик → план на неделю; операционка обучающего потока. Триггеры: «разбери кейс», «перформанс...",
+    "path": "~/.gemini/antigravity-bridge/skills/marketing-masterminds-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/marketing-masterminds-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "marketing-psychology-ru",
+    "description": "70+ ментальных моделей психологии к лендингу/офферу/письму: правки «было→стало». Триггеры: «якорение», «почему не покупают». НЕ CRO страницы→*-cro-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/marketing-psychology-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/marketing-psychology-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "marketing-team-builder-ru",
+    "description": "Найм маркетинг-команды, отбор агентств и подрядчиков, карьера маркетолога: карта ролей, 30/60/90, KPI. Триггеры: «найм маркетолога», «нанять CMO», «выбрать агентство»",
+    "path": "~/.gemini/antigravity-bridge/skills/marketing-team-builder-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/marketing-team-builder-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "marp-presentations",
+    "description": "Marp: Markdown → слайды (HTML/PDF/PPTX) через npx marp-cli, бесплатная альтернатива Gamma. Триггеры: «слайды из markdown», «marp»",
+    "path": "~/.gemini/antigravity-bridge/skills/marp-presentations/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/marp-presentations/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "mcp-builder",
+    "description": "Разработка MCP-серверов (Python FastMCP / TS SDK) и дизайн инструментов агента. Триггеры: «создай MCP», «спроектируй инструменты агента»",
+    "path": "~/.gemini/antigravity-bridge/skills/mcp-builder/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/mcp-builder/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "media-planning-ru",
+    "description": "Выбор рекламного канала ДО настройки: матрица ниша×бюджет→канал. Триггеры: «куда лить трафик», «медиаплан». НЕ настройка канала→его playbook",
+    "path": "~/.gemini/antigravity-bridge/skills/media-planning-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/media-planning-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "memory-agent",
+    "description": "Оркестратор 4 слоёв памяти: файлы, граф, чаты, Second Brain. Триггеры: «запомни», «что решали про». НЕ: готовый документ→save-knowledge-base; уборка→dream; связи→graph-memory",
+    "path": "~/.gemini/antigravity-bridge/skills/memory-agent/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/memory-agent/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "meta-ads-analyzer",
+    "description": "Диагностика кампаний Meta Ads: Breakdown Effect. Триггеры: «почему дорого в Meta», «не выходит из обучения». НЕ запуск→meta-ads-launch-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/meta-ads-analyzer/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/meta-ads-analyzer/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "meta-ads-launch-ru",
+    "description": "Запуск своей Meta Ads (не РФ): Pixel + CAPI, аудитории, Lookalike. Триггеры: «запусти Meta Ads», «настрой Pixel», «Lookalike-аудитория». НЕ серверные события без кода→capi-no-code-setup; НЕ диагностика→meta-ads-a...",
+    "path": "~/.gemini/antigravity-bridge/skills/meta-ads-launch-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/meta-ads-launch-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "metrics-tracking",
+    "description": "Продуктовые метрики: OKR, north star, дашборды, еженедельные разборы. Триггеры: «продуктовые метрики», «собери дашборд метрик»",
+    "path": "~/.gemini/antigravity-bridge/skills/metrics-tracking/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/metrics-tracking/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "microinteractions",
+    "description": "Готовые snippets анимированных микро-фич: skeleton, success-tick, stagger reveal, parallax. Триггеры: «оживи прототип», «hover эффекты»",
+    "path": "~/.gemini/antigravity-bridge/skills/microinteractions/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/microinteractions/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "mobile-overlays",
+    "description": "Мобильные оверлеи поверх device-frames: iOS-клавиатура, bottom sheet, тосты. Триггеры: «action sheet», «toast», «mobile UI overlay»",
+    "path": "~/.gemini/antigravity-bridge/skills/mobile-overlays/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/mobile-overlays/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "moodboard",
+    "description": "HTML-мудборд из 5-15 референсов с палитрой из картинок — согласовать визуальный язык на старте. Триггеры: «собери референсы», «извлеки палитру»",
+    "path": "~/.gemini/antigravity-bridge/skills/moodboard/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/moodboard/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "n8n",
+    "description": "n8n workflow automation: API, ноды, MCP + локальный каталог 2061 готового воркфлоу. Триггеры: «сценарий в n8n», «нода n8n», «автоматизация»",
+    "path": "~/.gemini/antigravity-bridge/skills/n8n/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/n8n/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "notebooklm",
+    "description": "Google NotebookLM (notebooklm-py): подкасты, deep research, квизы, mind maps из PDF/URL/YouTube. Триггеры: «создай подкаст», «quiz из документов»",
+    "path": "~/.gemini/antigravity-bridge/skills/notebooklm/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/notebooklm/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "obs-losslesscut",
+    "description": "OBS Studio (obs64.exe + obsws-python WebSocket API) и LosslessCut v3.70.2 (~/tools/LosslessCut/LosslessCut.exe + генератор проектных файлов .llc и мгновенная нарезка видео по ключевым кадрам без перекодирования и...",
+    "path": "~/.gemini/antigravity-bridge/skills/obs-losslesscut/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/obs-losslesscut/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "ocr-restore",
+    "description": "Восстановление битого OCR по ступеням с оценкой качества: склейки, мусорные символы. Триггеры: «битый OCR», «скан распознан криво»",
+    "path": "~/.gemini/antigravity-bridge/skills/ocr-restore/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/ocr-restore/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "offers-ru",
+    "description": "Конструирование офферов: value equation, бонус-стек, risk reversal. Триггеры: «Хормози», «почему оффер не конвертит». НЕ цены→pricing-strategy-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/offers-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/offers-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "officecli",
+    "description": "Create, analyze, proofread, and modify Office documents (.docx, .xlsx, .pptx) using the officecli CLI tool. Use when the user wants to create, inspect, check formatting, find issues, add charts, or modify Office...",
+    "path": "~/.gemini/antigravity-bridge/skills/officecli/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/officecli/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "onboarding-cro-ru",
+    "description": "Онбординг и активация trial creator Academy — до аха-момента. Триггеры: «activation rate», «дроп после регистрации». НЕ: сама форма→form-cro-ru; апгрейд→paywall-cro-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/onboarding-cro-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/onboarding-cro-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "onboarding-ux",
+    "description": "Паттерны первого запуска: welcome, tour, empty-states. Триггеры: «первый запуск», «setup wizard», «TTV». НЕ активация Academy→onboarding-cro-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/onboarding-ux/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/onboarding-ux/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "open-design",
+    "description": "Поднимает локальный дизайн-тул Open Design: свой UI, бренд-системы, экспорт PDF/PPTX/ZIP. Триггеры: «open design», «запусти дизайн приложение». НЕ в сессии→design-orchestrator",
+    "path": "~/.gemini/antigravity-bridge/skills/open-design/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/open-design/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "openai-dalle",
+    "description": "OpenAI media API (OPENAI_API_KEY): gpt-image-2.5 генерация и edit до 16 референсов, прозрачный фон, транскрипция, TTS, embeddings. Дефолт картинок NB2→image-generation; видео у OpenAI больше нет→video-generation",
+    "path": "~/.gemini/antigravity-bridge/skills/openai-dalle/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/openai-dalle/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "openwiki",
+    "description": "Агентная wiki кодбазы CLI openwiki (langchain-ai) + авто-PR доков в CI: openwiki/, AGENTS.md. Триггеры: «agent wiki для репо». НЕ чужой репо→deepwiki",
+    "path": "~/.gemini/antigravity-bridge/skills/openwiki/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/openwiki/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "osint-recon",
+    "description": "Разведка инфраструктуры домена/IP CLI osint_client.py: DNS, whois, субдомены, порты/CVE, санкции. Триггеры: «пробей домен». НЕ люди→social-intel",
+    "path": "~/.gemini/antigravity-bridge/skills/osint-recon/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/osint-recon/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "ozon-shopping",
+    "description": "Ozon глазами покупателя: поиск, карточки, цены, отзывы с отсевом накрутки (MCP ozon-shopping). Триггеры: «найди на озоне», «сравни на ozon», «стоит ли брать», «отзывы накручены?», «за что ругают». НЕ кабинет прод...",
+    "path": "~/.gemini/antigravity-bridge/skills/ozon-shopping/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/ozon-shopping/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "page-cro-ru",
+    "description": "CRO лендингов и страниц (RU): 179 тактик конверсии, первый экран performance-эксперт, аудит 4 сегментов, JTBD воронки и Message Match. Триггеры: «улучши лендинг», «страница не конвертит», «CRO лендинга». НЕ попапы→popup-cro-r...",
+    "path": "~/.gemini/antigravity-bridge/skills/page-cro-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/page-cro-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "paper-collage-video",
+    "description": "Бумажный коллаж-ролик 9:16 на Remotion: вырезки и фото движутся сами, субтитры по словам, плёнка, CTA. Триггеры: «бумажный анонс», «ролик из вырезок», «коллаж-приглашение». НЕ: промо UI→video-shotcraft; скетч→ske...",
+    "path": "~/.gemini/antigravity-bridge/skills/paper-collage-video/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/paper-collage-video/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "parse-git-status",
+    "description": "Разбор вывода git status в структуру: staged, изменённые, ветка, ahead/behind. Служебный для пре-флайт-проверок. Триггеры: «разбери git status»",
+    "path": "~/.gemini/antigravity-bridge/skills/parse-git-status/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/parse-git-status/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "paywall-cro-ru",
+    "description": "Пейволлы, экраны апгрейда и фиче-гейты creator Academy: trial→платящий. Триггеры: «feature gate», «trial to paid». НЕ: страница тарифов→page-cro-ru; попап на сайте→popup-cro-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/paywall-cro-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/paywall-cro-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "perf-audit",
+    "description": "Lighthouse в headless перед публикацией страницы: LCP, CLS, TBT, размер бандла, конкретные советы. Триггеры: «Core Web Vitals», «оптимизация перформанс»",
+    "path": "~/.gemini/antigravity-bridge/skills/perf-audit/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/perf-audit/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "performance-analytics",
+    "description": "Метрики маркетинг-каналов и tracking plan: атрибуция, server-side GTM, недельный AI-разбор рекламного канала. Триггеры: «ROMI vs ROAS», «UTM-структура», «фаза обучения по платформам», «недельный разбор канала с ИИ»",
+    "path": "~/.gemini/antigravity-bridge/skills/performance-analytics/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/performance-analytics/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "pgvector-rag",
+    "description": "RAG на pgvector: чанкинг, эмбеддинги, ingest — production-решения из ExampleCompany. Триггеры: «сделай RAG», «чанкинг документов», «векторный поиск»",
+    "path": "~/.gemini/antigravity-bridge/skills/pgvector-rag/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/pgvector-rag/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "pinecone",
+    "description": "Pinecone vector DB (PINECONE_API_KEY): serverless-индексы, semantic search, RAG. Триггеры: «векторная база», «семантический поиск». НЕ Postgres/pgvector→pgvector-rag",
+    "path": "~/.gemini/antigravity-bridge/skills/pinecone/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/pinecone/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "pixelfx",
+    "description": "244 процедурных pixel-art эффекта: огонь, магия, погода, атаки и UI. Подбор, адаптация Canvas и экспорт спрайтов в ./video-jobs",
+    "path": "~/.gemini/antigravity-bridge/skills/pixelfx/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/pixelfx/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "placeholders",
+    "description": "Плейсхолдеры картинок и иконок, когда реального ассета нет: полосатый SVG с подписью. Триггеры: «placeholder image», «аватар инициалы»",
+    "path": "~/.gemini/antigravity-bridge/skills/placeholders/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/placeholders/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "popup-cro-ru",
+    "description": "Попапы, модалки, баннеры: захват email на your-domain.invalid, exit-intent. Триггеры: «всплывающее окно», «sticky bar». НЕ: поля→form-cro-ru; апгрейд в продукте→paywall-cro-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/popup-cro-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/popup-cro-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "pptx-import",
+    "description": "Распаковать PPTX как zip, извлечь текст/картинки/координаты из XML — переверстать чужой дек в HTML. Триггеры: «прочитай pptx», «распакуй презентацию»",
+    "path": "~/.gemini/antigravity-bridge/skills/pptx-import/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/pptx-import/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "pr-outreach-ru",
+    "description": "PR-аутрич RU: питчи журналистам, Pressfeed (вместо HARO), newsjacking, пресс-кит. Триггеры: «инфоповод», «попасть в СМИ». НЕ статья→rbc/habr/vc-post",
+    "path": "~/.gemini/antigravity-bridge/skills/pr-outreach-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/pr-outreach-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "pricelist-latin-check",
+    "description": "Латиница в кириллическом тексте прайсов и каталогов Excel: опечатки c/C, отчёт с заливкой. Триггеры: «проверь прайс», «латиница в прайсе»",
+    "path": "~/.gemini/antigravity-bridge/skills/pricelist-latin-check/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/pricelist-latin-check/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "pricing-strategy-ru",
+    "description": "Ценообразование и упаковка: тарифы Academy, trial, value metric. Триггеры: «сколько брать за», «freemium». НЕ экраны апгрейда→paywall-cro-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/pricing-strategy-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/pricing-strategy-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "print-styles",
+    "description": "Print stylesheet, чтобы Cmd+P давал приличный результат. Триггеры: «стили для печати», «@media print», «page-break»",
+    "path": "~/.gemini/antigravity-bridge/skills/print-styles/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/print-styles/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "privacy-filter",
+    "description": "Локальный PII-фильтр (OpenAI opf, on-device): обезличить текст перед облачным LLM, обратимая редакция. Триггеры: «обезличь текст», «найди ПД»",
+    "path": "~/.gemini/antigravity-bridge/skills/privacy-filter/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/privacy-filter/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "project-bootstrap",
+    "description": "Заводит большой проект по инженерной дисциплине: интервью → спека → git и GitHub → каркас docs → бэклог bd → CI → проверка онбординга. Триггеры: «заведи проект правильно», «новый большой проект», «начинаем проект...",
+    "path": "~/.gemini/antigravity-bridge/skills/project-bootstrap/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/project-bootstrap/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "project-init",
+    "description": "Wizard старта дизайн-проекта в пустой папке: спрашивает «что делаем?» и разворачивает scaffold. Триггеры: «scaffold дизайн», «wizard старта»",
+    "path": "~/.gemini/antigravity-bridge/skills/project-init/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/project-init/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "prompt-engineering",
+    "description": "Промпт-инжиниринг: системные промпты, few-shot, structured outputs, промпт под конкретный инструмент (Cursor, Midjourney, ComfyUI, n8n…), разбор и адаптация чужого промпта. Триггеры: «улучши промпт», «напиши пром...",
+    "path": "~/.gemini/antigravity-bridge/skills/prompt-engineering/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/prompt-engineering/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "proto-smoketest",
+    "description": "Smoke-тесты прототипа: 5-10 критичных путей не отвалились, не unit. Триггеры: «playwright smoke», «happy path тест». НЕ разовая проверка файла→verifier",
+    "path": "~/.gemini/antigravity-bridge/skills/proto-smoketest/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/proto-smoketest/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "publora-post",
+    "description": "Publora — только эксклюзивы: LinkedIn-аналитика, реакции/комментарии, Telegram-доставка. Триггеры: «реакции linkedin». Дефолт публикации→postiz; текст коммента→comment-replies",
+    "path": "~/.gemini/antigravity-bridge/skills/publora-post/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/publora-post/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "pwa-shell",
+    "description": "HTML-артефакт → устанавливаемое PWA: manifest, service worker, иконки. Триггеры: «поставить на телефон», «install prompt», «service worker offline»",
+    "path": "~/.gemini/antigravity-bridge/skills/pwa-shell/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/pwa-shell/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "python-fullstack-dev",
+    "description": "Пишет и правит Python: дефолты FastAPI/Django, ruff+mypy, pytest, чеклист N+1 и гонок. Триггеры: «напиши на питоне», «поправь питон-код». НЕ Telegram-бот→telegram-bot-toolkit",
+    "path": "~/.gemini/antigravity-bridge/skills/python-fullstack-dev/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/python-fullstack-dev/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "questions-protocol",
+    "description": "Уточняющие вопросы в начале задачи с коротким или неоднозначным брифом; не для мелких правок. Триггеры: «уточни задачу», «вопросы перед дизайном»",
+    "path": "~/.gemini/antigravity-bridge/skills/questions-protocol/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/questions-protocol/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "react-pinning",
+    "description": "Готовый блок script-тегов React/ReactDOM/Babel с integrity-хешами для HTML-артефактов с inline JSX. Триггеры: «pin react», «integrity хеши»",
+    "path": "~/.gemini/antigravity-bridge/skills/react-pinning/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/react-pinning/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "real-data",
+    "description": "Прототип на настоящих данных: CSV/JSON/SQLite или локальный API-мок вместо фейков. Триггеры: «подключи к API», «прототип с моими данными»",
+    "path": "~/.gemini/antigravity-bridge/skills/real-data/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/real-data/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "reddit-hn",
+    "description": "Поиск мнений и обсуждений по технологиям в Reddit и Hacker News. Триггеры: «что пишут на реддите», «мнения разработчиков», «обсуждают ли X»",
+    "path": "~/.gemini/antigravity-bridge/skills/reddit-hn/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/reddit-hn/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "referrals-ru",
+    "description": "Реферальные и партнёрские программы Academy и news-бота. Триггеры: «рефералка», «приведи друга», «амбассадоры», «сарафанное радио»",
+    "path": "~/.gemini/antigravity-bridge/skills/referrals-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/referrals-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "remotion-best-practices",
+    "description": "Канон Remotion v4.0.506 (11 модулей): анимации, субтитры @remotion/captions, карты Mapbox, Mediabunny, RTL/арабский, рендер. Триггеры: «remotion», «@remotion/captions», «remotion render»",
+    "path": "~/.gemini/antigravity-bridge/skills/remotion-best-practices/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/remotion-best-practices/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "replicate",
+    "description": "Replicate: запуск 1000+ AI-моделей по API (FLUX, SDXL, Whisper), если модели нет нативно. Триггеры: «запусти модель по api», «stable diffusion»",
+    "path": "~/.gemini/antigravity-bridge/skills/replicate/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/replicate/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "research-docs",
+    "description": "Q&A по папке документов (PDF/DOCX/PPTX/XLSX) со скриншотами страниц и подсветкой цитат, LiteParse. Триггеры: «Q&A по PDF», «отчёт по документам с цитатами»",
+    "path": "~/.gemini/antigravity-bridge/skills/research-docs/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/research-docs/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "review-animations",
+    "description": "Ревью анимаций и motion-кода по планке Emil Kowalski: по умолчанию флагует. Триггеры: «проверь анимацию», «анимация дёргается»",
+    "path": "~/.gemini/antigravity-bridge/skills/review-animations/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/review-animations/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "revops-ru",
+    "description": "RevOps: воронки B2C Academy и B2B sales-led, скоринг, MQL/SQL-хэндофф, SLA; учёт в CRM. Триггеры: «перелидоз». НЕ операционка ОП→sales-team-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/revops-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/revops-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "roadmap-management",
+    "description": "Продуктовый роадмап: RICE/ICE/MoSCoW, Now/Next/Later, capacity. Триггеры: «приоритизируй бэклог», «что пилим в квартале». НЕ спека фичи→feature-spec",
+    "path": "~/.gemini/antigravity-bridge/skills/roadmap-management/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/roadmap-management/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "rollback-changes",
+    "description": "Откат упавшей фазы воркфлоу по changes-log: файлы из бэкапа, revert коммитов, чистка артефактов. Триггеры: «откати фазу», «верни как было». НЕ копия файла→version-snapshots",
+    "path": "~/.gemini/antigravity-bridge/skills/rollback-changes/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/rollback-changes/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "romance-novel-pipeline",
+    "description": "Конвейер dark romance романа: библия персонажей, чистка GPT-измов, иллюстрации. Триггеры: «напиши роман», «мафия-романс». НЕ нон-фикшн→ai-book-writer",
+    "path": "~/.gemini/antigravity-bridge/skills/romance-novel-pipeline/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/romance-novel-pipeline/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "ru-text",
+    "description": "Качество русского текста: типографика, инфостиль, чистка канцелярита. Триггеры: «поправь стиль», «убери канцелярит». НЕ: орфография→/proofread; «звучит как ИИ»→de-ai-ify",
+    "path": "~/.gemini/antigravity-bridge/skills/ru-text/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/ru-text/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "run-quality-gate",
+    "description": "Прогон quality gate: type-check, build, tests, lint со структурным отчётом. Служебный. Триггеры: «прогони проверки», «проверь перед мержем»",
+    "path": "~/.gemini/antigravity-bridge/skills/run-quality-gate/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/run-quality-gate/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "sales-enablement-ru",
+    "description": "Sales-материалы B2B: питч-деки, one-pager, возражения, battle-cards, демо-скрипты. Триггеры: «питч-дек продаж», «battle card». НЕ воронка→revops-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/sales-enablement-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/sales-enablement-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "sales-team-ru",
+    "description": "Отдел продаж под ключ: найм из доноров, 5-дневный онбординг, квоты 3/5/9%, нормативы 120/120, 140+ тактик B2C и AI-разбор звонков. Триггеры: «отдел продаж», «РОП», «мотивация сейлзов», «скрипты продаж», «разбор з...",
+    "path": "~/.gemini/antigravity-bridge/skills/sales-team-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/sales-team-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "save-knowledge-base",
+    "description": "Сохраняет ГОТОВЫЙ документ/инструкцию в 4 уровня памяти под названные триггеры будущих сессий. Триггеры: «запомни эту инструкцию». НЕ знаешь куда писать→memory-agent",
+    "path": "~/.gemini/antigravity-bridge/skills/save-knowledge-base/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/save-knowledge-base/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "scaling-stage",
+    "description": "Letterbox-обёртка контента фиксированного canvas (1920×1080): вписывается в любой viewport. Триггеры: «letterbox обёртка», «вписать 1920x1080»",
+    "path": "~/.gemini/antigravity-bridge/skills/scaling-stage/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/scaling-stage/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "schema-markup-ru",
+    "description": "Schema.org / JSON-LD разметка: Organization, Course, FAQPage; Яндекс читает JSON-LD. Триггеры: «микроразметка», «rich snippets», «звёздочки в выдаче»",
+    "path": "~/.gemini/antigravity-bridge/skills/schema-markup-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/schema-markup-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "screen-labels",
+    "description": "Атрибут data-screen-label на каждом экране/слайде артефакта — правки адресуются «слайд 5». Триггеры: «подпиши экраны», «метки слайдов»",
+    "path": "~/.gemini/antigravity-bridge/skills/screen-labels/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/screen-labels/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "screenshot-test",
+    "description": "Pixel-diff скриншота с эталоном в репо — падает при визуальной поломке; CI/pre-commit. Триггеры: «pixel diff», «визуальный регресс». НЕ разовая проверка→verifier",
+    "path": "~/.gemini/antigravity-bridge/skills/screenshot-test/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/screenshot-test/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "self-reflect",
+    "description": "Разбор недавних ошибок и паттернов, генерация правок для rules/skills. Триггеры: «проанализируй себя», «какие ошибки повторяются»",
+    "path": "~/.gemini/antigravity-bridge/skills/self-reflect/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/self-reflect/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "serpapi",
+    "description": "Google Search API через SerpAPI (SERPAPI_API_KEY): выдача, Maps, Shopping, News, YouTube. Триггеры: «спарси выдачу гугла», «цены google shopping»",
+    "path": "~/.gemini/antigravity-bridge/skills/serpapi/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/serpapi/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "session-mentor",
+    "description": "Локальный анализ сессий Claude Code → HTML-отчёт «как ты работаешь». Триггеры: «как я работаю», «где теряю время». НЕ поиск по чатам→/search-chats",
+    "path": "~/.gemini/antigravity-bridge/skills/session-mentor/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/session-mentor/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "shadowbroker-map",
+    "description": "Живая OSINT-карта: борта ADS-B, суда AIS, спутники; shadowbroker_ctl.py. Триггеры: «подними карту», «что летает над». НЕ домены→osint-recon",
+    "path": "~/.gemini/antigravity-bridge/skills/shadowbroker-map/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/shadowbroker-map/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "sharing-skills",
+    "description": "Отправка своего навыка в upstream-репозиторий через PR: ветка, коммит, пуш. Триггеры: «поделись навыком», «контрибьютни skill»",
+    "path": "~/.gemini/antigravity-bridge/skills/sharing-skills/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/sharing-skills/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "similarweb-analytics",
+    "description": "Трафик чужого сайта по публичным данным SimilarWeb: посещаемость, источники. Триггеры: «сколько людей на сайте конкурента». НЕ свой сайт→yandex",
+    "path": "~/.gemini/antigravity-bridge/skills/similarweb-analytics/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/similarweb-analytics/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "sketch-to-html",
+    "description": "Скетч, фото доски, салфетки или Excalidraw → HTML-каркас. Триггеры: «из скетча в html», «whiteboard в каркас». НЕ PDF/DOCX → document-import",
+    "path": "~/.gemini/antigravity-bridge/skills/sketch-to-html/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/sketch-to-html/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "slack-gif-creator",
+    "description": "Анимированные GIF под лимиты Slack (emoji 64KB): валидаторы и анимационные примитивы. Триггеры: «гифка для slack», «slack emoji»",
+    "path": "~/.gemini/antigravity-bridge/skills/slack-gif-creator/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/slack-gif-creator/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "sms-twilio",
+    "description": "SMS через Twilio (CLI sms_client.py): bulk с dry-run, статус доставки, баланс. Триггеры: «отправь смс». НЕ WhatsApp → whatsapp-client",
+    "path": "~/.gemini/antigravity-bridge/skills/sms-twilio/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/sms-twilio/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "social-intel",
+    "description": "Досье на человека/компанию по соцсетям (Scraping API). Триггеры: «досье на», «кто этот человек». НЕ домены → osint-recon; ЕГРЮЛ → lead-enrichment",
+    "path": "~/.gemini/antigravity-bridge/skills/social-intel/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/social-intel/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "standalone-html",
+    "description": "Свернуть HTML со всеми ассетами в один офлайн-файл (inline base64). Триггеры: «один файл html», «self-contained», «чтобы можно было отправить»",
+    "path": "~/.gemini/antigravity-bridge/skills/standalone-html/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/standalone-html/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "states-checklist",
+    "description": "Чек-лист состояний экрана перед сдачей прототипа: empty, loading, error, partial, success. Триггеры: «happy path только», «8 состояний UI»",
+    "path": "~/.gemini/antigravity-bridge/skills/states-checklist/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/states-checklist/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "sticker-pack-generator",
+    "description": "Стикерпаки Telegram: static WEBP, WebM VP9-alpha, кастом-эмодзи; Telethon upload через @Stickers. Триггеры: «стикерпак», «видео-эмодзи», «VP9 alpha»",
+    "path": "~/.gemini/antigravity-bridge/skills/sticker-pack-generator/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/sticker-pack-generator/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "stock-analysis",
+    "description": "Акции и компании через yfinance: цены, инсайдеры, рекомендации аналитиков, SEC. Триггеры: «акции», «биржа», «стоит ли покупать бумагу»",
+    "path": "~/.gemini/antigravity-bridge/skills/stock-analysis/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/stock-analysis/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "storybook-bridge",
+    "description": "Экспорт component-playground в Storybook 7+ (CSF3) для команды с существующим Storybook. Триггеры: «выгрузи в Storybook», «CSF3»",
+    "path": "~/.gemini/antigravity-bridge/skills/storybook-bridge/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/storybook-bridge/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "submagic",
+    "description": "Submagic API: ИИ-субтитры, Magic Brolls/Zooms, Magic Clips (YouTube в нарезку). Триггеры: «субтитры», «нарежь на клипы». НЕ шортсы владелец→shorts-pipeline-creator",
+    "path": "~/.gemini/antigravity-bridge/skills/submagic/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/submagic/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "suno",
+    "description": "Генерация музыки в Suno без браузера (suno_client.py): треки, mp3, кредиты. Триггеры: «трек в Suno», «фоновая музыка». НЕ BGM ≤30с → elevenlabs",
+    "path": "~/.gemini/antigravity-bridge/skills/suno/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/suno/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "tapestry",
+    "description": "Tapestry — связывает документы (транскрипты, статьи, PDF, код) в граф знаний + implementation plans. Триггеры: «свяжи документы», «граф знаний»",
+    "path": "~/.gemini/antigravity-bridge/skills/tapestry/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/tapestry/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "telegram-ads-pro-ru",
+    "description": "Платная реклама Telegram Ads: еврокабинет/тонкабинет, подбор каналов. Триггеры: «таргет в телеграме», «ТГ Ads». НЕ посевы → tg-channel-buyout-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/telegram-ads-pro-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/telegram-ads-pro-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "tender-search-ru",
+    "description": "Поиск тендеров РФ через Playwright: обход гео-блока sample-repo → rostender, фильтр, OKPD2. Триггеры: «тендеры», «госзакупки». НЕ КП → kp-deck-factory",
+    "path": "~/.gemini/antigravity-bridge/skills/tender-search-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/tender-search-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "text-to-lottie",
+    "description": "Собирает Lottie (Bodymovin) JSON и разворачивает npm-проект skia-плеера (degit+vite) для превью. Триггеры: «лотти», «анимированная иконка», «лоадер», «after effects в json»",
+    "path": "~/.gemini/antigravity-bridge/skills/text-to-lottie/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/text-to-lottie/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "tg-channel-buyout-ru",
+    "description": "Закупка размещений у Telegram-каналов и блогеров: посевы, TGStat, ERR24. Триггеры: «посевы», «закуп каналов». НЕ кабинет → telegram-ads-pro-ru",
+    "path": "~/.gemini/antigravity-bridge/skills/tg-channel-buyout-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/tg-channel-buyout-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "theme-factory",
+    "description": "Стилизация артефакта темой: 10 пресетов цвета/шрифтов или новая тема на лету, дек в том числе. Триггеры: «смени тему», «стилизация». НЕ CSS для deck-stage → deck-themes",
+    "path": "~/.gemini/antigravity-bridge/skills/theme-factory/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/theme-factory/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "thinking-frameworks",
+    "description": "Структурные фреймворки анализа и решений: first principles, pre-mortem, kaizen/PDCA. Триггеры: «фреймворк», «кайдзен», «улучшение процессов»",
+    "path": "~/.gemini/antigravity-bridge/skills/thinking-frameworks/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/thinking-frameworks/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "threat-hunting",
+    "description": "Threat hunting: правила Sigma, detection engineering. Триггеры: «охота на угрозы», «sigma rules». НЕ свой код → security-audit",
+    "path": "~/.gemini/antigravity-bridge/skills/threat-hunting/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/threat-hunting/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "threejs-vfx",
+    "description": "3D WebGL/WebGPU VFX-стек: Three.js r187 + GPU Pathtracer + Jolt Physics + pmndrs/postprocessing + Three.quarks + Tweakpane. Триггеры: «three.js сцена», «gpu pathtracer», «jolt physics», «частицы в three.js», «twe...",
+    "path": "~/.gemini/antigravity-bridge/skills/threejs-vfx/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/threejs-vfx/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "tiktok-intel",
+    "description": "Аналитика TikTok и Instagram через Scraping API: тренды, инфлюенсеры, демография, TikTok Shop, Reels. Триггеры: «тикток тренды», «популярные рилсы»",
+    "path": "~/.gemini/antigravity-bridge/skills/tiktok-intel/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/tiktok-intel/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "tool-search-protocol",
+    "description": "До отказа «нет интеграции» с Slack/Drive/Linear — сначала поиск инструмента через ToolSearch и claude mcp list. Триггеры: «есть ли коннектор», «найди инструмент»",
+    "path": "~/.gemini/antigravity-bridge/skills/tool-search-protocol/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/tool-search-protocol/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "trend-engine",
+    "description": "Viral detector + выбор темы контента: z-score по платформам, Google Trends, разбор конкурентов. Триггеры: «что снимать», «топ тема для шортса»",
+    "path": "~/.gemini/antigravity-bridge/skills/trend-engine/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/trend-engine/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "tweaks-panel",
+    "description": "Панель крутилок в прототипе: цвета, шрифты, варианты; localStorage + запись в исходник. Триггеры: «дай повертеть параметры», «запиши в tokens.css». НЕ двигать мышкой→visual-edit",
+    "path": "~/.gemini/antigravity-bridge/skills/tweaks-panel/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/tweaks-panel/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "type-scale",
+    "description": "Modular type scale из base + ratio, плюс 28 проверенных font-пар. Триггеры: «modular scale», «font pair», «причесать размеры шрифтов»",
+    "path": "~/.gemini/antigravity-bridge/skills/type-scale/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/type-scale/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "user-research-synthesis",
+    "description": "Синтез исследований в инсайты: интервью, опросы → темы, персоны, размер возможности; CustDev-логистика. Триггеры: «синтез интервью», «сделай персоны», «карта эмпатии»",
+    "path": "~/.gemini/antigravity-bridge/skills/user-research-synthesis/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/user-research-synthesis/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "validate-plan-file",
+    "description": "Проверка plan-файлов оркестратора по JSON-схеме до чтения воркерами. Служебный. Триггеры: «валидируй plan.json», «проверь план-файл»",
+    "path": "~/.gemini/antigravity-bridge/skills/validate-plan-file/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/validate-plan-file/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "verifier",
+    "description": "Открыть готовый файл в headless перед сдачей: console-ошибки + скриншот; матрица проверок. Триггеры: «проверь артефакт». НЕ: dev-сервер→webapp-testing; WCAG→a11y-audit",
+    "path": "~/.gemini/antigravity-bridge/skills/verifier/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/verifier/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "version-snapshots",
+    "description": "Копии одного файла в .snapshots/ + MANIFEST.md — откат правки без git. Триггеры: «сделай снапшот», «откати к baseline». НЕ откат упавшей фазы→rollback-changes",
+    "path": "~/.gemini/antigravity-bridge/skills/version-snapshots/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/version-snapshots/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "video-export",
+    "description": "Покадровый рендер ГОТОВОЙ HTML-анимации в MP4/GIF/WebM с альфой (Playwright + ffmpeg), со сверкой кадров. Страница отдаёт window.__setTime(t) или window.render(t). Триггеры: «выгрузи как видео», «html в mp4», «re...",
+    "path": "~/.gemini/antigravity-bridge/skills/video-export/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/video-export/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "viral-shorts-playbook",
+    "description": "Сценарный playbook удержания YouTube Shorts: формулы хуков первых 3 сек, петля loop, retention >100%, разбор досмотров. Триггеры: «придумай хук для shorts», «усиль удержание шортса»",
+    "path": "~/.gemini/antigravity-bridge/skills/viral-shorts-playbook/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/viral-shorts-playbook/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "visual-edit",
+    "description": "Overlay: двигать и resize элементы мышкой, правки патчатся в CSS через локальный сервер. Триггеры: «подвину сам мышкой», «drag handle в браузере». НЕ ревью→comment-injector",
+    "path": "~/.gemini/antigravity-bridge/skills/visual-edit/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/visual-edit/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "vk-ads-pro-ru",
+    "description": "VK Ads playbook: ручной запуск, парсинг Target Hunter, Метод А, аудит кабинета, креативы конкурентов ВК. Триггеры: «ВК реклама», «таргет ВК», myTarget",
+    "path": "~/.gemini/antigravity-bridge/skills/vk-ads-pro-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/vk-ads-pro-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "void-video",
+    "description": "Netflix VOID: удаление объектов из видео с физикой взаимодействий, HuggingFace Spaces бесплатно. Триггеры: «удали объект из видео», «затри логотип»",
+    "path": "~/.gemini/antigravity-bridge/skills/void-video/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/void-video/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "web-artifacts-builder",
+    "description": "HTML-артефакты claude.ai на React, Tailwind, shadcn/ui. Триггеры: «shadcn artifact», «веб-приложение артефактом». НЕ простой HTML/JSX — напрямую",
+    "path": "~/.gemini/antigravity-bridge/skills/web-artifacts-builder/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/web-artifacts-builder/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "web-assets-generator",
+    "description": "Фавиконы, PWA-иконки, og-images и брендовые баннеры: HTML-шаблон → скриншот. Триггеры: «сделай баннер», «og картинка», «обложка для анонса», «фавикон»",
+    "path": "~/.gemini/antigravity-bridge/skills/web-assets-generator/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/web-assets-generator/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "web-to-cli",
+    "description": "CLI для сервиса без API/MCP по трафику своей сессии: карта API, клиент с doctor и dry-run, таблица команд из кода. Триггеры: «сделай CLI для X», «нет API, есть сайт». НЕ MCP→mcp-builder; офиц. API→integration-dev",
+    "path": "~/.gemini/antigravity-bridge/skills/web-to-cli/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/web-to-cli/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "webapp-testing",
+    "description": "Проверка локального веб-приложения с dev-сервером: UI, скриншоты, консоль. Триггеры: «протестируй сайт». НЕ: готовый файл→verifier; e2e-набор→playwright-automation",
+    "path": "~/.gemini/antigravity-bridge/skills/webapp-testing/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/webapp-testing/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "webhook-receiver",
+    "description": "Приём вебхуков (GitHub, Stripe, формы) локальным сервером webhook_server.py: HMAC-подписи. Триггеры: «поймай вебхук», «лови POST от формы». НЕ боты→autonomous-agent-creator",
+    "path": "~/.gemini/antigravity-bridge/skills/webhook-receiver/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/webhook-receiver/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "webinar-to-pdf",
+    "description": "Вёрстка PDF-конспекта, раздатки и материалов вебинара из HTML-слайдов или транскрипта через Playwright. Триггеры: «оформи транскрипт в PDF», «создай материалы вебинара», «PDF из HTML-слайдов»",
+    "path": "~/.gemini/antigravity-bridge/skills/webinar-to-pdf/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/webinar-to-pdf/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "whisperx",
+    "description": "WhisperX (m-bain/whisperX + faster-whisper на your GPU CUDA): локальная сверхточная транскрипция аудио/видео с пословными таймкодами (word-level forced alignment wav2vec2), диаризацией спикеров и экспортом караок...",
+    "path": "~/.gemini/antigravity-bridge/skills/whisperx/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/whisperx/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "wireframe",
+    "description": "Много идей в низкой детализации на одном листе — скелет до хай-фай. Триггеры: «вайрфрейм», «грубый каркас», «lo-fi»",
+    "path": "~/.gemini/antigravity-bridge/skills/wireframe/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/wireframe/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "yandex-direct-pro-ru",
+    "description": "Яндекс.Директ playbook: ЕПК, семантика Wordstat, автостратегии, ЦДРР, методология Adgasm (измеримость, недельный контур управления, AI-разбор отчётов, промпты, реклама в Telegram/МАКС). Триггеры: «настрой Яндекс...",
+    "path": "~/.gemini/antigravity-bridge/skills/yandex-direct-pro-ru/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/yandex-direct-pro-ru/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "yandex-forms",
+    "description": "Яндекс Формы программно: создать опрос, анкету или форму заявки через forms.yandex.net. Триггеры: «сделай яндекс форму», «создай опрос в яндексе». НЕ: Метрика/Диск/Директ→yandex; Google Forms→google-workspace",
+    "path": "~/.gemini/antigravity-bridge/skills/yandex-forms/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/yandex-forms/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "year-review",
+    "description": "Разбор истории сессий за период: паттерны, продуктивность, инструменты. Триггеры: «итоги месяца», «итоги года». НЕ одна сессия → session-mentor",
+    "path": "~/.gemini/antigravity-bridge/skills/year-review/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/year-review/GUIDE.md",
+    "scripts_dir": ""
+  },
+  {
+    "name": "youtube-analytics",
+    "description": "Аналитика YouTube-канала (Data API v3): метрики видео, кластеризация тем, вовлечение. Триггеры: «аналитика ютуб», «почему просмотры упали»",
+    "path": "~/.gemini/antigravity-bridge/skills/youtube-analytics/SKILL.md",
+    "guide_path": "~/.gemini/config/skills/youtube-analytics/GUIDE.md",
+    "scripts_dir": ""
+  }
+]

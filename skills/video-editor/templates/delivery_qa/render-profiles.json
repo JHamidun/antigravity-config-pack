@@ -1,0 +1,46 @@
+{
+  "schema": "delivery-qa-profiles/1",
+  "kind": "render",
+  "profiles": {
+    "template": {
+      "description": "Empty template: copy it, fill every field you assert, cite spec_source and checked_at. Strict mode rejects it by design.",
+      "spec_kind": "template",
+      "spec_source": "",
+      "checked_at": "",
+      "required_checks": {"duration": false, "video": ["codec_name", "width", "height", "frame_rate"], "audio": []},
+      "values": {
+        "video_stream_count": null,
+        "audio_stream_count": null,
+        "subtitle_stream_count": null,
+        "duration_seconds": {"minimum": null, "maximum": null},
+        "av_duration_delta_max_s": null,
+        "video": {"codec_name": null, "width": null, "height": null, "frame_rate": null, "pixel_format": null, "bit_rate_min": null, "bit_rate_max": null, "color_primaries": null, "color_transfer": null, "color_space": null, "color_range": null},
+        "audio": {"required": null, "codec_name": null, "sample_rate_hz": null, "channels": null, "channel_layout": null, "bit_depth": null, "bit_rate_min": null, "bit_rate_max": null}
+      }
+    },
+    "story-v3-house": {
+      "description": "Story-v3 vertical story, final mp4 (sketch-course-video).",
+      "spec_kind": "house",
+      "spec_source": "house gate sketch-course-video/templates/story-v3/tools/final_check.py:59 (an audio stream is required), :61 (1080x1920, r_frame_rate 30/1, h264, aac, 48000 Hz), :64 (duration <= 59.0).",
+      "checked_at": "2026-10-16",
+      "required_checks": {"duration": true, "video": ["codec_name", "width", "height", "frame_rate"], "audio": ["codec_name", "sample_rate_hz"]},
+      "values": {
+        "video_stream_count": null,
+        "audio_stream_count": null,
+        "subtitle_stream_count": null,
+        "duration_seconds": {"minimum": null, "maximum": 59.0},
+        "av_duration_delta_max_s": null,
+        "video": {"codec_name": "h264", "width": 1080, "height": 1920, "frame_rate": "30/1", "pixel_format": null, "bit_rate_min": null, "bit_rate_max": null, "color_primaries": null, "color_transfer": null, "color_space": null, "color_range": null},
+        "audio": {"required": true, "codec_name": "aac", "sample_rate_hz": 48000, "channels": null, "channel_layout": null, "bit_depth": null, "bit_rate_min": null, "bit_rate_max": null}
+      },
+      "parity": [
+        {"file": "sketch-course-video/templates/story-v3/tools/final_check.py", "line": 61, "regex": "\\(vs\\['width'\\], vs\\['height'\\]\\) == \\((\\d+), (\\d+)\\)", "map": [["values.video.width", 1.0], ["values.video.height", 1.0]]},
+        {"file": "sketch-course-video/templates/story-v3/tools/final_check.py", "line": 61, "regex": "vs\\['r_frame_rate'\\] == '(\\d+/\\d+)'", "map_text": [["values.video.frame_rate"]]},
+        {"file": "sketch-course-video/templates/story-v3/tools/final_check.py", "line": 61, "regex": "vs\\['codec_name'\\] == '(\\w+)'", "map_text": [["values.video.codec_name"]]},
+        {"file": "sketch-course-video/templates/story-v3/tools/final_check.py", "line": 61, "regex": "au\\['codec_name'\\] == '(\\w+)'", "map_text": [["values.audio.codec_name"]]},
+        {"file": "sketch-course-video/templates/story-v3/tools/final_check.py", "line": 61, "regex": "au\\['sample_rate'\\] == '(\\d+)'", "map": [["values.audio.sample_rate_hz", 1.0]]},
+        {"file": "sketch-course-video/templates/story-v3/tools/final_check.py", "line": 64, "regex": "dur <= (\\d+(?:\\.\\d+)?)", "map": [["values.duration_seconds.maximum", 1.0]]}
+      ]
+    }
+  }
+}

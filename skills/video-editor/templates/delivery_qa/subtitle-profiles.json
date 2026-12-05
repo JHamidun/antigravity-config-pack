@@ -1,0 +1,9 @@
+{
+  "schema": "delivery-qa-profiles/1",
+  "kind": "subtitle",
+  "profiles": {
+    "ru": {"description": "Template, Russian subtitles/captions. Empty on purpose: no published or house numbers exist (techniques.json id qa_no_fake_thresholds). Fill from a cited published spec with its check date.", "locale": "ru", "caption_type": "subtitles", "spec_kind": "template", "spec_source": "", "checked_at": "", "values": {"max_characters_per_second": null, "max_characters_per_line": null, "max_lines": null, "min_cue_duration_seconds": null, "max_cue_duration_seconds": null, "max_cue_overlap_seconds": null}},
+    "ar": {"description": "Template, Arabic subtitles/captions (right-to-left; harakat and bidi marks are not counted as characters). Empty on purpose, see ru.", "locale": "ar", "caption_type": "subtitles", "spec_kind": "template", "spec_source": "", "checked_at": "", "values": {"max_characters_per_second": null, "max_characters_per_line": null, "max_lines": null, "min_cue_duration_seconds": null, "max_cue_duration_seconds": null, "max_cue_overlap_seconds": null}},
+    "fr": {"description": "Template, French subtitles/captions. Empty on purpose, see ru.", "locale": "fr", "caption_type": "subtitles", "spec_kind": "template", "spec_source": "", "checked_at": "", "values": {"max_characters_per_second": null, "max_characters_per_line": null, "max_lines": null, "min_cue_duration_seconds": null, "max_cue_duration_seconds": null, "max_cue_overlap_seconds": null}}
+  }
+}

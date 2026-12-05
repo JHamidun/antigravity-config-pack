@@ -1,0 +1,70 @@
+{
+  "claude-readonly-guard": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "{{PYTHON_BIN}} -X utf8 -S -B {{BRIDGE_DIR}}/bin/session-start-hook.py",
+        "timeout": 30
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "{{PYTHON_BIN}} -X utf8 -S -B {{BRIDGE_DIR}}/bin/pre-invocation-router-hook.py",
+        "timeout": 30
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file|write_to_file|replace_file_content|multi_replace_file_content|run_command|read_file|view_file|call_mcp_tool|read_url_content|search_web|mcp_.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{{PYTHON_BIN}} -X utf8 -S -B {{BRIDGE_DIR}}/bin/readonly-guard-hook.py",
+            "timeout": 30
+          }
+        ]
+      },
+      {
+        "matcher": "read_file|view_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{{PYTHON_BIN}} -X utf8 -S -B {{BRIDGE_DIR}}/hooks/media_read_guard.py",
+            "timeout": 20
+          }
+        ]
+      },
+      {
+        "matcher": "invoke_subagent|manage_subagents|schedule|run_command|write_file|edit_file|write_to_file|replace_file_content|multi_replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{{PYTHON_BIN}} -X utf8 -S -B {{BRIDGE_DIR}}/bin/pre-tool-workflow-hook.py",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "read_file|view_file|write_file|write_to_file|edit_file|replace_file_content|multi_replace_file_content|run_command|invoke_subagent",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{{PYTHON_BIN}} -X utf8 -S -B {{BRIDGE_DIR}}/bin/post-tool-telemetry-hook.py",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "{{PYTHON_BIN}} -X utf8 -S -B {{BRIDGE_DIR}}/bin/stop-learning-gate-hook.py",
+        "timeout": 30
+      }
+    ]
+  }
+}

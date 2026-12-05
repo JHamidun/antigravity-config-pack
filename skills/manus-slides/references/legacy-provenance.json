@@ -1,0 +1,32 @@
+[
+  {
+    "file": "scripts/build_visual_prompt.py",
+    "source_sha256": "bdc44bada5e744ad4e2eb6ec5db8c57e4b5c8f339c7f5a2ac0fec80c81a75c28",
+    "bundled_sha256": "bdc44bada5e744ad4e2eb6ec5db8c57e4b5c8f339c7f5a2ac0fec80c81a75c28",
+    "changes": "None"
+  },
+  {
+    "file": "scripts/slide_export.py",
+    "source_sha256": "ce0aee16400183f60b91962804e684607e54631b29484a8288006d59c9bf44f5",
+    "bundled_sha256": "ce0aee16400183f60b91962804e684607e54631b29484a8288006d59c9bf44f5",
+    "changes": "None"
+  },
+  {
+    "file": "scripts/slide_manager.py",
+    "source_sha256": "02cb404781a573a10aad8bda88a00498aea18137595e6b528eab01a2c1c77ad7",
+    "bundled_sha256": "02cb404781a573a10aad8bda88a00498aea18137595e6b528eab01a2c1c77ad7",
+    "changes": "None"
+  },
+  {
+    "file": "scripts/slide_templates.py",
+    "source_sha256": "d864c75dff731e532c7865671d17da64ef95d8e14976b6f68f89f08db9df7a1f",
+    "bundled_sha256": "d864c75dff731e532c7865671d17da64ef95d8e14976b6f68f89f08db9df7a1f",
+    "changes": "None"
+  },
+  {
+    "file": "scripts/whiteboard_generator.py",
+    "source_sha256": "c3bc8e25d8b77bba8d1ff52a311fab512ce6c07476f5b826d765c38136d35615",
+    "bundled_sha256": "952a2be84342603d42f964e13ac4071140705a718b9a70e82d681d23f3044f02",
+    "changes": "Portable lazy provider; no credential-file loading; preserve image proportions; redact provider errors; removed personal style alias"
+  }
+]
